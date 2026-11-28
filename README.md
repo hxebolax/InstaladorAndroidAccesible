@@ -2,7 +2,7 @@
 
 Programa para Windows que permite a una persona ciega instalar desde cero una ROM Android (LineageOS, GrapheneOS y otras) en su teléfono, sin ayuda de nadie que vea la pantalla. Interfaz en español (y en inglés), pensada para NVDA, JAWS y Narrador, manejable por completo con el teclado.
 
-Autor: Héctor J. Benítez Corredera. Licencia GPL v3. Versión actual: **1.0.3** ([descargar](https://github.com/hxebolax/InstaladorAndroidAccesible/releases/latest)).
+Autor: Héctor J. Benítez Corredera. Licencia GPL v3. Versión actual: **1.0.4** ([descargar](https://github.com/hxebolax/InstaladorAndroidAccesible/releases/latest)).
 
 Si te gusta este trabajo, puedes [invitarme a un café](https://www.paypal.com/paypalme/hjbcdonaciones?country.x=ES&locale.x=es_ES).
 

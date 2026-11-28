@@ -2,6 +2,11 @@
 
 Cada versión tiene su apartado, de la más reciente a la más antigua.
 
+## Versión 1.0.4 - 2026-11-28
+
+- Primera actualización automática completa: desde la 1.0.3, Ayuda, Buscar actualizaciones la descarga, comprueba su firma, cierra adb, la instala conservando su carpeta `data` y vuelve a abrir el programa.
+- Sin otros cambios de funcionamiento respecto a la 1.0.3.
+
 ## Versión 1.0.3 - 2026-11-28
 
 - adb se cierra SIEMPRE al cerrar la aplicación, y también antes de actualizarla. Antes, el servidor de adb seguía en marcha, bloqueaba sus propios archivos y la actualización no podía sustituirlos: volvía atrás diciendo que la versión nueva «no arrancó». Solo se cierran las herramientas de esta instalación (adb, fastboot y samloader); el adb de otros programas no se toca.

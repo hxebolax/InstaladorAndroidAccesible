@@ -2,6 +2,11 @@
 
 Each version has its own section, from newest to oldest.
 
+## Version 1.0.4 - 2026-11-28
+
+- First complete automatic update: from 1.0.3, Help, Check for updates downloads it, verifies its signature, closes adb, installs it while keeping your `data` folder, and reopens the program.
+- No other functional changes from 1.0.3.
+
 ## Version 1.0.3 - 2026-11-28
 
 - adb is ALWAYS closed when the application closes, and also before updating it. Before, the adb server kept running, locked its own files, and the update could not replace them: it rolled back saying the new version “did not start”. Only this installation's tools are closed (adb, fastboot and samloader); other programs' adb is left alone.
