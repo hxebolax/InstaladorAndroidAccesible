@@ -314,6 +314,22 @@ class Controlador:
 	def crear_ejecutor(self, plan: Plan, perfil: PerfilDispositivo, dispositivo: Dispositivo, seleccion: Seleccion, recursos: Recursos, interfaz: InterfazMotor) -> Ejecutor:
 		return Ejecutor(plan, perfil, dispositivo, seleccion, recursos, self.inventario(), self.adb, self.fastboot, interfaz, samloader=self.samloader())
 
+	def cerrar(self) -> None:
+		"""Se llama SIEMPRE al cerrar la aplicación (también antes de actualizarla).
+
+		Detiene el servidor de adb y cualquier adb, fastboot o samloader que se
+		ejecute desde las carpetas de esta instalación (ver app/core/procesos_propios.py).
+		"""
+		if self.simulando:
+			return
+		from app.core import procesos_propios
+
+		ruta_adb = self.herramientas.adb if self.herramientas is not None else None
+		try:
+			procesos_propios.detener([paths.ruta_binarios(), paths.ruta_herramientas()], ruta_adb, claves_adb.entorno_adb(self._puerto()))
+		except Exception:  # noqa: BLE001 - cerrar nunca debe fallar por esto
+			log.warning("No se pudieron cerrar las herramientas al salir", exc_info=True)
+
 	def datos_desbloqueo(self, dispositivo: Dispositivo, avisar: Callable[[str, int | None], None]) -> str:
 		"""``fastboot oem get_unlock_data`` unido en una línea, como lo pide la web de Motorola.
 

@@ -363,3 +363,32 @@ def test_confirma_sin_argumento_si_el_script_espera_esta_version(tmp_path):
 	config.aviso_espera_salud.write_text("1.1.0\n", encoding="utf-8")
 	actualizador.confirmar_arranque(config, tras_actualizar=False)
 	assert config.marcador_salud.read_text(encoding="utf-8").strip() == "ok 1.1.0"
+
+
+def test_adb_de_la_instalacion_en_marcha_se_cierra_antes_de_copiar(entorno):
+	"""Caso real del 28-11-2026: el servidor de adb que dejó la aplicación bloqueaba
+	data/bin/platform-tools/adb.exe y el script volvía atrás con «fallo_copia»."""
+	instalacion: Path = entorno["instalacion"]
+	adb = instalacion / "data" / "bin" / "platform-tools" / "adb.exe"
+	adb.parent.mkdir(parents=True, exist_ok=True)
+	# Un ejecutable real que se queda en marcha: Windows bloquea su archivo mientras corre.
+	adb.write_bytes((Path(os.environ["SystemRoot"]) / "System32" / "PING.EXE").read_bytes())
+	servidor_adb = subprocess.Popen([str(adb), "-n", "300", "127.0.0.1"], stdout=subprocess.DEVNULL, creationflags=0x08000000)
+	entorno["procesos"].append(servidor_adb)
+	time.sleep(1)
+	assert servidor_adb.poll() is None
+	publicar_original = publicar
+
+	def publicar_con_adb(carpeta, version, archivos, clave):
+		return publicar_original(carpeta, version, {**archivos, "data/bin/platform-tools/adb.exe": b"adb nuevo " + version.encode()}, clave)
+
+	globals()["publicar"] = publicar_con_adb
+	try:
+		config, _ruta, resultado = _ejecutar(entorno, "sana")
+	finally:
+		globals()["publicar"] = publicar_original
+	registro = config.registro_script.read_text(encoding="utf-8", errors="replace")
+	assert resultado.get("estado") == "correcta", registro
+	assert "Herramientas de la aplicacion (adb) cerradas" in registro
+	assert servidor_adb.poll() is not None, "el adb de la instalación debe quedar cerrado"
+	assert adb.read_bytes() == b"adb nuevo 1.1.0"

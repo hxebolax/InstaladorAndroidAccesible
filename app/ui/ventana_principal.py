@@ -460,6 +460,9 @@ class VentanaPrincipal(wx.Frame):
 		self._config.guardar()
 		if self._bandeja is not None:
 			self._bandeja.quitar()
+		# adb se cierra SIEMPRE con la aplicación: si no, bloquea sus propios
+		# archivos y la actualización no puede sustituirlos.
+		self.controlador.cerrar()
 		log.info("Ventana principal cerrada.")
 		self.Destroy()
 

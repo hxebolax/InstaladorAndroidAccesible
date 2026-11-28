@@ -827,7 +827,7 @@ set "ESPERA_SALUD={espera_salud}"
 set "RECURSOS={recursos}"
 set "COMANDO={comando}"
 set "SISTEMA=%SystemRoot%\System32"
-set "ROBO=/R:2 /W:1 /NP /NFL /NDL /NJH /NJS"
+set "ROBO=/R:2 /W:1 /NP /NFL /NDL /NJH /NJS /UNILOG+:"%TRABAJO%\robocopy.log""
 set "MOTIVO=desconocido"
 set "ESPERANDO=%TRABAJO%\esperando_salud.txt"
 rem Ruta del ejecutable para buscar copias abiertas de ESTA instalacion (PowerShell la lee del entorno).
@@ -835,6 +835,8 @@ set "RUTA_EXE=%APP%\%EJECUTABLE%"
 set "POWERSHELL=%SISTEMA%\WindowsPowerShell\v1.0\powershell.exe"
 set "CARPETA_APP_BUSCADA=%APP%\"
 rem Entre comillas, | y ^ son literales: no se escapan.
+rem Herramientas de ESTA instalacion que puedan seguir vivas (servidor de adb): bloquean sus archivos.
+set "HERRAMIENTAS_PROPIAS=Get-CimInstance Win32_Process | Where-Object { $_.ExecutablePath -and $_.ExecutablePath.StartsWith($env:CARPETA_APP_BUSCADA, [System.StringComparison]::OrdinalIgnoreCase) -and $_.Name -match '^(adb|fastboot|samloader)[.]exe$' }"
 set "COPIAS_ABIERTAS=Get-CimInstance Win32_Process | Where-Object { ($_.ExecutablePath -eq $env:RUTA_EXE -or ($_.CommandLine -and $_.CommandLine.Contains($env:CARPETA_APP_BUSCADA))) -and $_.Name -notmatch '^(cmd|conhost|powershell|robocopy|find|findstr|tasklist|ping|taskkill)' }"
 
 call :anotar "Inicio: de %VERSION_ACTUAL% a %VERSION_NUEVA%"
@@ -853,6 +855,14 @@ goto esperar_cierre
 
 :cerrada
 call :anotar "Aplicacion cerrada"
+"%POWERSHELL%" -NoProfile -NonInteractive -Command "if (@(%HERRAMIENTAS_PROPIAS%).Count -gt 0) { exit 0 } else { exit 1 }" >nul 2>&1
+if errorlevel 1 goto herramientas_cerradas
+if exist "%DATOS_APP%\bin\platform-tools\adb.exe" "%DATOS_APP%\bin\platform-tools\adb.exe" kill-server >nul 2>&1
+ping -n 3 127.0.0.1 >nul
+"%POWERSHELL%" -NoProfile -NonInteractive -Command "%HERRAMIENTAS_PROPIAS% | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }" >nul 2>&1
+ping -n 2 127.0.0.1 >nul
+call :anotar "Herramientas de la aplicacion (adb) cerradas"
+:herramientas_cerradas
 rem 2. Copia de seguridad de la version actual, sin data (salvo sus recursos).
 if exist "%RESPALDO%" rmdir /s /q "%RESPALDO%"
 if exist "%RESPALDO%" goto fallo_respaldo
@@ -948,6 +958,8 @@ goto volver_atras
 
 :fallo_copia
 set "MOTIVO=fallo_copia"
+rem Los errores de robocopy (que archivo no se pudo copiar) van al registro de la actualizacion.
+if exist "%TRABAJO%\robocopy.log" "%SISTEMA%\findstr.exe" /i /c:"ERROR" "%TRABAJO%\robocopy.log" >>"%REGISTRO%" 2>nul
 goto volver_atras
 
 rem 6. Vuelta atras: se borra el programa (NUNCA data) y se restaura la copia.
@@ -1281,6 +1293,12 @@ def leer_resultado_anterior(config: Configuracion) -> str | None:
 	log.info("Resultado de la actualización anterior: %s (versión %s, motivo %s)", estado, version, motivo)
 	if estado == "correcta":
 		return None
+	if estado == "revertida" and motivo in ("fallo_copia", "fallo_copia_de_seguridad"):
+		# La versión no tiene la culpa: no se omite, se puede volver a intentar.
+		return _(
+			"No se pudieron copiar los archivos de la versión %(nueva)s (algún archivo estaba en uso) y se ha dejado la versión %(actual)s como estaba. "
+			"Sus datos no se han tocado. Puede volver a intentarlo desde el menú Ayuda. Los detalles están en data/logs/actualizacion.log."
+		) % {"nueva": version, "actual": datos.get("anterior", config.version_actual)}
 	if estado == "revertida":
 		omitir_version(config, version)
 		return _(

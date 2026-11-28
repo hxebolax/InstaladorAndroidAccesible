@@ -80,13 +80,18 @@ def _diagnostico_sin_ventana(argumentos: list[str], configuracion) -> int:
 
 	posicion = argumentos.index(ARGUMENTO_DIAGNOSTICO)
 	destino = Path(argumentos[posicion + 1]) if len(argumentos) > posicion + 1 and not argumentos[posicion + 1].startswith("--") else paths.ruta_registros() / "diagnostico.txt"
+	controlador = None
 	try:
-		texto = Controlador(configuracion).diagnostico()
+		controlador = Controlador(configuracion)
+		texto = controlador.diagnostico()
 		codigo = 0
 	except Exception as error:  # noqa: BLE001 - el informe debe explicar el fallo, no ocultarlo
 		log.exception("El diagnóstico sin ventana falló")
 		texto = f"ERROR: {getattr(error, 'mensaje_usuario', None) or error}"
 		codigo = 2
+	finally:
+		if controlador is not None:
+			controlador.cerrar()  # adb se cierra siempre con la aplicación
 	destino.parent.mkdir(parents=True, exist_ok=True)
 	destino.write_text(texto, encoding="utf-8")
 	log.info("Diagnóstico escrito en %s", destino)

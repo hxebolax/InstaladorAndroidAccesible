@@ -2,6 +2,12 @@
 
 Each version has its own section, from newest to oldest.
 
+## Version 1.0.3 - 2026-11-28
+
+- adb is ALWAYS closed when the application closes, and also before updating it. Before, the adb server kept running, locked its own files, and the update could not replace them: it rolled back saying the new version “did not start”. Only this installation's tools are closed (adb, fastboot and samloader); other programs' adb is left alone.
+- If the update cannot copy a file, the message says so, that version is not skipped, and the update log says which file failed.
+- If you have 1.0.0, 1.0.1 or 1.0.2, download this version manually once and extract it over your folder (it keeps your data). From 1.0.3 on, updates are automatic.
+
 ## Version 1.0.2 - 2026-11-28
 
 - Fixed: the compiled version said “The component that verifies signatures is missing; it cannot be updated safely” and could not update. The native part of the signature checker (cryptography) did not load because a wrong Python 3.15 DLL (`python3t.dll`) was included. The right one is now included and, before publishing, the build actually verifies a signature: if it fails, nothing is published.

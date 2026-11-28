@@ -2,6 +2,12 @@
 
 Cada versión tiene su apartado, de la más reciente a la más antigua.
 
+## Versión 1.0.3 - 2026-11-28
+
+- adb se cierra SIEMPRE al cerrar la aplicación, y también antes de actualizarla. Antes, el servidor de adb seguía en marcha, bloqueaba sus propios archivos y la actualización no podía sustituirlos: volvía atrás diciendo que la versión nueva «no arrancó». Solo se cierran las herramientas de esta instalación (adb, fastboot y samloader); el adb de otros programas no se toca.
+- Si la actualización no puede copiar algún archivo, el aviso lo dice así, esa versión no se descarta, y el registro de la actualización dice qué archivo falló.
+- Si tiene la 1.0.0, la 1.0.1 o la 1.0.2, descargue esta versión a mano una vez y descomprímala encima de su carpeta (conserva sus datos). Desde la 1.0.3, las actualizaciones son automáticas.
+
 ## Versión 1.0.2 - 2026-11-28
 
 - Corregido: la versión compilada decía «Falta el componente que verifica las firmas; no se puede actualizar de forma segura» y no podía actualizarse. La parte nativa del verificador de firmas (cryptography) no cargaba porque se incluía una DLL equivocada de Python 3.15 (`python3t.dll`). Ahora se incluye la correcta y, antes de publicar, la compilación comprueba de verdad una firma: si falla, no se publica.

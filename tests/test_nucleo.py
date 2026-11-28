@@ -9,7 +9,10 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
+import sys
 import zipfile
+from pathlib import Path
 
 import pytest
 
@@ -375,3 +378,30 @@ def test_twrp_instalacion_fallida_y_desconocida():
 	assert twrp.juzgar("", "Installing zip file 'x'\nfinished last action DownloadAction with code ErrorCode::kDownloadTransferError")[0] is False
 	assert twrp.juzgar("", "Installing zip file 'x'\nE:[MTP] request read returned -1")[0] is None
 	assert twrp.juzgar("", "E:[MTP] Failed to start usb driver!\nFormatting Data...\nDone.")[0] is True
+
+
+@pytest.mark.skipif(sys.platform != "win32", reason="Procesos de Windows")
+def test_al_cerrar_se_detienen_solo_las_herramientas_propias(tmp_path):
+	"""adb tiene que cerrarse SIEMPRE con la aplicación (bloqueaba la actualización)."""
+	import subprocess
+	import time as _time
+
+	from app.core import procesos_propios
+
+	ping = (Path(os.environ["SystemRoot"]) / "System32" / "PING.EXE").read_bytes()
+	propia = tmp_path / "Mi app" / "data" / "bin" / "platform-tools" / "adb.exe"
+	ajena = tmp_path / "Android Studio" / "platform-tools" / "adb.exe"
+	for ruta in (propia, ajena):
+		ruta.parent.mkdir(parents=True, exist_ok=True)
+		ruta.write_bytes(ping)
+	procesos = [subprocess.Popen([str(r), "-n", "120", "127.0.0.1"], stdout=subprocess.DEVNULL, creationflags=0x08000000) for r in (propia, ajena)]
+	try:
+		_time.sleep(1)
+		assert [r for _p, r in procesos_propios.listar([propia.parent.parent])] == [str(propia)]
+		assert procesos_propios.detener([propia.parent.parent], propia) == 1
+		procesos[0].wait(timeout=15)
+		assert procesos[1].poll() is None, "el adb de otro programa no se toca"
+	finally:
+		for proceso in procesos:
+			if proceso.poll() is None:
+				proceso.kill()

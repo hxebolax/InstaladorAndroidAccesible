@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: instalador_android 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 12:56+0100\n"
+"POT-Creation-Date: 2026-11-28 13:28+0100\n"
 "PO-Revision-Date: 2026-11-28 10:06+0100\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -232,17 +232,17 @@ msgstr "Home"
 msgid " y "
 msgstr " and "
 
-#: app/catalogo/catalogo.py:407
+#: app/catalogo/catalogo.py:436
 #, python-brace-format
 msgid "Consultando {nombre}..."
 msgstr "Checking {nombre}..."
 
-#: app/catalogo/catalogo.py:414
+#: app/catalogo/catalogo.py:443
 #, python-brace-format
 msgid "No se pudo comprobar {nombre}: {error}"
 msgstr "Couldn't check {nombre}: {error}"
 
-#: app/catalogo/catalogo.py:440
+#: app/catalogo/catalogo.py:469
 #, python-brace-format
 msgid "Android {version} del fabricante"
 msgstr "Manufacturer's Android {version}"
@@ -3081,39 +3081,44 @@ msgstr "The downloaded package is damaged."
 msgid "El paquete no parece una versión de %s; no se instalará."
 msgstr "The package doesn't look like a version of %s; it won't be installed."
 
-#: app/services/actualizador.py:1093
+#: app/services/actualizador.py:1105
 msgid "La aplicación está en la raíz de una unidad; no se actualiza automáticamente."
 msgstr "The app is in the root of a drive; it isn't updated automatically."
 
-#: app/services/actualizador.py:1096
+#: app/services/actualizador.py:1108
 #, python-format
 msgid "No se encuentra %s en la carpeta de la aplicación; no se puede actualizar."
 msgstr "Can't find %s in the app folder; the app can't be updated."
 
-#: app/services/actualizador.py:1182
+#: app/services/actualizador.py:1194
 msgid "Esta copia se ejecuta desde el código fuente: no se sustituye automáticamente."
 msgstr "This copy runs from source code: it isn't replaced automatically."
 
-#: app/services/actualizador.py:1187
+#: app/services/actualizador.py:1199
 msgid "No hay espacio libre suficiente en el disco para actualizar."
 msgstr "There isn't enough free disk space to update."
 
-#: app/services/actualizador.py:1286
+#: app/services/actualizador.py:1298
+#, python-format
+msgid "No se pudieron copiar los archivos de la versión %(nueva)s (algún archivo estaba en uso) y se ha dejado la versión %(actual)s como estaba. Sus datos no se han tocado. Puede volver a intentarlo desde el menú Ayuda. Los detalles están en data/logs/actualizacion.log."
+msgstr "The files of version %(nueva)s could not be copied (a file was in use), so version %(actual)s has been left as it was. Your data has not been touched. You can try again from the Help menu. Details are in data/logs/actualizacion.log."
+
+#: app/services/actualizador.py:1304
 #, python-format
 msgid "La versión %(nueva)s no arrancó correctamente y se ha vuelto a la versión %(actual)s. Sus datos no se han tocado. Los detalles están en data/logs/actualizacion.log."
 msgstr "Version %(nueva)s didn't start correctly, so the app went back to version %(actual)s. Your data hasn't been touched. The details are in data/logs/actualizacion.log."
 
-#: app/services/actualizador.py:1293
+#: app/services/actualizador.py:1311
 #, python-format
 msgid "La actualización a la versión %s no se aplicó porque la aplicación no llegó a cerrarse. Puede volver a intentarlo desde el menú Ayuda."
 msgstr "The update to version %s wasn't applied because the app didn't close. You can try again from the Help menu."
 
-#: app/services/actualizador.py:1299
+#: app/services/actualizador.py:1317
 #, python-format
 msgid "La actualización a la versión %s no se aplicó y la instalación no se ha tocado. Los detalles están en data/logs/actualizacion.log."
 msgstr "The update to version %s wasn't applied and the installation hasn't been touched. The details are in data/logs/actualizacion.log."
 
-#: app/services/actualizador.py:1304
+#: app/services/actualizador.py:1322
 #, python-format
 msgid "La actualización a la versión %s tuvo un problema. Consulte data/logs/actualizacion.log."
 msgstr "The update to version %s had a problem. See data/logs/actualizacion.log."
@@ -3304,33 +3309,33 @@ msgstr "There is no ADB key of our own to authorize this PC. Check the tools."
 msgid "Paquete «Primer arranque accesible» generado."
 msgstr "“Accessible first boot” package generated."
 
-#: app/services/controlador.py:327
+#: app/services/controlador.py:343
 msgid "Reiniciando el teléfono al modo fastboot..."
 msgstr "Rebooting the phone into fastboot mode..."
 
-#: app/services/controlador.py:334
+#: app/services/controlador.py:350
 msgid "El teléfono no está en modo fastboot. Apáguelo y enciéndalo con la combinación del bootloader, y vuelva a pulsar el botón."
 msgstr "The phone isn't in fastboot mode. Turn it off and on with the bootloader key combination, then press the button again."
 
-#: app/services/controlador.py:335
+#: app/services/controlador.py:351
 msgid "Leyendo los datos de desbloqueo..."
 msgstr "Reading the unlock data..."
 
-#: app/services/controlador.py:364
+#: app/services/controlador.py:380
 #, python-brace-format
 msgid "Copiando {c}..."
 msgstr "Copying {c}..."
 
-#: app/services/controlador.py:366
+#: app/services/controlador.py:382
 #, python-brace-format
 msgid "{c}: {r}"
 msgstr "{c}: {r}"
 
-#: app/services/controlador.py:366
+#: app/services/controlador.py:382
 msgid "copiada"
 msgstr "copied"
 
-#: app/services/controlador.py:366
+#: app/services/controlador.py:382
 msgid "no se pudo copiar (puede que no exista)"
 msgstr "could not be copied (it may not exist)"
 
@@ -3788,7 +3793,7 @@ msgstr "&No"
 msgid "&Cancelar"
 msgstr "&Cancel"
 
-#: app/ui/accesibilidad/dialogos.py:346 app/ui/accesibilidad/dialogos.py:348 app/ui/dialogo_actualizacion.py:64 app/ui/dialogo_error.py:69 app/ui/dialogo_texto.py:47 app/ui/visor_ayuda.py:204 app/ui/visor_ayuda.py:228 main.py:92
+#: app/ui/accesibilidad/dialogos.py:346 app/ui/accesibilidad/dialogos.py:348 app/ui/dialogo_actualizacion.py:64 app/ui/dialogo_error.py:69 app/ui/dialogo_texto.py:47 app/ui/visor_ayuda.py:204 app/ui/visor_ayuda.py:228 main.py:121
 msgid "&Aceptar"
 msgstr "&OK"
 
@@ -4481,7 +4486,7 @@ msgstr "Update"
 msgid "Aplicación actualizada a la versión %s."
 msgstr "App updated to version %s."
 
-#: app/ui/dialogo_error.py:51 main.py:149
+#: app/ui/dialogo_error.py:51 main.py:178
 msgid "Error inesperado"
 msgstr "Unexpected error"
 
@@ -6587,7 +6592,7 @@ msgstr "&Detect (F5)"
 msgid "Instalar una &ROM..."
 msgstr "Install a &ROM..."
 
-#: app/ui/ventana_principal.py:215 app/ui/ventana_principal.py:497
+#: app/ui/ventana_principal.py:215 app/ui/ventana_principal.py:500
 msgid "Panel del r&ecovery..."
 msgstr "R&ecovery panel..."
 
@@ -6702,96 +6707,96 @@ msgstr ""
 msgid "Hay una instalación en curso. Ciérrela desde su propia ventana: no se interrumpe una escritura en el teléfono."
 msgstr "An installation is in progress. Close it from its own window: a write to the phone is never interrupted."
 
-#: app/ui/ventana_principal.py:496
+#: app/ui/ventana_principal.py:499
 msgid "&Instalar una ROM..."
 msgstr "&Install a ROM..."
 
-#: app/ui/ventana_principal.py:498
+#: app/ui/ventana_principal.py:501
 msgid "&ROMs disponibles..."
 msgstr "&Available ROMs..."
 
-#: app/ui/ventana_principal.py:499
+#: app/ui/ventana_principal.py:502
 msgid "Rei&niciar en otro modo..."
 msgstr "Re&start in another mode..."
 
-#: app/ui/ventana_principal.py:500
+#: app/ui/ventana_principal.py:503
 msgid "&Copiar la ficha"
 msgstr "&Copy the profile"
 
-#: app/ui/ventana_principal.py:501
+#: app/ui/ventana_principal.py:504
 msgid "&Detectar otra vez"
 msgstr "&Detect again"
 
-#: app/ui/ventana_principal.py:542
+#: app/ui/ventana_principal.py:545
 msgid "Preparando el diagnóstico..."
 msgstr "Preparing the diagnostics..."
 
-#: app/ui/ventana_principal.py:545
+#: app/ui/ventana_principal.py:548
 msgid "Guardar el diagnóstico"
 msgstr "Save the diagnostics"
 
-#: app/ui/ventana_principal.py:545
+#: app/ui/ventana_principal.py:548
 msgid "Texto (*.txt)|*.txt"
 msgstr "Text (*.txt)|*.txt"
 
-#: app/ui/ventana_principal.py:548 app/ui/ventana_principal.py:549
+#: app/ui/ventana_principal.py:551 app/ui/ventana_principal.py:552
 msgid "Diagnóstico guardado."
 msgstr "Diagnostics saved."
 
-#: app/ui/ventana_principal.py:551 app/ui/ventana_principal.py:566
+#: app/ui/ventana_principal.py:554 app/ui/ventana_principal.py:569
 msgid "diagnóstico"
 msgstr "diagnostics"
 
-#: app/ui/ventana_principal.py:559
+#: app/ui/ventana_principal.py:562
 msgid "Preparando el diagnóstico (solo lectura)..."
 msgstr "Preparing the diagnostics (read only)..."
 
-#: app/ui/ventana_principal.py:560
+#: app/ui/ventana_principal.py:563
 msgid "Preparando el diagnóstico."
 msgstr "Preparing the diagnostics."
 
-#: app/ui/ventana_principal.py:563
+#: app/ui/ventana_principal.py:566
 msgid "Diagnóstico listo."
 msgstr "Diagnostics ready."
 
-#: app/ui/ventana_principal.py:564
+#: app/ui/ventana_principal.py:567
 msgid "Diagnóstico"
 msgstr "Diagnostics"
 
-#: app/ui/ventana_principal.py:564
+#: app/ui/ventana_principal.py:567
 msgid "&Informe (solo lectura, sin datos personales):"
 msgstr "&Report (read only, no personal data):"
 
-#: app/ui/ventana_principal.py:569
+#: app/ui/ventana_principal.py:572
 msgid "No hay ficha."
 msgstr "No profile."
 
-#: app/ui/ventana_principal.py:573
+#: app/ui/ventana_principal.py:576
 msgid "Ficha copiada al portapapeles."
 msgstr "Profile copied to the clipboard."
 
-#: app/ui/ventana_principal.py:634
+#: app/ui/ventana_principal.py:637
 msgid "Modo simulación activado: el teléfono de la lista es simulado y nada se envía a un móvil real."
 msgstr "Simulation mode on: the phone in the list is simulated and nothing is sent to a real phone."
 
-#: app/ui/ventana_principal.py:634
+#: app/ui/ventana_principal.py:637
 msgid "Modo simulación desactivado."
 msgstr "Simulation mode off."
 
-#: app/ui/ventana_principal.py:646
+#: app/ui/ventana_principal.py:649
 msgid "No se ha podido leer el nombre en clave de este teléfono. Arranque Android con la depuración USB autorizada."
 msgstr "Couldn't read this phone's codename. Start Android with USB debugging authorized."
 
-#: app/ui/ventana_principal.py:666
+#: app/ui/ventana_principal.py:669
 #, python-brace-format
 msgid "Ficha de {c} actualizada desde la wiki de LineageOS."
 msgstr "{c} profile updated from the LineageOS wiki."
 
-#: app/ui/ventana_principal.py:671
+#: app/ui/ventana_principal.py:674
 msgid "actualizar la ficha"
 msgstr "update the profile"
 
-#: app/ui/ventana_principal.py:741
+#: app/ui/ventana_principal.py:744
 msgid "Gracias. Se ha abierto la página de donaciones en el navegador."
 msgstr "Thank you. The donation page has opened in your browser."
 
@@ -6855,11 +6860,11 @@ msgstr "App &keyboard shortcuts"
 msgid "&Novedades de cada versión"
 msgstr "&What's new in each version"
 
-#: main.py:84
+#: main.py:113
 msgid "Error al iniciar"
 msgstr "Startup error"
 
-#: main.py:144
+#: main.py:173
 #, python-brace-format
 msgid ""
 "Se ha producido un error inesperado:\n"
@@ -6874,26 +6879,26 @@ msgstr ""
 "\n"
 "The app will try to keep running. The details are in Tools, Open the logs folder."
 
-#: main.py:205
+#: main.py:234
 #, python-brace-format
 msgid "{nombre} ya está en ejecución."
 msgstr "{nombre} is already running."
 
-#: main.py:215
+#: main.py:244
 #, python-brace-format
 msgid "Iniciando {nombre}"
 msgstr "Starting {nombre}"
 
-#: main.py:267
+#: main.py:305
 #, python-brace-format
 msgid "Los detalles están en {ruta}."
 msgstr "The details are in {ruta}."
 
-#: main.py:269
+#: main.py:307
 msgid "Compruebe que la carpeta «data» existe y no es de solo lectura."
 msgstr "Make sure the “data” folder exists and isn't read-only."
 
-#: main.py:271
+#: main.py:309
 msgid "No se pudo iniciar la aplicación."
 msgstr "Couldn't start the app."
 
