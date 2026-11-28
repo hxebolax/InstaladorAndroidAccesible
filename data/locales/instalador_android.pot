@@ -3,9 +3,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: instalador_android 1.0.3\n"
+"Project-Id-Version: instalador_android 1.0.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 13:28+0100\n"
+"POT-Creation-Date: 2026-11-28 14:02+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -167,7 +167,7 @@ msgstr ""
 msgid "Su método de instalación ({metodo}) no usa fastboot estándar; esta aplicación no lo automatiza."
 msgstr ""
 
-#: app/catalogo/catalogo.py:190 app/catalogo/modelos.py:122 app/catalogo/proveedores/roms.py:311 app/motor/ejecutor.py:543 app/services/controlador.py:200
+#: app/catalogo/catalogo.py:190 app/catalogo/modelos.py:122 app/catalogo/proveedores/roms.py:311 app/motor/ejecutor.py:615 app/services/controlador.py:200
 msgid "desconocido"
 msgstr ""
 
@@ -278,7 +278,7 @@ msgstr ""
 msgid "Fecha de compilación: {fecha}"
 msgstr ""
 
-#: app/catalogo/modelos.py:121 app/motor/ejecutor.py:543
+#: app/catalogo/modelos.py:121 app/motor/ejecutor.py:615
 msgid "desconocida"
 msgstr ""
 
@@ -1063,857 +1063,899 @@ msgstr ""
 msgid "SIN CONTROLADOR FUNCIONAL"
 msgstr ""
 
-#: app/motor/ejecutor.py:211
+#: app/motor/ejecutor.py:191
+#, python-brace-format
+msgid "Falta el archivo {n}: {r}"
+msgstr ""
+
+#: app/motor/ejecutor.py:197
+#, python-brace-format
+msgid "El archivo {n} no tiene su comprobación de integridad correcta."
+msgstr ""
+
+#: app/motor/ejecutor.py:204
+msgid "Dado por hecho por usted al reanudar (lo comprobó en el teléfono)."
+msgstr ""
+
+#: app/motor/ejecutor.py:210
+#, python-brace-format
+msgid "El paso «{t}» quedó con resultado desconocido: decida si lo da por hecho o lo repite."
+msgstr ""
+
+#: app/motor/ejecutor.py:215
+#, python-brace-format
+msgid "Reanudada desde el paso {n}."
+msgstr ""
+
+#: app/motor/ejecutor.py:283
 msgid "Se detendrá en cuanto termine la operación actual."
 msgstr ""
 
-#: app/motor/ejecutor.py:223
+#: app/motor/ejecutor.py:295
 msgid "El plan tiene bloqueos y no se puede ejecutar."
 msgstr ""
 
-#: app/motor/ejecutor.py:235
+#: app/motor/ejecutor.py:307
 #, python-brace-format
 msgid "El paso «{titulo}» quedó con resultado desconocido. No se repite automáticamente: revise el teléfono con el diagnóstico antes de decidir."
 msgstr ""
 
-#: app/motor/ejecutor.py:239
+#: app/motor/ejecutor.py:311
 #, python-brace-format
 msgid "Instalación detenida a petición suya antes de «{titulo}». Puede reanudarla desde el menú Instalación."
 msgstr ""
 
-#: app/motor/ejecutor.py:261
+#: app/motor/ejecutor.py:333
 #, python-brace-format
 msgid "Paso {n} de {total}: {titulo}."
 msgstr ""
 
-#: app/motor/ejecutor.py:266
+#: app/motor/ejecutor.py:338
 #, python-brace-format
 msgid "Operación desconocida: {op}"
 msgstr ""
 
-#: app/motor/ejecutor.py:270 app/motor/ejecutor.py:303 app/motor/ejecutor.py:354
+#: app/motor/ejecutor.py:342 app/motor/ejecutor.py:375 app/motor/ejecutor.py:426
 msgid "Cancelado por usted."
 msgstr ""
 
-#: app/motor/ejecutor.py:276
+#: app/motor/ejecutor.py:348
 #, python-brace-format
 msgid "Error inesperado: {error}"
 msgstr ""
 
-#: app/motor/ejecutor.py:286
+#: app/motor/ejecutor.py:358
 #, python-brace-format
 msgid "Hecho: {titulo}. {evidencia}"
 msgstr ""
 
-#: app/motor/ejecutor.py:287
+#: app/motor/ejecutor.py:359
 #, python-brace-format
 msgid "Omitido: {titulo}. {evidencia}"
 msgstr ""
 
-#: app/motor/ejecutor.py:288
+#: app/motor/ejecutor.py:360
 #, python-brace-format
 msgid "Ha fallado: {titulo}. {evidencia}"
 msgstr ""
 
-#: app/motor/ejecutor.py:289
+#: app/motor/ejecutor.py:361
 #, python-brace-format
 msgid "No se puede confirmar el resultado de {titulo}. {evidencia}"
 msgstr ""
 
-#: app/motor/ejecutor.py:313
+#: app/motor/ejecutor.py:385
 msgid "Confirmar teléfono"
-msgstr ""
-
-#: app/motor/ejecutor.py:314
-#, python-brace-format
-msgid "{motivo} ¿Es su teléfono el que aparece ahora con el serial {serial}?"
-msgstr ""
-
-#: app/motor/ejecutor.py:315
-msgid "Sí, es el mismo"
-msgstr ""
-
-#: app/motor/ejecutor.py:315
-msgid "No"
-msgstr ""
-
-#: app/motor/ejecutor.py:357
-msgid "Comprobando..."
-msgstr ""
-
-#: app/motor/ejecutor.py:361
-msgid "Todavía no se detecta el cambio en el teléfono. Siga esperando o repita las instrucciones."
 msgstr ""
 
 #: app/motor/ejecutor.py:386
 #, python-brace-format
-msgid "Falta el archivo «{nombre}» o no se ha verificado."
+msgid "{motivo} ¿Es su teléfono el que aparece ahora con el serial {serial}?"
 msgstr ""
 
-#: app/motor/ejecutor.py:388
-#, python-brace-format
-msgid "El archivo «{nombre}» no ha pasado la comprobación de integridad."
+#: app/motor/ejecutor.py:387
+msgid "Sí, es el mismo"
 msgstr ""
 
-#: app/motor/ejecutor.py:398
-msgid "La aplicación lo detectará por USB."
+#: app/motor/ejecutor.py:387
+msgid "No"
 msgstr ""
 
-#: app/motor/ejecutor.py:407
-#, python-brace-format
-msgid "Llevar el teléfono a {destino} con los botones"
-msgstr ""
-
-#: app/motor/ejecutor.py:409
-msgid "Si el teléfono está encendido, mantenga pulsado el botón de encendido unos 15 segundos hasta que se apague (o vibre al reiniciarse) y suéltelo."
-msgstr ""
-
-#: app/motor/ejecutor.py:410
-msgid "Use la combinación de botones de su teléfono."
-msgstr ""
-
-#: app/motor/ejecutor.py:411
-msgid "Cuando vibre, suelte los botones."
-msgstr ""
-
-#: app/motor/ejecutor.py:413
-msgid "La aplicación detectará el teléfono por USB en cuanto llegue."
-msgstr ""
-
-#: app/motor/ejecutor.py:414
-msgid "Ficha del dispositivo en la wiki de LineageOS"
-msgstr ""
-
-#: app/motor/ejecutor.py:424
-msgid "No se encuentra el teléfono elegido. Conéctelo y vuelva a intentarlo."
+#: app/motor/ejecutor.py:429
+msgid "Comprobando..."
 msgstr ""
 
 #: app/motor/ejecutor.py:433
+msgid "Todavía no se detecta el cambio en el teléfono. Siga esperando o repita las instrucciones."
+msgstr ""
+
+#: app/motor/ejecutor.py:458
 #, python-brace-format
-msgid "Modo actual: {modo}."
-msgstr ""
-
-#: app/motor/ejecutor.py:438
-#, python-brace-format
-msgid "Faltan archivos o no están verificados: {lista}"
-msgstr ""
-
-#: app/motor/ejecutor.py:439
-#, python-brace-format
-msgid "{n} archivos presentes y verificados."
-msgstr ""
-
-#: app/motor/ejecutor.py:445 app/ui/ventana_principal.py:131
-msgid "Batería"
-msgstr ""
-
-#: app/motor/ejecutor.py:445
-msgid "Sí"
-msgstr ""
-
-#: app/motor/ejecutor.py:445
-msgid "No, voy a cargarlo"
-msgstr ""
-
-#: app/motor/ejecutor.py:445
-#, python-brace-format
-msgid "No se pudo leer la batería. ¿Tiene al menos un {n} por ciento de carga?"
-msgstr ""
-
-#: app/motor/ejecutor.py:446
-msgid "Batería confirmada por usted."
-msgstr ""
-
-#: app/motor/ejecutor.py:446
-msgid "Cargue el teléfono y reanude la instalación."
-msgstr ""
-
-#: app/motor/ejecutor.py:448
-#, python-brace-format
-msgid "La batería está al {nivel} %. Cárguela por encima del {minimo} % y reanude."
-msgstr ""
-
-#: app/motor/ejecutor.py:449
-#, python-brace-format
-msgid "Batería al {nivel} %."
+msgid "Falta el archivo «{nombre}» o no se ha verificado."
 msgstr ""
 
 #: app/motor/ejecutor.py:460
 #, python-brace-format
+msgid "El archivo «{nombre}» no ha pasado la comprobación de integridad."
+msgstr ""
+
+#: app/motor/ejecutor.py:470
+msgid "La aplicación lo detectará por USB."
+msgstr ""
+
+#: app/motor/ejecutor.py:479
+#, python-brace-format
+msgid "Llevar el teléfono a {destino} con los botones"
+msgstr ""
+
+#: app/motor/ejecutor.py:481
+msgid "Si el teléfono está encendido, mantenga pulsado el botón de encendido unos 15 segundos hasta que se apague (o vibre al reiniciarse) y suéltelo."
+msgstr ""
+
+#: app/motor/ejecutor.py:482
+msgid "Use la combinación de botones de su teléfono."
+msgstr ""
+
+#: app/motor/ejecutor.py:483
+msgid "Cuando vibre, suelte los botones."
+msgstr ""
+
+#: app/motor/ejecutor.py:485
+msgid "La aplicación detectará el teléfono por USB en cuanto llegue."
+msgstr ""
+
+#: app/motor/ejecutor.py:486
+msgid "Ficha del dispositivo en la wiki de LineageOS"
+msgstr ""
+
+#: app/motor/ejecutor.py:496
+msgid "No se encuentra el teléfono elegido. Conéctelo y vuelva a intentarlo."
+msgstr ""
+
+#: app/motor/ejecutor.py:505
+#, python-brace-format
+msgid "Modo actual: {modo}."
+msgstr ""
+
+#: app/motor/ejecutor.py:510
+#, python-brace-format
+msgid "Faltan archivos o no están verificados: {lista}"
+msgstr ""
+
+#: app/motor/ejecutor.py:511
+#, python-brace-format
+msgid "{n} archivos presentes y verificados."
+msgstr ""
+
+#: app/motor/ejecutor.py:517 app/ui/ventana_principal.py:131
+msgid "Batería"
+msgstr ""
+
+#: app/motor/ejecutor.py:517
+msgid "Sí"
+msgstr ""
+
+#: app/motor/ejecutor.py:517
+msgid "No, voy a cargarlo"
+msgstr ""
+
+#: app/motor/ejecutor.py:517
+#, python-brace-format
+msgid "No se pudo leer la batería. ¿Tiene al menos un {n} por ciento de carga?"
+msgstr ""
+
+#: app/motor/ejecutor.py:518
+msgid "Batería confirmada por usted."
+msgstr ""
+
+#: app/motor/ejecutor.py:518
+msgid "Cargue el teléfono y reanude la instalación."
+msgstr ""
+
+#: app/motor/ejecutor.py:520
+#, python-brace-format
+msgid "La batería está al {nivel} %. Cárguela por encima del {minimo} % y reanude."
+msgstr ""
+
+#: app/motor/ejecutor.py:521
+#, python-brace-format
+msgid "Batería al {nivel} %."
+msgstr ""
+
+#: app/motor/ejecutor.py:532
+#, python-brace-format
 msgid "Firmware del fabricante con Android {v} ({id})."
 msgstr ""
 
-#: app/motor/ejecutor.py:461
+#: app/motor/ejecutor.py:533
 msgid "No se puede confirmar el firmware."
 msgstr ""
 
-#: app/motor/ejecutor.py:463
+#: app/motor/ejecutor.py:535
 msgid "Firmware"
 msgstr ""
 
-#: app/motor/ejecutor.py:464
+#: app/motor/ejecutor.py:536
 #, python-brace-format
 msgid "El teléfono tiene Android {v} ({id}). {texto} ¿Quiere continuar igualmente?"
 msgstr ""
 
-#: app/motor/ejecutor.py:465
+#: app/motor/ejecutor.py:537
 msgid "No, me detengo"
 msgstr ""
 
-#: app/motor/ejecutor.py:465
+#: app/motor/ejecutor.py:537
 msgid "Sí, sé que el firmware es el correcto"
 msgstr ""
 
-#: app/motor/ejecutor.py:468
+#: app/motor/ejecutor.py:540
 msgid "Firmware confirmado por usted (no se pudo comprobar)."
 msgstr ""
 
-#: app/motor/ejecutor.py:469
+#: app/motor/ejecutor.py:541
 msgid "Detenido para revisar el firmware."
 msgstr ""
 
-#: app/motor/ejecutor.py:476
+#: app/motor/ejecutor.py:548
 msgid "El teléfono informa de que el desbloqueo OEM está permitido."
 msgstr ""
 
-#: app/motor/ejecutor.py:478
+#: app/motor/ejecutor.py:550
 msgid "Permitir el desbloqueo OEM"
 msgstr ""
 
-#: app/motor/ejecutor.py:480
+#: app/motor/ejecutor.py:552
 msgid "Con TalkBack, abra Ajustes, Información del teléfono, y toque siete veces Número de compilación para activar las opciones para desarrolladores."
 msgstr ""
 
-#: app/motor/ejecutor.py:481
+#: app/motor/ejecutor.py:553
 msgid "Vuelva a Ajustes, Sistema, Opciones para desarrolladores."
 msgstr ""
 
-#: app/motor/ejecutor.py:482
+#: app/motor/ejecutor.py:554
 msgid "Active «Desbloqueo OEM» y confirme. Puede pedirle el PIN."
 msgstr ""
 
-#: app/motor/ejecutor.py:483
+#: app/motor/ejecutor.py:555
 msgid "Compruebe que «Depuración USB» sigue activada."
 msgstr ""
 
-#: app/motor/ejecutor.py:485
+#: app/motor/ejecutor.py:557
 msgid "La aplicación lo comprobará sola si el teléfono lo informa; si no, pulse «Ya lo he hecho»."
 msgstr ""
 
-#: app/motor/ejecutor.py:491
+#: app/motor/ejecutor.py:563
 msgid "Desbloqueo OEM permitido (comprobado)."
 msgstr ""
 
-#: app/motor/ejecutor.py:493
+#: app/motor/ejecutor.py:565
 msgid "Desbloqueo OEM confirmado por usted; se comprobará al desbloquear."
 msgstr ""
 
-#: app/motor/ejecutor.py:494
+#: app/motor/ejecutor.py:566
 msgid "No se confirmó el desbloqueo OEM."
 msgstr ""
 
-#: app/motor/ejecutor.py:501
+#: app/motor/ejecutor.py:573
 #, python-brace-format
 msgid "adb no pudo reiniciar el teléfono: {texto}"
 msgstr ""
 
-#: app/motor/ejecutor.py:502 app/motor/ejecutor.py:508 app/ui/dialogos_telefono.py:116
+#: app/motor/ejecutor.py:574 app/motor/ejecutor.py:580 app/ui/dialogos_telefono.py:116
 msgid "Orden de reinicio enviada."
 msgstr ""
 
-#: app/motor/ejecutor.py:507
+#: app/motor/ejecutor.py:579
 #, python-brace-format
 msgid "fastboot no pudo reiniciar: {motivo}"
 msgstr ""
 
-#: app/motor/ejecutor.py:529
+#: app/motor/ejecutor.py:601
 #, python-brace-format
 msgid "El teléfono está en: {modo}."
 msgstr ""
 
-#: app/motor/ejecutor.py:530
+#: app/motor/ejecutor.py:602
 #, python-brace-format
 msgid "El teléfono no llegó a {modo} a tiempo."
 msgstr ""
 
-#: app/motor/ejecutor.py:541
+#: app/motor/ejecutor.py:613
 #, python-brace-format
 msgid "El bootloader dice que el producto es «{p}»: no coincide con {c}."
 msgstr ""
 
-#: app/motor/ejecutor.py:543
+#: app/motor/ejecutor.py:615
 #, python-brace-format
 msgid "Producto {p}; desbloqueado: {u}; ranura activa: {r}."
 msgstr ""
 
-#: app/motor/ejecutor.py:549
+#: app/motor/ejecutor.py:621
 msgid "El bootloader ya está desbloqueado."
 msgstr ""
 
-#: app/motor/ejecutor.py:551
+#: app/motor/ejecutor.py:623
 msgid "Confirmar el desbloqueo en el teléfono"
 msgstr ""
 
-#: app/motor/ejecutor.py:552
+#: app/motor/ejecutor.py:624
 msgid "El teléfono pregunta si quiere desbloquear el bootloader."
 msgstr ""
 
-#: app/motor/ejecutor.py:552
+#: app/motor/ejecutor.py:624
 msgid "Use los botones de volumen para elegir la opción de desbloquear y el de encendido para confirmar."
 msgstr ""
 
-#: app/motor/ejecutor.py:553
+#: app/motor/ejecutor.py:625
 msgid "La aplicación detectará el reinicio."
 msgstr ""
 
-#: app/motor/ejecutor.py:560
+#: app/motor/ejecutor.py:632
 #, python-brace-format
 msgid "El bootloader rechazó el desbloqueo: {motivo}. ¿Está activado el desbloqueo OEM en Android?"
 msgstr ""
 
-#: app/motor/ejecutor.py:567
+#: app/motor/ejecutor.py:639
 msgid "El teléfono sigue en fastboot. Puede que no se confirmara en pantalla."
 msgstr ""
 
-#: app/motor/ejecutor.py:568
+#: app/motor/ejecutor.py:640
 msgid "Orden aceptada y el teléfono se ha reiniciado; se comprobará el desbloqueo."
 msgstr ""
 
-#: app/motor/ejecutor.py:573
+#: app/motor/ejecutor.py:645
 msgid "Bootloader desbloqueado (comprobado con fastboot)."
 msgstr ""
 
-#: app/motor/ejecutor.py:575
+#: app/motor/ejecutor.py:647
 msgid "El bootloader sigue bloqueado: quizá se eligió no desbloquear. Puede reanudar para intentarlo de nuevo."
 msgstr ""
 
-#: app/motor/ejecutor.py:576
+#: app/motor/ejecutor.py:648
 msgid "El bootloader no informa de su estado de desbloqueo."
 msgstr ""
 
-#: app/motor/ejecutor.py:581
+#: app/motor/ejecutor.py:653
 #, python-brace-format
 msgid "Escribiendo {p}..."
 msgstr ""
 
-#: app/motor/ejecutor.py:584
+#: app/motor/ejecutor.py:656
 #, python-brace-format
 msgid "{p} escrito: fastboot respondió OKAY."
 msgstr ""
 
-#: app/motor/ejecutor.py:586
+#: app/motor/ejecutor.py:658
 #, python-brace-format
 msgid "La escritura de {p} no terminó con normalidad."
 msgstr ""
 
-#: app/motor/ejecutor.py:587
+#: app/motor/ejecutor.py:659
 #, python-brace-format
 msgid "No se pudo escribir {p}: {motivo}"
 msgstr ""
 
-#: app/motor/ejecutor.py:593
+#: app/motor/ejecutor.py:665
 msgid "Particiones dinámicas preparadas (fastboot respondió OKAY)."
 msgstr ""
 
-#: app/motor/ejecutor.py:595
+#: app/motor/ejecutor.py:667
 msgid "La preparación de las particiones dinámicas no terminó con normalidad."
 msgstr ""
 
-#: app/motor/ejecutor.py:596
+#: app/motor/ejecutor.py:668
 #, python-brace-format
 msgid "No se pudieron preparar las particiones dinámicas: {m}"
 msgstr ""
 
-#: app/motor/ejecutor.py:602
+#: app/motor/ejecutor.py:674
 #, python-brace-format
 msgid "El teléfono no aceptó el arranque temporal: {motivo}"
 msgstr ""
 
-#: app/motor/ejecutor.py:605
+#: app/motor/ejecutor.py:677
 msgid "La imagen se envió, pero el recovery no apareció por USB."
 msgstr ""
 
-#: app/motor/ejecutor.py:606
+#: app/motor/ejecutor.py:678
 msgid "Recovery arrancado de forma temporal (no se ha escrito nada)."
 msgstr ""
 
-#: app/motor/ejecutor.py:623
+#: app/motor/ejecutor.py:695
 msgid "Recovery detectado tras «fastboot reboot recovery»."
 msgstr ""
 
-#: app/motor/ejecutor.py:625
+#: app/motor/ejecutor.py:697
 msgid "el recovery"
 msgstr ""
 
-#: app/motor/ejecutor.py:628 app/motor/ejecutor.py:718
+#: app/motor/ejecutor.py:700 app/motor/ejecutor.py:790
 msgid "Recovery detectado por USB."
 msgstr ""
 
-#: app/motor/ejecutor.py:629 app/motor/ejecutor.py:722
+#: app/motor/ejecutor.py:701 app/motor/ejecutor.py:794
 msgid "No se detectó el recovery."
 msgstr ""
 
-#: app/motor/ejecutor.py:635
+#: app/motor/ejecutor.py:707
 msgid "Falta samloader-rs en data/bin/samloader. Ejecute «entorno.bat preparar» o vuelva a instalar la aplicación."
 msgstr ""
 
-#: app/motor/ejecutor.py:642
+#: app/motor/ejecutor.py:714
 msgid "Llevar el Samsung al modo Download"
 msgstr ""
 
-#: app/motor/ejecutor.py:644
+#: app/motor/ejecutor.py:716
 msgid "Si el teléfono sigue encendido, apáguelo manteniendo pulsados Volumen abajo y encendido unos 10 segundos."
 msgstr ""
 
-#: app/motor/ejecutor.py:645
+#: app/motor/ejecutor.py:717
 msgid "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y Volumen abajo y conecte el cable USB."
 msgstr ""
 
-#: app/motor/ejecutor.py:646
+#: app/motor/ejecutor.py:718
 msgid "Aparece un aviso de Samsung: pulse una vez Volumen arriba para continuar (es la opción «Continue»)."
 msgstr ""
 
-#: app/motor/ejecutor.py:647
+#: app/motor/ejecutor.py:719
 msgid "Si la aplicación no lo detecta, compruebe que tiene instalado el controlador USB de Samsung en Windows."
 msgstr ""
 
-#: app/motor/ejecutor.py:649
+#: app/motor/ejecutor.py:721
 msgid "La aplicación lo comprueba con «samloader detect» (solo lectura)."
 msgstr ""
 
-#: app/motor/ejecutor.py:650 app/motor/ejecutor.py:691
+#: app/motor/ejecutor.py:722 app/motor/ejecutor.py:763
 msgid "Guía oficial de LineageOS para Samsung (recovery_install_samloader_rs)"
 msgstr ""
 
-#: app/motor/ejecutor.py:656
+#: app/motor/ejecutor.py:728
 #, python-brace-format
 msgid "Samsung detectado en modo Download (conexión USB «{b}»)."
 msgstr ""
 
-#: app/motor/ejecutor.py:657
+#: app/motor/ejecutor.py:729
 msgid "samloader-rs no detecta el teléfono en modo Download. Compruebe el controlador USB de Samsung y el cable."
 msgstr ""
 
-#: app/motor/ejecutor.py:665
+#: app/motor/ejecutor.py:737
 msgid "El teléfono ya no está en modo Download; no se ha escrito nada."
 msgstr ""
 
-#: app/motor/ejecutor.py:668
+#: app/motor/ejecutor.py:740
 msgid "samloader-rs terminó sin errores. El teléfono seguirá mostrando «Downloading... Do not turn off target»: es normal."
 msgstr ""
 
-#: app/motor/ejecutor.py:670
+#: app/motor/ejecutor.py:742
 #, python-brace-format
 msgid "samloader-rs devolvió un error al escribir el recovery: {t}"
 msgstr ""
 
-#: app/motor/ejecutor.py:681
+#: app/motor/ejecutor.py:753
 msgid "Volumen arriba y encendido"
 msgstr ""
 
-#: app/motor/ejecutor.py:683
+#: app/motor/ejecutor.py:755
 msgid "Forzar el reinicio y entrar en el recovery"
 msgstr ""
 
-#: app/motor/ejecutor.py:685
+#: app/motor/ejecutor.py:757
 msgid "Mantenga pulsados a la vez Volumen abajo y encendido, y no los suelte."
 msgstr ""
 
-#: app/motor/ejecutor.py:686
+#: app/motor/ejecutor.py:758
 msgid "Pasados unos 8 segundos el teléfono se apaga y la aplicación dirá «¡Ahora!»."
 msgstr ""
 
-#: app/motor/ejecutor.py:687
+#: app/motor/ejecutor.py:759
 #, python-brace-format
 msgid "En ese momento, sin soltar el botón de encendido, pase enseguida a la combinación del recovery: {c}"
 msgstr ""
 
-#: app/motor/ejecutor.py:688
+#: app/motor/ejecutor.py:760
 msgid "Suelte cuando la aplicación diga que ha detectado el recovery. Si arranca el sistema de Samsung, repita desde el modo Download: el sistema puede volver a poner su recovery."
 msgstr ""
 
-#: app/motor/ejecutor.py:690
+#: app/motor/ejecutor.py:762
 msgid "La aplicación detecta por USB el apagado y después el recovery."
 msgstr ""
 
-#: app/motor/ejecutor.py:700
+#: app/motor/ejecutor.py:772
 msgid "El teléfono sigue en modo Download."
 msgstr ""
 
-#: app/motor/ejecutor.py:701
+#: app/motor/ejecutor.py:773
 msgid "¡Ahora! Sin soltar encendido, cambie a la combinación del recovery."
 msgstr ""
 
-#: app/motor/ejecutor.py:720
+#: app/motor/ejecutor.py:792
 msgid "Ha arrancado el sistema de Samsung, que puede haber vuelto a poner su recovery. Vuelva al modo Download y reanude desde «Escribir Lineage Recovery»."
 msgstr ""
 
-#: app/motor/ejecutor.py:728
+#: app/motor/ejecutor.py:800
 msgid "ADB ya está activo en el recovery."
 msgstr ""
 
-#: app/motor/ejecutor.py:731
+#: app/motor/ejecutor.py:803
 msgid "ADB activo en el recovery (comprobado con una orden)."
 msgstr ""
 
-#: app/motor/ejecutor.py:734
+#: app/motor/ejecutor.py:806
 msgid "ADB activo en el recovery (con la secuencia alternativa)."
 msgstr ""
 
-#: app/motor/ejecutor.py:735
+#: app/motor/ejecutor.py:807
 msgid "No se pudo activar ADB en el recovery. Puede reanudar sin esta opción desde el asistente."
 msgstr ""
 
-#: app/motor/ejecutor.py:754
+#: app/motor/ejecutor.py:826
 msgid "Formato completado: el registro del recovery dice «Data wipe complete»."
 msgstr ""
 
-#: app/motor/ejecutor.py:755
+#: app/motor/ejecutor.py:827
 msgid "El registro del recovery dice que el formato falló."
 msgstr ""
 
-#: app/motor/ejecutor.py:757
+#: app/motor/ejecutor.py:829
 msgid "Formato confirmado por usted (sin ADB no se puede leer el registro)."
 msgstr ""
 
-#: app/motor/ejecutor.py:758
+#: app/motor/ejecutor.py:830
 msgid "No se pudo confirmar que el formato terminara."
 msgstr ""
 
-#: app/motor/ejecutor.py:763
+#: app/motor/ejecutor.py:835
 msgid "El recovery ya espera un paquete."
 msgstr ""
 
-#: app/motor/ejecutor.py:767
+#: app/motor/ejecutor.py:839
 msgid "Modo sideload activado con una orden (sin botones)."
 msgstr ""
 
-#: app/motor/ejecutor.py:770
+#: app/motor/ejecutor.py:842
 msgid "El recovery espera el paquete (modo sideload detectado)."
 msgstr ""
 
-#: app/motor/ejecutor.py:771
+#: app/motor/ejecutor.py:843
 msgid "El recovery no llegó al modo sideload."
 msgstr ""
 
-#: app/motor/ejecutor.py:785 app/motor/ejecutor.py:929
+#: app/motor/ejecutor.py:857 app/motor/ejecutor.py:1044
 #, python-brace-format
 msgid "Transferido aproximadamente el {p} %"
 msgstr ""
 
-#: app/motor/ejecutor.py:788
+#: app/motor/ejecutor.py:860
 #, python-brace-format
 msgid "{p} por ciento."
 msgstr ""
 
-#: app/motor/ejecutor.py:809
+#: app/motor/ejecutor.py:881
 msgid "La transferencia ha terminado o está a punto. "
 msgstr ""
 
-#: app/motor/ejecutor.py:818
+#: app/motor/ejecutor.py:890
 msgid "La transferencia no terminó a tiempo."
 msgstr ""
 
-#: app/motor/ejecutor.py:821
+#: app/motor/ejecutor.py:893
 msgid "Transferencia completa (Total xfer). El recovery la ha procesado; la instalación se confirmará con el registro o en el primer arranque."
 msgstr ""
 
-#: app/motor/ejecutor.py:824
+#: app/motor/ejecutor.py:896
 msgid "Transferencia terminada y el recovery se ha reiniciado (es lo esperado tras responder Yes)."
 msgstr ""
 
-#: app/motor/ejecutor.py:826
+#: app/motor/ejecutor.py:898
 msgid "El recovery rechazó la firma del paquete."
 msgstr ""
 
-#: app/motor/ejecutor.py:827 app/motor/ejecutor.py:944
+#: app/motor/ejecutor.py:899 app/motor/ejecutor.py:1061
 msgid "Transferencia finalizada; resultado de instalación pendiente de confirmar."
 msgstr ""
 
-#: app/motor/ejecutor.py:831
+#: app/motor/ejecutor.py:903
 msgid "El recovery no permite leer su registro; se comprobará todo en el primer arranque."
 msgstr ""
 
-#: app/motor/ejecutor.py:835
+#: app/motor/ejecutor.py:907
 msgid "El registro del recovery confirma la última instalación (estado 0, correcto)."
 msgstr ""
 
-#: app/motor/ejecutor.py:837
+#: app/motor/ejecutor.py:909
 msgid "El registro no contiene el estado de la instalación."
 msgstr ""
 
-#: app/motor/ejecutor.py:838
+#: app/motor/ejecutor.py:910
 #, python-brace-format
 msgid "El registro del recovery dice que la instalación terminó con el estado {e} ({nombre})."
 msgstr ""
 
-#: app/motor/ejecutor.py:845
+#: app/motor/ejecutor.py:917
 msgid "Orden de reinicio al sistema enviada."
 msgstr ""
 
-#: app/motor/ejecutor.py:854
+#: app/motor/ejecutor.py:926
 msgid "El teléfono se está reiniciando."
 msgstr ""
 
-#: app/motor/ejecutor.py:855
+#: app/motor/ejecutor.py:927
 msgid "El teléfono no se reinició."
-msgstr ""
-
-#: app/motor/ejecutor.py:869
-#, python-brace-format
-msgid "TWRP responde a órdenes ({v})."
-msgstr ""
-
-#: app/motor/ejecutor.py:872
-msgid "TWRP no responde."
-msgstr ""
-
-#: app/motor/ejecutor.py:877
-#, python-brace-format
-msgid "Formato hecho: {motivo}"
-msgstr ""
-
-#: app/motor/ejecutor.py:879
-#, python-brace-format
-msgid "El formato falló: {motivo}"
-msgstr ""
-
-#: app/motor/ejecutor.py:905
-msgid "adb (TWRP estaba en modo sideload)"
-msgstr ""
-
-#: app/motor/ejecutor.py:909
-msgid "TWRP"
-msgstr ""
-
-#: app/motor/ejecutor.py:912
-#, python-brace-format
-msgid "Reiniciado por {via}; el teléfono ha llegado al modo pedido."
-msgstr ""
-
-#: app/motor/ejecutor.py:916
-msgid "Reiniciado por adb en el segundo intento."
-msgstr ""
-
-#: app/motor/ejecutor.py:917
-msgid "El teléfono no llegó al modo pedido tras reiniciar desde TWRP."
-msgstr ""
-
-#: app/motor/ejecutor.py:925 app/ui/panel_recovery.py:271
-msgid "TWRP no pasó al modo sideload."
-msgstr ""
-
-#: app/motor/ejecutor.py:933
-msgid "Transferencia terminada, pero TWRP no volvió a responder."
 msgstr ""
 
 #: app/motor/ejecutor.py:941
 #, python-brace-format
+msgid "TWRP responde a órdenes ({v})."
+msgstr ""
+
+#: app/motor/ejecutor.py:944
+msgid "TWRP no responde."
+msgstr ""
+
+#: app/motor/ejecutor.py:949
+#, python-brace-format
+msgid "Formato hecho: {motivo}"
+msgstr ""
+
+#: app/motor/ejecutor.py:951
+#, python-brace-format
+msgid "El formato falló: {motivo}"
+msgstr ""
+
+#: app/motor/ejecutor.py:1003
+msgid "adb"
+msgstr ""
+
+#: app/motor/ejecutor.py:1007
+msgid "TWRP"
+msgstr ""
+
+#: app/motor/ejecutor.py:1011
+msgid "la orden reboot del recovery"
+msgstr ""
+
+#: app/motor/ejecutor.py:1018
+msgid "El teléfono ya estaba en el modo pedido."
+msgstr ""
+
+#: app/motor/ejecutor.py:1021
+msgid "adb (TWRP estaba en modo sideload)"
+msgstr ""
+
+#: app/motor/ejecutor.py:1026
+#, python-brace-format
+msgid "{via}, tras vaciar la cola de órdenes pendientes de TWRP"
+msgstr ""
+
+#: app/motor/ejecutor.py:1029
+#, python-brace-format
+msgid "Reiniciado por {via}; el teléfono ha llegado al modo pedido."
+msgstr ""
+
+#: app/motor/ejecutor.py:1030
+#, python-brace-format
+msgid "Reiniciado por {via} en el intento {n}."
+msgstr ""
+
+#: app/motor/ejecutor.py:1032
+msgid "El teléfono no llegó al modo pedido tras reiniciar desde TWRP."
+msgstr ""
+
+#: app/motor/ejecutor.py:1040 app/ui/panel_recovery.py:271
+msgid "TWRP no pasó al modo sideload."
+msgstr ""
+
+#: app/motor/ejecutor.py:1048
+msgid "Transferencia terminada, pero TWRP no volvió a responder."
+msgstr ""
+
+#: app/motor/ejecutor.py:1058
+#, python-brace-format
 msgid "Instalado: {motivo}"
 msgstr ""
 
-#: app/motor/ejecutor.py:943
+#: app/motor/ejecutor.py:1060
 #, python-brace-format
 msgid "La instalación falló: {motivo}"
 msgstr ""
 
-#: app/motor/ejecutor.py:958
+#: app/motor/ejecutor.py:1075
 #, python-brace-format
 msgid "La ranura activa ha pasado de {a} a {b}: la ROM se instaló."
 msgstr ""
 
-#: app/motor/ejecutor.py:960
+#: app/motor/ejecutor.py:1077
 #, python-brace-format
 msgid "La ranura activa sigue siendo {a}: la instalación no se puede confirmar."
 msgstr ""
 
-#: app/motor/ejecutor.py:961
+#: app/motor/ejecutor.py:1078
 msgid "El bootloader no informa de la ranura activa."
 msgstr ""
 
-#: app/motor/ejecutor.py:984
+#: app/motor/ejecutor.py:1101
 msgid "Primer arranque en curso. Puede tardar hasta 15 minutos; la aplicación le avisará."
 msgstr ""
 
-#: app/motor/ejecutor.py:987
+#: app/motor/ejecutor.py:1104
 msgid "Android ha arrancado y confía en este PC."
 msgstr ""
 
-#: app/motor/ejecutor.py:990
+#: app/motor/ejecutor.py:1107
 msgid "Android no respondió por USB a tiempo. Si el teléfono ha arrancado, active TalkBack con las teclas de volumen como se indica."
 msgstr ""
 
-#: app/motor/ejecutor.py:999
+#: app/motor/ejecutor.py:1116
 msgid "TalkBack activo y voz configurada."
 msgstr ""
 
-#: app/motor/ejecutor.py:1000
+#: app/motor/ejecutor.py:1117
 msgid "Configuración aplicada con avisos."
 msgstr ""
 
-#: app/motor/ejecutor.py:1004
+#: app/motor/ejecutor.py:1121
 msgid "Activar TalkBack en el asistente de Android"
 msgstr ""
 
-#: app/motor/ejecutor.py:1006
+#: app/motor/ejecutor.py:1123
 msgid "Espere a que el teléfono termine de arrancar: vibrará y mostrará el asistente de bienvenida."
 msgstr ""
 
-#: app/motor/ejecutor.py:1007
+#: app/motor/ejecutor.py:1124
 msgid "Mantenga pulsadas a la vez las dos teclas de volumen durante unos tres segundos."
 msgstr ""
 
-#: app/motor/ejecutor.py:1008
+#: app/motor/ejecutor.py:1125
 msgid "La primera vez, Android lee un aviso. Suelte y vuelva a mantener las dos teclas de volumen otros tres segundos: TalkBack se activa y empieza a hablar."
 msgstr ""
 
-#: app/motor/ejecutor.py:1009
+#: app/motor/ejecutor.py:1126
 msgid "Si no habla, compruebe que el volumen multimedia no está al mínimo."
 msgstr ""
 
-#: app/motor/ejecutor.py:1011
+#: app/motor/ejecutor.py:1128
 msgid "Este atajo funciona si la ROM o las GApps instaladas incluyen TalkBack (por ejemplo MindTheGapps)."
 msgstr ""
 
-#: app/motor/ejecutor.py:1012
+#: app/motor/ejecutor.py:1129
 msgid "Ayuda de accesibilidad de Google y código AOSP AccessibilityShortcutController"
 msgstr ""
 
-#: app/motor/ejecutor.py:1027
+#: app/motor/ejecutor.py:1144
 msgid "Extrayendo la imagen de GrapheneOS (unos 2 GB; tarda unos minutos)..."
 msgstr ""
 
-#: app/motor/ejecutor.py:1028
+#: app/motor/ejecutor.py:1145
 msgid "Extrayendo"
 msgstr ""
 
-#: app/motor/ejecutor.py:1032
+#: app/motor/ejecutor.py:1149
 #, python-brace-format
 msgid "El script de instalación no se puede usar: {e}. No se ha escrito nada."
 msgstr ""
 
-#: app/motor/ejecutor.py:1038
+#: app/motor/ejecutor.py:1155
 #, python-brace-format
 msgid "Orden {n} de {t}: {o}"
 msgstr ""
 
-#: app/motor/ejecutor.py:1045
+#: app/motor/ejecutor.py:1162
 #, python-brace-format
 msgid "El teléfono no cumple «{o}» (tiene «{v}»)."
 msgstr ""
 
-#: app/motor/ejecutor.py:1046 app/motor/ejecutor.py:1068
+#: app/motor/ejecutor.py:1163 app/motor/ejecutor.py:1185
 msgid "No se ha escrito nada."
 msgstr ""
 
-#: app/motor/ejecutor.py:1052
+#: app/motor/ejecutor.py:1169
 #, python-brace-format
 msgid "El teléfono no volvió al bootloader tras «{o}»."
 msgstr ""
 
-#: app/motor/ejecutor.py:1066
+#: app/motor/ejecutor.py:1183
 #, python-brace-format
 msgid "Falló «{o}»: {d}"
 msgstr ""
 
-#: app/motor/ejecutor.py:1070
+#: app/motor/ejecutor.py:1187
 #, python-brace-format
 msgid "GrapheneOS escrito: las {n} órdenes del script oficial respondieron OKAY."
 msgstr ""
 
-#: app/motor/ejecutor.py:1074
+#: app/motor/ejecutor.py:1191
 msgid "El bootloader ya está bloqueado."
 msgstr ""
 
-#: app/motor/ejecutor.py:1076
+#: app/motor/ejecutor.py:1193
 msgid "Confirmar el bloqueo del bootloader en el teléfono"
 msgstr ""
 
-#: app/motor/ejecutor.py:1078
+#: app/motor/ejecutor.py:1195
 msgid "El teléfono pregunta si quiere bloquear el bootloader. La opción seleccionada es la de no bloquear."
 msgstr ""
 
-#: app/motor/ejecutor.py:1079
+#: app/motor/ejecutor.py:1196
 msgid "Pulse Volumen abajo (o Volumen arriba) una vez para seleccionar la opción de bloquear."
 msgstr ""
 
-#: app/motor/ejecutor.py:1080
+#: app/motor/ejecutor.py:1197
 msgid "Pulse una vez el botón de encendido para confirmar. El teléfono se borra otra vez y vuelve al bootloader."
 msgstr ""
 
-#: app/motor/ejecutor.py:1082
+#: app/motor/ejecutor.py:1199
 msgid "La aplicación comprobará por USB que el bootloader queda bloqueado."
 msgstr ""
 
-#: app/motor/ejecutor.py:1083
+#: app/motor/ejecutor.py:1200
 msgid "Guía de instalación de GrapheneOS (grapheneos.org/install/cli)"
 msgstr ""
 
-#: app/motor/ejecutor.py:1089
+#: app/motor/ejecutor.py:1206
 #, python-brace-format
 msgid "El bootloader rechazó el bloqueo: {m}"
 msgstr ""
 
-#: app/motor/ejecutor.py:1098
+#: app/motor/ejecutor.py:1215
 msgid "Bootloader bloqueado (comprobado con fastboot)."
 msgstr ""
 
-#: app/motor/ejecutor.py:1099
+#: app/motor/ejecutor.py:1216
 msgid "No se pudo comprobar que el bootloader quedara bloqueado."
 msgstr ""
 
-#: app/motor/ejecutor.py:1103
+#: app/motor/ejecutor.py:1220
 msgid "Primer arranque de GrapheneOS con TalkBack"
 msgstr ""
 
-#: app/motor/ejecutor.py:1105
+#: app/motor/ejecutor.py:1222
 msgid "El teléfono arranca GrapheneOS. Si se para en una pantalla del bootloader, pulse una vez el botón de encendido (opción Start)."
 msgstr ""
 
-#: app/motor/ejecutor.py:1106
+#: app/motor/ejecutor.py:1223
 msgid "En el asistente de bienvenida, mantenga pulsadas a la vez las dos teclas de volumen unos tres segundos. La primera vez se lee un aviso: vuelva a mantenerlas otros tres segundos y TalkBack se activa."
 msgstr ""
 
-#: app/motor/ejecutor.py:1107
+#: app/motor/ejecutor.py:1224
 msgid "La voz de GrapheneOS es solo en inglés de Estados Unidos: el asistente hablará en inglés. Deje el idioma en inglés durante el asistente."
 msgstr ""
 
-#: app/motor/ejecutor.py:1108
+#: app/motor/ejecutor.py:1225
 msgid "Al terminar el asistente, active la depuración USB (Ajustes, Acerca del teléfono, tocar siete veces Número de compilación; después Sistema, Opciones para desarrolladores, Depuración USB) y conecte el teléfono."
 msgstr ""
 
-#: app/motor/ejecutor.py:1109
+#: app/motor/ejecutor.py:1226
 msgid "Después, en esta aplicación, Herramientas, Gestor del teléfono, instale la voz española (eSpeak NG o RHVoice) y cambie el idioma."
 msgstr ""
 
-#: app/motor/ejecutor.py:1111
+#: app/motor/ejecutor.py:1228
 msgid "Pulse «Ya lo he hecho» cuando TalkBack esté hablando."
 msgstr ""
 
-#: app/motor/ejecutor.py:1112
+#: app/motor/ejecutor.py:1229
 msgid "grapheneos.org/usage#accessibility y foro oficial de GrapheneOS"
 msgstr ""
 
-#: app/motor/ejecutor.py:1122
+#: app/motor/ejecutor.py:1239
 msgid "Instrucciones del primer arranque dadas."
 msgstr ""
 
-#: app/motor/ejecutor.py:1127
+#: app/motor/ejecutor.py:1244
 #, python-brace-format
 msgid "Informe guardado en {ruta}."
 msgstr ""
 
-#: app/motor/ejecutor.py:1130
+#: app/motor/ejecutor.py:1247
 #, python-brace-format
 msgid "Informe de la instalación {id}"
 msgstr ""
 
-#: app/motor/ejecutor.py:1135
+#: app/motor/ejecutor.py:1252
 #, python-brace-format
 msgid "Paso {n} de {t}: {titulo} — {estado}. {evidencia}"
 msgstr ""
 
-#: app/motor/ejecutor.py:1138 app/ui/dialogo_instalacion.py:304
+#: app/motor/ejecutor.py:1255 app/ui/dialogo_instalacion.py:344
 msgid "Historial:"
 msgstr ""
 
@@ -3439,7 +3481,7 @@ msgstr ""
 msgid "Tipo: {t}"
 msgstr ""
 
-#: app/services/gestor.py:147 app/ui/dialogo_instalacion.py:299
+#: app/services/gestor.py:147 app/ui/dialogo_instalacion.py:339
 #, python-brace-format
 msgid "Estado: {e}"
 msgstr ""
@@ -4647,42 +4689,92 @@ msgstr ""
 msgid "Comprobando en el teléfono..."
 msgstr ""
 
-#: app/ui/dialogo_instalacion.py:292
+#: app/ui/dialogo_instalacion.py:299
+#, python-brace-format
+msgid "El paso «{t}» escribe en el teléfono y su resultado quedó desconocido. No se repite solo. Si ha comprobado que se hizo bien, puede darlo por hecho; si no, repetirlo."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:303
+msgid "Resultado desconocido"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:304
+msgid "&Darlo por hecho"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:304
+msgid "&Repetirlo"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:313
+#, python-brace-format
+msgid ""
+"No se puede reanudar: {p}\n"
+"\n"
+"Vuelva a abrir el asistente: descargará lo que falte."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:314 app/ui/dialogo_instalacion.py:320
+msgid "Reanudar"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:320
+msgid "Conecte el mismo teléfono de esta instalación y vuelva a intentarlo."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:322
+msgid "reanudado"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:332
 msgid "No hay instalaciones guardadas."
 msgstr ""
 
-#: app/ui/dialogo_instalacion.py:292 app/ui/dialogo_instalacion.py:295
+#: app/ui/dialogo_instalacion.py:332 app/ui/dialogo_instalacion.py:335
 msgid "Instalaciones"
 msgstr ""
 
-#: app/ui/dialogo_instalacion.py:294
+#: app/ui/dialogo_instalacion.py:334
 #, python-brace-format
 msgid "{id}: {estado}, paso {n} de {t}"
 msgstr ""
 
-#: app/ui/dialogo_instalacion.py:295
+#: app/ui/dialogo_instalacion.py:335
 msgid "Instalaciones guardadas (la más reciente primero):"
 msgstr ""
 
-#: app/ui/dialogo_instalacion.py:299
+#: app/ui/dialogo_instalacion.py:339
 #, python-brace-format
 msgid "Instalación {id}"
 msgstr ""
 
-#: app/ui/dialogo_instalacion.py:303
+#: app/ui/dialogo_instalacion.py:343
 #, python-brace-format
 msgid "Paso {n}: {titulo} — {estado}. {evidencia}"
 msgstr ""
 
-#: app/ui/dialogo_instalacion.py:310
-msgid "Para reanudar, vuelva a abrir el asistente con el mismo teléfono: la aplicación descargará solo lo que falte, volverá a identificar el teléfono y empezará desde su estado actual. Los pasos de escritura con resultado desconocido no se repiten automáticamente."
+#: app/ui/dialogo_instalacion.py:351
+#, python-brace-format
+msgid "La instalación {id} se quedó en el paso {n}, «{t}». ¿Qué quiere hacer?"
 msgstr ""
 
-#: app/ui/dialogo_instalacion.py:317
+#: app/ui/dialogo_instalacion.py:352 app/ui/dialogo_instalacion.py:371
 msgid "Instalación guardada"
 msgstr ""
 
-#: app/ui/dialogo_instalacion.py:317
+#: app/ui/dialogo_instalacion.py:353
+msgid "&Reanudar desde ese paso"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:353
+msgid "&Ver el informe"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:364
+msgid "Para reanudar, vuelva a abrir el asistente con el mismo teléfono: la aplicación descargará solo lo que falte, volverá a identificar el teléfono y empezará desde su estado actual. Los pasos de escritura con resultado desconocido no se repiten automáticamente."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:371
 msgid "&Detalle:"
 msgstr ""
 

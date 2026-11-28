@@ -186,3 +186,82 @@ def test_twrp_reiniciar_no_da_por_hecho_si_no_llega(tmp_path, monkeypatch):
 	monkeypatch.setattr(telefono, "reiniciar_a", lambda modo: None)
 	paso = next(p for p in plan.pasos if p.operacion == "twrp_reiniciar" and p.parametros.get("modo") == "bootloader")
 	assert ejecutor._op_twrp_reiniciar(paso).estado == EstadoPaso.FALLIDO
+
+
+def test_twrp_con_la_cola_atascada_se_vacia_y_reinicia(tmp_path):
+	"""Caso real del 28-11-2026: tras un cierre de TWRP, su cola tenía «sideload» y
+	«reboot bootloader»; el reinicio no llegaba nunca. Hay que vaciar la cola."""
+	estado = EstadoSimulado(desbloqueado=True, modo="recovery", recovery_temporal="twrp", cola_twrp_atascada=True)
+	telefono, plan, ejecutor, _interfaz = _preparar(tmp_path, "twrp_temporal", estado)
+	paso = next(p for p in plan.pasos if p.operacion == "twrp_reiniciar" and p.parametros.get("modo") == "bootloader")
+	resultado = ejecutor._op_twrp_reiniciar(paso)
+	assert resultado.estado == EstadoPaso.HECHO, resultado.evidencia
+	assert telefono.estado.modo == "bootloader"
+	assert "cola" in resultado.evidencia
+
+
+def test_tras_instalar_con_twrp_se_vacia_su_cola(tmp_path):
+	estado = EstadoSimulado(desbloqueado=True, modo="bootloader", autorizado=False)
+	telefono, plan, ejecutor, _interfaz = _preparar(tmp_path, "twrp_temporal", estado)
+	ordenes = []
+	original = telefono.adb.shell_interno
+	telefono.adb.shell_interno = lambda serial, orden, tiempo=60: (ordenes.append(orden), original(serial, orden, tiempo))[1]
+	assert ejecutor.ejecutar() == "completada"
+	assert any("openrecoveryscript" in o for o in ordenes)
+
+
+def test_reanudar_una_instalacion_guardada_sin_volver_a_formatear(tmp_path, monkeypatch):
+	"""Lo que pasó el 28-11-2026: fallo tras instalar la ROM; hay que seguir desde ahí."""
+	from app.motor.ejecutor import SeleccionReanudada, Sesion, preparar_reanudacion
+
+	estado = EstadoSimulado(desbloqueado=True, modo="bootloader", autorizado=False)
+	telefono, plan, ejecutor, interfaz = _preparar(tmp_path, "twrp_temporal", estado)
+	for nombre, ruta in ejecutor.recursos.rutas.items():
+		ruta.with_name(ruta.name + ".verificado.json").write_text('{"correcto": true}', encoding="utf-8")
+	# Tras instalar la ROM, TWRP se queda con la cola atascada y no se deja reiniciar ni con adb.
+	original = ejecutor._vaciar_cola_twrp
+	monkeypatch.setattr(ejecutor, "_vaciar_cola_twrp", lambda: False)
+	original_sideload = ejecutor._op_twrp_sideload
+
+	def sideload_y_atasco(paso):
+		resultado = original_sideload(paso)
+		if paso.parametros.get("artefacto") == "rom":
+			telefono.estado.cola_twrp_atascada = True
+		return resultado
+
+	monkeypatch.setattr(ejecutor, "_op_twrp_sideload", sideload_y_atasco)
+	assert ejecutor.ejecutar() in ("fallida", "detenida")
+	guardada = Sesion.cargar(ejecutor.sesion.ruta)
+	assert guardada.reanudable and guardada.paso_pendiente().operacion == "twrp_reiniciar"
+	assert guardada.opciones.get("ruta") == "twrp_temporal" and "rom" in guardada.recursos
+	formateos = sum(1 for p in guardada.pasos if p.operacion == "twrp_formatear" and p.estado == EstadoPaso.HECHO)
+	# Se reanuda con el motor corregido (vacía la cola).
+	recursos, problemas = preparar_reanudacion(guardada)
+	assert not problemas, problemas
+	from app.dispositivos.inventario import Inventario
+	from app.motor.ejecutor import Ejecutor
+
+	segundo = Ejecutor(plan, ejecutor.perfil, ejecutor.dispositivo, SeleccionReanudada(guardada.opciones), recursos, Inventario(telefono.adb, telefono.fastboot), telefono.adb, telefono.fastboot, interfaz, sesion=guardada, reloj=ejecutor._reloj, dormir=ejecutor._dormir)
+	assert segundo.ejecutar() == "completada", [(p.titulo, p.estado, p.evidencia) for p in guardada.pasos if p.estado != EstadoPaso.HECHO]
+	assert sum(1 for p in guardada.pasos if p.operacion == "twrp_formatear" and p.estado == EstadoPaso.HECHO) == formateos == 1
+	assert telefono.estado.instalados.count("rom") == 1, "la ROM no se vuelve a instalar"
+
+
+def test_reanudar_no_repite_solo_un_paso_desconocido(tmp_path):
+	from app.motor.ejecutor import Sesion, preparar_reanudacion
+	from app.motor.pasos import EstadoPaso as E
+
+	_telefono, plan, ejecutor, _interfaz = _preparar(tmp_path, "twrp_temporal", EstadoSimulado(desbloqueado=True, modo="bootloader"))
+	sesion = ejecutor.sesion
+	for nombre, ruta in ejecutor.recursos.rutas.items():
+		ruta.with_name(ruta.name + ".verificado.json").write_text('{"correcto": true}', encoding="utf-8")
+	escritura = next(i for i, p in enumerate(sesion.pasos) if p.operacion == "twrp_sideload")
+	sesion.indice = escritura
+	sesion.pasos[escritura].estado = E.DESCONOCIDO
+	sesion.estado = "resultado_desconocido"
+	sesion.guardar()
+	_recursos, problemas = preparar_reanudacion(Sesion.cargar(sesion.ruta))
+	assert problemas and "desconocido" in problemas[0]
+	cargada = Sesion.cargar(sesion.ruta)
+	_recursos, problemas = preparar_reanudacion(cargada, "hecho")
+	assert not problemas and cargada.indice == escritura + 1

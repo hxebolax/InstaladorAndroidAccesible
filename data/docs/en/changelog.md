@@ -2,6 +2,11 @@
 
 Each version has its own section, from newest to oldest.
 
+## Version 1.0.5 - 2026-11-28
+
+- Fixed (TWRP path): after installing the ROM, TWRP 3.7.0 closes halfway and, when it comes back, repeats the “sideload” command still in its queue; that command blocked the reboot to the bootloader and the installation stopped at “Go back to the bootloader”. The application now clears that queue after each installation and before rebooting, reboots over adb and, if that does not work, tries two other ways. Verified on a real OnePlus 6.
+- New: an installation that stopped or failed can be **resumed from the step where it stopped** (Installation, Resume or review an installation), with the same already-checked files and without formatting again. A step that writes to the phone and ended with an unknown result is never repeated automatically: you decide whether to mark it as done or repeat it.
+
 ## Version 1.0.4 - 2026-11-28
 
 - First complete automatic update: from 1.0.3, Help, Check for updates downloads it, verifies its signature, closes adb, installs it while keeping your `data` folder, and reopens the program.

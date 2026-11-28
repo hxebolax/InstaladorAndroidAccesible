@@ -55,7 +55,10 @@ class EstadoSimulado:
 	max_descarga: str = "0xf900000"
 	ordenes_fastboot: list[str] = field(default_factory=list)
 	servidor_sin_clave: bool = False
-	ab: bool = True  # el recovery pregunta por la ranura tras instalar la ROM  # servidor de adb arrancado por otro programa
+	ab: bool = True  # el recovery pregunta por la ranura tras instalar la ROM
+	# Cola de TWRP con un «sideload» viejo tras un cierre a medias (caso real 28-11-2026):
+	# mientras exista, ningún reinicio pedido en recovery llega a hacerse.
+	cola_twrp_atascada: bool = False  # servidor de adb arrancado por otro programa
 
 
 def _r(args: list[str], codigo: int = 0, salida: str = "", errores: str = "") -> ResultadoProceso:
@@ -258,12 +261,20 @@ class AdbSimulado(GestorAdbSimulado):
 			e.modo = "sideload"
 			return _r(args, 0, "Starting ADB sideload feature...")
 		if orden[:1] == ["reboot"]:
+			if e.cola_twrp_atascada:
+				return _r(args, 0)  # se pone en cola detrás del sideload viejo: no pasa nada
 			destino = orden[1] if len(orden) > 1 else "sistema"
 			self.t.reiniciar_a({"bootloader": "bootloader", "recovery": "recovery", "sistema": "sistema"}.get(destino, destino))
 			return _r(args, 0)
 		return _r(args, 0)
 
 	def shell_interno(self, serial: str, orden: str, tiempo: float = 60.0) -> ResultadoProceso:
+		e = self.e
+		if "rm -f /tmp/openrecoveryscript" in orden and e.modo == "recovery":
+			e.cola_twrp_atascada = False
+		elif orden.startswith("reboot") and e.modo == "recovery" and not e.cola_twrp_atascada:
+			partes = orden.split()
+			self.t.reiniciar_a(partes[1] if len(partes) > 1 else "sistema")
 		return _r(["shell", orden], 0)
 
 	def bateria(self, serial: str) -> dict[str, str]:
@@ -273,6 +284,8 @@ class AdbSimulado(GestorAdbSimulado):
 		e = self.e
 		if self.estado(serial) == "desconocido":
 			return _r(["reboot", modo], 1, errores="error: device unauthorized.")
+		if e.cola_twrp_atascada and e.modo == "recovery":
+			return _r(["reboot", modo], 0)  # TWRP se reinicia a sí mismo y vuelve a su pantalla
 		if modo == "sideload":
 			self.t.reiniciar_a("recovery")
 			e.modo = "sideload"

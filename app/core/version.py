@@ -9,7 +9,7 @@ Para publicar una versión nueva solo se cambia ``APP_VERSION`` aquí.
 NOMBRE_APLICACION = "Instalador Android Accesible"
 # Identificador sin espacios: ejecutable, instancia única, carpeta de compilación.
 ID_APLICACION = "InstaladorAndroidAccesible"
-APP_VERSION = "1.0.4"
+APP_VERSION = "1.0.5"
 # Autoría y enlaces (Acerca de, «Invítame a un café», actualizaciones).
 AUTOR = "Héctor J. Benítez Corredera"
 ANIO_COPYRIGHT = "2026"

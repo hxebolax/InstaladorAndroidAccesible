@@ -106,6 +106,16 @@ class Sesion:
 	creada: float = field(default_factory=time.time)
 	historial: list[str] = field(default_factory=list)
 	ranura_inicial: str | None = None
+	# Para reanudar desde la aplicación sin volver a empezar (y sin repetir el formateo).
+	recursos: dict[str, str] = field(default_factory=dict)
+	opciones: dict = field(default_factory=dict)
+
+	@property
+	def reanudable(self) -> bool:
+		return self.estado in ("detenida", "fallida", "resultado_desconocido", "en_curso") and bool(self.recursos)
+
+	def paso_pendiente(self) -> Paso | None:
+		return self.pasos[self.indice] if 0 <= self.indice < len(self.pasos) else None
 
 	@property
 	def ruta(self) -> Path:
@@ -123,6 +133,8 @@ class Sesion:
 			"creada": self.creada,
 			"historial": self.historial[-500:],
 			"ranura_inicial": self.ranura_inicial,
+			"recursos": self.recursos,
+			"opciones": self.opciones,
 		}
 		temporal = self.ruta.with_name(self.ruta.name + ".tmp")
 		temporal.write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -144,6 +156,64 @@ def sesiones_guardadas() -> list[Sesion]:
 		except (OSError, ValueError, TypeError):
 			log.warning("Sesión ilegible: %s", ruta)
 	return resultado
+
+
+class SeleccionReanudada:
+	"""Lo que el motor necesita de la selección original al reanudar una sesión guardada."""
+
+	def __init__(self, opciones: dict) -> None:
+		self.autorizar_pc = bool(opciones.get("autorizar_pc", True))
+		self.configurar_accesibilidad = bool(opciones.get("configurar_accesibilidad", True))
+		self.idioma = str(opciones.get("idioma", "es-ES"))
+		self.paquete_accesible = bool(opciones.get("paquete_accesible", True))
+		self.ruta = str(opciones.get("ruta", ""))
+
+
+def preparar_reanudacion(sesion: Sesion, desconocido: str = "") -> tuple[Recursos, list[str]]:
+	"""Deja la sesión lista para seguir desde su paso pendiente.
+
+	- Los archivos tienen que seguir en su sitio y con su verificación correcta.
+	- Un paso fallido se vuelve a intentar (los pasos comprueban el estado real
+	  del teléfono antes de actuar).
+	- Un paso con resultado DESCONOCIDO nunca se repite solo: ``desconocido``
+	  dice qué ha decidido la persona: «hecho» (lo comprobó) o «repetir».
+
+	Devuelve los recursos y la lista de problemas (vacía si se puede seguir).
+	"""
+	from app.catalogo.artefactos import verificacion_guardada
+
+	problemas: list[str] = []
+	rutas: dict[str, Path] = {}
+	verificados: dict[str, bool] = {}
+	for nombre, texto in sesion.recursos.items():
+		ruta = Path(texto)
+		if not ruta.is_file():
+			problemas.append(_("Falta el archivo {n}: {r}").format(n=nombre, r=ruta.name))
+			continue
+		guardada = verificacion_guardada(ruta)
+		# El paquete accesible lo genera la propia aplicación (no hay hash publicado).
+		verificados[nombre] = nombre == "paquete_accesible" or bool(guardada and guardada.get("correcto"))
+		if not verificados[nombre]:
+			problemas.append(_("El archivo {n} no tiene su comprobación de integridad correcta.").format(n=ruta.name))
+		rutas[nombre] = ruta
+	paso = sesion.paso_pendiente()
+	if paso is not None and not problemas:
+		if paso.estado in (EstadoPaso.DESCONOCIDO, EstadoPaso.EN_CURSO) and not paso.riesgo.repetible:
+			if desconocido == "hecho":
+				paso.estado = EstadoPaso.HECHO
+				paso.evidencia = _("Dado por hecho por usted al reanudar (lo comprobó en el teléfono).")
+				sesion.indice += 1
+			elif desconocido == "repetir":
+				paso.estado = EstadoPaso.PENDIENTE
+				paso.evidencia = ""
+			else:
+				problemas.append(_("El paso «{t}» quedó con resultado desconocido: decida si lo da por hecho o lo repite.").format(t=paso.titulo))
+		elif paso.estado != EstadoPaso.HECHO:
+			paso.estado = EstadoPaso.PENDIENTE
+			paso.evidencia = ""
+	if not problemas:
+		sesion.historial.append(time.strftime("%H:%M:%S ") + _("Reanudada desde el paso {n}.").format(n=sesion.indice + 1))
+	return Recursos(rutas, verificados), problemas
 
 
 class Detenido(Exception):
@@ -201,6 +271,8 @@ class Ejecutor:
 			codename=perfil.codename,
 			seleccion_resumen=plan.resumen,
 			pasos=plan.pasos,
+			recursos={nombre: str(ruta) for nombre, ruta in recursos.rutas.items()},
+			opciones={clave: getattr(seleccion, clave) for clave in ("autorizar_pc", "configurar_accesibilidad", "idioma", "paquete_accesible", "ruta") if hasattr(seleccion, clave)},
 		)
 		self.informe_accesibilidad = None
 
@@ -879,41 +951,84 @@ class Ejecutor:
 			return ResultadoPaso.fallido(_("El formato falló: {motivo}").format(motivo=resultado.motivo), resultado.registro_nuevo[-600:])
 		return ResultadoPaso.desconocido(resultado.motivo, resultado.registro_nuevo[-600:])
 
+	# Órdenes pendientes de TWRP (OpenRecoveryScript). Si TWRP se cierra a medias
+	# (le pasa a la 3.7.0 tras instalar Android 15, por un fallo de MTP), al volver
+	# a arrancar ejecuta otra vez lo que quedó en la cola: un «sideload» antiguo se
+	# queda esperando un paquete y bloquea cualquier reinicio pedido después.
+	ORDEN_VACIAR_COLA_TWRP = "rm -f /tmp/openrecoveryscript /cache/recovery/openrecoveryscript"
+
+	def _vaciar_cola_twrp(self) -> bool:
+		"""Borra la cola de órdenes pendientes de TWRP (solo vive en la RAM del recovery)."""
+		actual = self._localizar(aceptar_probable=False)
+		if actual is None or actual.modo != Modo.RECOVERY:
+			return False
+		resultado = self.adb.shell_interno(self.serial, self.ORDEN_VACIAR_COLA_TWRP, tiempo=20)
+		return resultado.correcto
+
 	def _op_twrp_reiniciar(self, paso: Paso) -> ResultadoPaso:
 		"""Reinicia desde TWRP y comprueba que el teléfono LLEGA al modo pedido.
 
-		Caso real (OnePlus 6): TWRP se reinició solo tras un fallo de MTP y retomó
-		la orden «sideload» pendiente. En sideload no hay shell, así que
-		«twrp reboot» no hace nada; minadbd sí acepta «adb reboot bootloader».
+		Casos reales (OnePlus 6, TWRP 3.7.0, 28-11-2026):
+
+		- TWRP se reinició solo tras instalar y retomó la orden «sideload»
+		  pendiente: en sideload no hay shell, pero minadbd acepta «adb reboot».
+		- TWRP volvió a la pantalla de inicio con «sideload» y «reboot bootloader»
+		  en su cola: el reinicio quedaba detrás del sideload y no ocurría nunca.
+
+		Por eso: se vacía la cola, se reinicia por adb (no depende de la cola) y,
+		si no llega, se prueba «twrp reboot» y después «reboot» del shell. Si el
+		teléfono vuelve a sideload entre medias, se reinicia por adb en el acto.
 		"""
 		modo = paso.parametros.get("modo", "bootloader")
 		destino = {"bootloader": (Modo.BOOTLOADER,), "recovery": (Modo.RECOVERY,), "sistema": (Modo.ANDROID, Modo.ANDROID_SIN_AUTORIZAR)}.get(modo, (Modo.BOOTLOADER,))
+		en_sideload_reiniciado = [False]
 
 		def llegado() -> bool:
 			actual = self._localizar(aceptar_probable=True)
 			if actual is None:
 				return False
 			self.serial = actual.serial
+			if actual.modo == Modo.SIDELOAD and modo != "sideload" and not en_sideload_reiniciado[0]:
+				# TWRP retomó un sideload pendiente: minadbd acepta el reinicio.
+				en_sideload_reiniciado[0] = True
+				self.adb.reiniciar(self.serial, modo)
+				return False
 			if modo == "sistema":
 				# Android puede tardar en verse por adb: basta con haber salido de TWRP.
 				return actual.modo not in (Modo.RECOVERY, Modo.SIDELOAD, Modo.BOOTLOADER, Modo.FASTBOOTD)
 			return actual.modo in destino
 
-		actual = self._localizar()
-		if actual is not None and actual.modo == Modo.SIDELOAD:
+		def con_adb() -> str:
 			self.adb.reiniciar(self.serial, modo)
-			via = _("adb (TWRP estaba en modo sideload)")
-		else:
-			argumentos = ["reboot"] if modo == "sistema" else ["reboot", modo]
-			self._twrp().ejecutar(argumentos, tiempo=30)
-			via = _("TWRP")
+			return _("adb")
+
+		def con_twrp() -> str:
+			self._twrp().ejecutar(["reboot"] if modo == "sistema" else ["reboot", modo], tiempo=30)
+			return _("TWRP")
+
+		def con_shell() -> str:
+			self.adb.shell_interno(self.serial, "reboot" if modo == "sistema" else f"reboot {modo}", tiempo=20)
+			return _("la orden reboot del recovery")
+
 		limite = 600 if modo == "sistema" else 120
-		if self.esperar(llegado, limite) == "detectado" or (modo == "sistema" and self._localizar(aceptar_probable=False) is None):
-			return ResultadoPaso.hecho(_("Reiniciado por {via}; el teléfono ha llegado al modo pedido.").format(via=via))
-		# Segundo intento por adb (funciona con adbd completo y con minadbd).
-		self.adb.reiniciar(self.serial, modo)
-		if self.esperar(llegado, limite) == "detectado":
-			return ResultadoPaso.hecho(_("Reiniciado por adb en el segundo intento."))
+		for intento, metodo in enumerate((con_adb, con_twrp, con_shell), start=1):
+			en_sideload_reiniciado[0] = False
+			actual = self._localizar()
+			if actual is not None and actual.modo in destino and modo != "sistema":
+				return ResultadoPaso.hecho(_("El teléfono ya estaba en el modo pedido."))
+			if actual is not None and actual.modo == Modo.SIDELOAD:
+				self.adb.reiniciar(self.serial, modo)
+				via = _("adb (TWRP estaba en modo sideload)")
+			else:
+				vaciada = self._vaciar_cola_twrp()
+				via = metodo()
+				if vaciada:
+					via = _("{via}, tras vaciar la cola de órdenes pendientes de TWRP").format(via=via)
+			if self.esperar(llegado, limite) == "detectado" or (modo == "sistema" and self._localizar(aceptar_probable=False) is None):
+				if intento == 1:
+					return ResultadoPaso.hecho(_("Reiniciado por {via}; el teléfono ha llegado al modo pedido.").format(via=via))
+				return ResultadoPaso.hecho(_("Reiniciado por {via} en el intento {n}.").format(via=via, n=intento))
+			limite = 600 if modo == "sistema" else 90
 		return ResultadoPaso.fallido(_("El teléfono no llegó al modo pedido tras reiniciar desde TWRP."))
 
 	def _op_twrp_sideload(self, paso: Paso) -> ResultadoPaso:
@@ -935,6 +1050,8 @@ class Ejecutor:
 		from app.recovery.twrp import juzgar, lineas_clave
 
 		self._guardar_registro_recovery(paso, registro)
+		# Si TWRP se cerró a medias, su cola conserva este «sideload» y lo repetiría.
+		self._vaciar_cola_twrp()
 		correcto, _codigo, motivo = juzgar(resultado.texto, registro)
 		detalle = lineas_clave(registro)
 		if correcto is True:
@@ -967,7 +1084,7 @@ class Ejecutor:
 
 		def en_android() -> bool:
 			encontrado = self._localizar(aceptar_probable=True)
-			if encontrado is not None and encontrado.modo == Modo.ANDROID_SIN_AUTORIZAR and self.seleccion.autorizar_pc:
+			if encontrado is not None and encontrado.modo == Modo.ANDROID_SIN_AUTORIZAR and getattr(self.seleccion, "autorizar_pc", True):
 				# El paquete autorizó la clave de la aplicación; si el teléfono no la acepta,
 				# lo normal es que el servidor de adb lo arrancara otro programa sin ella.
 				sin_autorizar.append(self._reloj())

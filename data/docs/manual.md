@@ -196,6 +196,8 @@ Para que sepa qué esperar. Las pulsaciones son las del momento en que el progra
 
 ### Si algo sale mal
 
+Una instalación que se detuvo o falló no hay que empezarla de nuevo. En Instalación, Reanudar o revisar una instalación, elija la instalación y pulse **Reanudar desde ese paso** (Alt+R). El programa sigue desde el paso en que se quedó, con los mismos archivos ya comprobados y sin volver a formatear. Antes, vuelve a identificar el teléfono. Si el paso pendiente escribe en el teléfono y su resultado quedó desconocido, no lo repite solo: le pregunta si darlo por hecho (porque lo ha comprobado) o repetirlo. Si falta algún archivo, se lo dice: vuelva entonces a abrir el asistente.
+
 - **Fallido:** el paso no se pudo hacer y no ha cambiado nada que no se sepa. Puede corregir la causa (cable, batería) y volver a abrir el asistente.
 - **Resultado desconocido:** el programa no ha podido confirmar si una escritura o un borrado terminó (por ejemplo, porque se desconectó el cable). Se detiene y NO lo repite por su cuenta. Use el diagnóstico y el panel del recovery para ver en qué estado está el teléfono antes de decidir.
 - El historial y el informe (guardados en `data/sessions`) explican todo lo ocurrido.

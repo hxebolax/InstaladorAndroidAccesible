@@ -196,6 +196,8 @@ So you know what to expect. The button presses are given at the moment the progr
 
 ### If something goes wrong
 
+You do not have to start over an installation that stopped or failed. In Installation, Resume or review an installation, choose the installation and press **Resume from that step**. The program continues from the step where it stopped, with the same already-checked files and without formatting again. Before that, it identifies the phone again. If the pending step writes to the phone and its result is unknown, it does not repeat it on its own: it asks whether to mark it as done (because you checked it) or repeat it. If a file is missing, it tells you so: then open the wizard again.
+
 - **Failed:** the step could not be done and nothing has changed without the program knowing. You can fix the cause (cable, battery) and open the wizard again.
 - **Unknown result:** the program could not confirm whether a write or an erase finished (for example, because the cable was disconnected). It stops and does NOT repeat it on its own. Use diagnostics and the Recovery panel to see what state the phone is in before deciding.
 - The history and the report (saved in `data/sessions`) explain everything that happened.

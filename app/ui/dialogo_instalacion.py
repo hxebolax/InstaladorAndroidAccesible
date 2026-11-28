@@ -29,7 +29,7 @@ from app.motor.planificador import Plan, Seleccion
 from app.recovery.lineage import GuiaFisica
 from app.services.controlador import Controlador
 from app.ui.accesibilidad import voz
-from app.ui.accesibilidad.dialogos import preparar_dialogo
+from app.ui.accesibilidad.dialogos import elegir_opcion, preparar_dialogo
 from app.ui.accesibilidad.lista import ListaAccesible
 from app.ui.accesibilidad.progreso import IndicadorProgreso
 from app.ui.dialogo_texto import mostrar_mensaje, mostrar_texto
@@ -285,6 +285,46 @@ class DialogoInstalacion(wx.Dialog):
 			voz.hablar(self.guia.GetValue(), interrumpir=True)
 
 
+def reanudar_sesion(padre: wx.Window, controlador: Controlador, sesion: Sesion) -> None:
+	"""Sigue una instalación guardada desde su paso pendiente, con los mismos archivos."""
+	from app.catalogo import catalogo
+	from app.dispositivos.inventario import Coincidencia, correlacionar
+	from app.motor.ejecutor import SeleccionReanudada, preparar_reanudacion
+
+	decision = ""
+	paso = sesion.paso_pendiente()
+	if paso is not None and paso.estado.value in ("desconocido", "en_curso") and not paso.riesgo.repetible:
+		eleccion = elegir_opcion(
+			padre,
+			_(
+				"El paso «{t}» escribe en el teléfono y su resultado quedó desconocido. No se repite solo. "
+				"Si ha comprobado que se hizo bien, puede darlo por hecho; si no, repetirlo."
+			).format(t=paso.titulo),
+			_("Resultado desconocido"),
+			[_("&Darlo por hecho"), _("&Repetirlo")],
+		)
+		if eleccion is None:
+			return
+		decision = "hecho" if eleccion == 0 else "repetir"
+	recursos, problemas = preparar_reanudacion(sesion, decision)
+	if problemas:
+		mostrar_mensaje(
+			padre,
+			_("No se puede reanudar: {p}\n\nVuelva a abrir el asistente: descargará lo que falte.").format(p=" ".join(problemas)),
+			_("Reanudar"),
+		)
+		return
+	perfil = catalogo.cargar_perfil(sesion.codename)
+	resultado = correlacionar(sesion.huella, controlador.detectar())
+	if perfil is None or resultado.dispositivo is None or resultado.certeza == Coincidencia.DISTINTO:
+		mostrar_mensaje(padre, _("Conecte el mismo teléfono de esta instalación y vuelva a intentarlo."), _("Reanudar"))
+		return
+	plan = Plan(pasos=sesion.pasos, resumen=sesion.seleccion_resumen, advertencias=[], bloqueos=[], borra_datos=True, nivel=_("reanudado"))
+	sesion.guardar()
+	with DialogoInstalacion(padre, controlador, plan, perfil, resultado.dispositivo, SeleccionReanudada(sesion.opciones), recursos, sesion=sesion) as dialogo:
+		dialogo.ShowModal()
+
+
 def mostrar_sesiones(padre: wx.Window, controlador: Controlador, dispositivos: list[Dispositivo]) -> None:
 	"""Lista las instalaciones guardadas y muestra su informe."""
 	sesiones = sesiones_guardadas()
@@ -303,6 +343,20 @@ def mostrar_sesiones(padre: wx.Window, controlador: Controlador, dispositivos: l
 		lineas.append(_("Paso {n}: {titulo} — {estado}. {evidencia}").format(n=indice, titulo=paso.titulo, estado=paso.estado.descripcion, evidencia=paso.evidencia))
 	lineas.extend(["", _("Historial:")])
 	lineas.extend(sesion.historial)
+	if sesion.reanudable:
+		paso = sesion.paso_pendiente()
+		titulo_paso = paso.titulo if paso else ""
+		eleccion = elegir_opcion(
+			padre,
+			_("La instalación {id} se quedó en el paso {n}, «{t}». ¿Qué quiere hacer?").format(id=sesion.id, n=sesion.indice + 1, t=titulo_paso),
+			_("Instalación guardada"),
+			[_("&Reanudar desde ese paso"), _("&Ver el informe")],
+		)
+		if eleccion == 0:
+			reanudar_sesion(padre, controlador, sesion)
+			return
+		if eleccion is None:
+			return
 	if sesion.estado in ("detenida", "fallida", "resultado_desconocido"):
 		lineas.extend(
 			[
