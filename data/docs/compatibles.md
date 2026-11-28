@@ -14,6 +14,7 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
 |---|---|---|---|---|
 | Amazon Fire HD 10 (2023) | tungsten | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Amazon Fire HD 8 (2022) / Fire HD 8 Plus (2022) / Fire HD 8 (2024) | raspite | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Amazon Fire Max 11 | sunstone | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 
 ## ARK
@@ -31,6 +32,7 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | ASUS Zenfone 2 (1080p) | Z00A | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | ASUS Zenfone 2 (720p) | Z008 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | ASUS Zenfone 2 (ZE500CL) | Z00D | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
+| ASUS Zenfone 2 Laser (1080p) / Zenfone 2 Selfie (1080p) | Z00T | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | ASUS Zenfone 2 Laser (720p) | Z00L | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | ASUS Zenfone 3 | zenfone3 | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | ASUS Zenfone 5Z (ZS620KL) | Z01R | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
@@ -58,6 +60,7 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 
 | Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
 |---|---|---|---|---|
+| BQ Aquaris E5 4G / Aquaris E5s | vegetalte | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | BQ Aquaris M5 | piccolo | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | BQ Aquaris U | chaozu | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | BQ Aquaris U Plus | tenshi | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
@@ -73,6 +76,12 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
 |---|---|---|---|---|
 | Daylight DC-1 | jagar | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
+
+## DroidLogic
+
+| Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
+|---|---|---|---|---|
+| DroidLogic Developer Kit (S905X4-B/K) / ADT-4/4+/4 (Low Ram) | ohm | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 
 ## Dynalink
 
@@ -98,6 +107,7 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
 |---|---|---|---|---|
 | Fairphone 2 | FP2 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | ya desbloqueado |
+| Fairphone 3 / 3+ | FP3 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Fairphone 4 | FP4 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Fairphone 5 | FP5 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Fairphone The Fairphone (Gen. 6) | FP6 | LineageOS | Lineage Recovery (guiada) | código del fabricante |
@@ -192,6 +202,7 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
 |---|---|---|---|---|
 | Huawei Ascend Mate 2 4G | mt2 | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Huawei Honor 4 / Honor 4X | cherry | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Huawei Honor 4x (China Telecom) | che10 | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Huawei Honor 5X | kiwi | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Huawei Honor View 10 | berkeley | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
@@ -205,12 +216,14 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 |---|---|---|---|---|
 | LeEco Le 2 | s2 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | LeEco Le Max2 | x2 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| LeEco Le Pro3 / Le Pro3 Elite | zl1 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 
 ## Lenovo
 
 | Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
 |---|---|---|---|---|
 | Lenovo P2 | kuntao | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
+| Lenovo Vibe K5 / Vibe K5 Plus | A6020 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | ya desbloqueado |
 | Lenovo Vibe Z2 Pro | kingdom | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Lenovo Yoga Tab 3 Plus LTE | YTX703L | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Lenovo Yoga Tab 3 Plus Wi-Fi | YTX703F | LineageOS | Lineage Recovery (guiada) | código del fabricante |
@@ -233,6 +246,7 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | LG G6 (T-Mobile) | h872 | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | LG G6 (US Unlocked) | us997 | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | LG G8s ThinQ | betalm | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
+| LG G8X ThinQ (G850EM/EMW) / G8X ThinQ (G850QM/UM) / V50S ThinQ | mh2lm | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | LG Style3 | style3lm | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | LG V20 (AT&T) | h910 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | LG V20 (Global) | h990 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
@@ -241,6 +255,7 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | LG V20 (Sprint) | ls997 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | LG V20 (T-Mobile) | h918 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | LG V20 (Verizon) | vs995 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| LG V30 (Unlocked) / V30 (T-Mobile) / V30 (Other) | joan | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | LG Velvet 4G | caymanslm | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 
 ## Motorola
@@ -250,27 +265,35 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Motorola defy 2021 | bathena | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola DROID 4 | maserati | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola DROID BIONIC | targa | LineageOS | Lineage Recovery (guiada) | código del fabricante |
+| Motorola DROID RAZR (CDMA) / DROID RAZR MAXX (CDMA) | spyder | LineageOS | Lineage Recovery (guiada) | código del fabricante |
+| Motorola DROID RAZR (GSM) / DROID RAZR MAXX (GSM) | umts_spyder | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola edge | racer | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola edge 20 | berlin | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola edge 20 pro | pstar | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola edge 2021 | berlna | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola edge 2024 | avatrn | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola edge 30 | dubai | LineageOS | Lineage Recovery (guiada) | código del fabricante |
+| Motorola edge 30 fusion / moto S30 Pro | tundra | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola edge 30 neo | miami | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola edge 30 ultra | eqs | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola edge 40 | lyriq | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola edge 40 neo | manaus | LineageOS | Lineage Recovery (guiada) | código del fabricante |
+| Motorola edge 40 pro / moto X40 / edge+ (2023) | rtwo | LineageOS | Lineage Recovery (guiada) | código del fabricante |
+| Motorola edge s / moto g100 | nio | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto e | condor | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto e (2015) | otus | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto e LTE (2015) | surnia | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto e5 plus (XT1924-1/2/4/5) | rhannah | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto e5 plus (XT1924-3/9) | ahannah | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto e5 plus (XT1924-6/7/8) | hannah | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
+| Motorola moto e7 plus / K12 | guam | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g | falcon | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g (2014) | titan | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g (2015) | osprey | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g 4G | peregrine | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g 5G - 2024 | fogo | LineageOS | Lineage Recovery (guiada) | código del fabricante |
+| Motorola moto g 5G / moto one 5G ace | kiev | LineageOS | Lineage Recovery (guiada) | código del fabricante |
+| Motorola moto g 5G plus / moto one 5G | nairo | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g LTE (2014) | thea | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g play (2021) | guamna | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g power 2021 | borneo | LineageOS | Lineage Recovery (guiada) | código del fabricante |
@@ -278,8 +301,13 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Motorola moto g stylus 5G | denver | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g stylus 5G (2022) | milanf | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g stylus 5G (2023) | genevn | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
+| Motorola moto g10 / moto g10 power / K13 Note | capri | LineageOS | Lineage Recovery (guiada) | código del fabricante |
+| Motorola moto g15 / moto g15 power / moto g05 | lamu | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Motorola moto g200 5G / Edge S30 | xpeng | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g3 turbo | merlin | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
+| Motorola moto g30 / K13 Pro | caprip | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g32 | devon | LineageOS | Lineage Recovery (guiada) | código del fabricante |
+| Motorola moto g34 5G / moto g45 5G | fogos | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g4 | athene | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g4 play | harpia | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g42 | hawao | LineageOS | Lineage Recovery (guiada) | código del fabricante |
@@ -292,18 +320,25 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Motorola moto g7 play | channel | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g7 plus | lake | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g7 power | ocean | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
+| Motorola moto g82 5G / moto g71s | rhodep | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto g84 5G | bangkk | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
+| Motorola moto g9 play / moto g9 / K12 Note | guamp | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
+| Motorola moto g9 power / K12 Pro | cebu | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto x | ghost | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto x (2014) | victara | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto x play | lux | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
+| Motorola moto x pure edition (2015) / moto x style (2015) | clark | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto x4 | payton | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto z | griffin | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto z play | addison | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
+| Motorola moto z2 force / moto z (2018) | nash | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto z2 play | albus | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto z3 | messi | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola moto z3 play | beckham | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola one action | troika | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
+| Motorola one fusion+ / one fusion+ (India) | liber | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola one power | chef | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
+| Motorola one vision / p50 | kane | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola one zoom | parker | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Motorola PHOTON Q 4G LTE | xt897 | LineageOS | Lineage Recovery (guiada) | código del fabricante |
 | Motorola ThinkPhone by motorola | bronco | LineageOS | Lineage Recovery (guiada) | código del fabricante |
@@ -335,7 +370,9 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
 |---|---|---|---|---|
 | Nubia Mini 5G | TP1803 | LineageOS | Lineage Recovery (guiada) | ya desbloqueado |
+| Nubia Play 5G / Red Magic 5G Lite | nx651j | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | Nubia Red Magic | nx609j | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| Nubia Red Magic 5G (Global) / Red Magic 5G (China) / Red Magic 5S (Global) / Red Magic 5S (China) | nx659j | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | Nubia Red Magic Mars | nx619j | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | Nubia X | nx616j | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | Nubia Z17 | nx563j | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
@@ -349,6 +386,8 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 |---|---|---|---|---|
 | NVIDIA Shield Portable | roth | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | NVIDIA Shield Tablet | shieldtablet | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| NVIDIA Shield TV (2015 / 2015 Pro / 2017 / 2019 Pro) [Android TV] / Jetson TX1 [Android TV] | foster | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| NVIDIA Shield TV (2015 / 2015 Pro / 2017 / 2019 Pro) [Tablet] / Jetson TX1 [Tablet] | foster_tab | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | NVIDIA Shield TV 2019 Pro [Android TV] | mdarcy | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | NVIDIA Shield TV 2019 Pro [Tablet] | mdarcy_tab | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 
@@ -364,12 +403,20 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | OnePlus 15 | infiniti | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus 15T | fairlady | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus 2 | oneplus2 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| OnePlus 3 / 3T | oneplus3 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus 5 | cheeseburger | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus 5T | dumpling | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus 6 | enchilada | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| OnePlus 6T / 6T (T-Mobile) | fajita | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus 7 | guacamoleb | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| OnePlus 7 Pro / 7 Pro (T-Mobile) | guacamole | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| OnePlus 7T / 7T (T-Mobile) | hotdogb | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus 7T Pro | hotdog | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| OnePlus 8 / 8 (T-Mobile) | instantnoodle | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus 8 Pro | instantnoodlep | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| OnePlus 8T / 8T (T-Mobile) | kebab | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| OnePlus 9 / 9 (T-Mobile) | lemonade | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| OnePlus 9 Pro / 9 Pro (T-Mobile) | lemonadep | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus 9R | lemonades | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus 9RT | martini | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus Ace 3 | astonc | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
@@ -382,6 +429,7 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | OnePlus Nord 4 | avalon | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus Nord 5 | lexus | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus Nord CE 2 Lite 5G | oscaro | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
+| OnePlus Nord CE 3 Lite 5G / Nord N30 5G | larry | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus Nord CE 5G | ebba | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus Nord CE4 | benz | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus Nord N10 | billie | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
@@ -389,6 +437,9 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | OnePlus Nord N200 | dre | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus One | bacon | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus Open | xueying | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
+| OnePlus Pad 2 Pro / Pad 3 | erhai | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
+| OnePlus Pad 3 Pro / Pad 4 | iceland | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
+| OnePlus Pad Pro / Pad 2 | caihong | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | OnePlus X | onyx | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 
 ## OPPO
@@ -396,7 +447,9 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
 |---|---|---|---|---|
 | OPPO F1 (International) | f1f | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| OPPO Find 7a / Find 7s | find7 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | OPPO N3 | n3 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| OPPO R5 (International) / R5s (International) | r5 | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | OPPO R7 Plus (International) | r7plus | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | OPPO R7s (International) | r7sf | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 
@@ -410,6 +463,7 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 
 | Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
 |---|---|---|---|---|
+| Razer Edge 5G / Edge WiFi | nicole | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 | Razer Phone | cheryl | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | Razer Phone 2 | aura | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 
@@ -442,6 +496,7 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Samsung Galaxy A55 5G | a55x | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Samsung Galaxy A7 (2016) | a7xelte | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
 | Samsung Galaxy A7 (2017) | a7y17lte | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
+| Samsung Galaxy F62 / Galaxy M62 | f62 | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Samsung Galaxy Grand 2 Duos | ms013g | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
 | Samsung Galaxy J7 (2015) | j7elte | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
 | Samsung Galaxy Note 10.1 2014 (LTE) | lt03lte | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
@@ -512,6 +567,8 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Samsung Galaxy S7 Edge | hero2lte | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
 | Samsung Galaxy S9 | starlte | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
 | Samsung Galaxy S9+ | star2lte | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
+| Samsung Galaxy Tab 2 7.0 (GSM) / Galaxy Tab 2 10.1 (GSM) | espresso3g | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
+| Samsung Galaxy Tab 2 7.0 (Wi-Fi / Wi-Fi + IR) / Galaxy Tab 2 10.1 (Wi-Fi / Wi-Fi + IR) | espressowifi | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
 | Samsung Galaxy Tab 3 7.0 LTE | lt02ltespr | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
 | Samsung Galaxy Tab E 8.0 LTE (Sprint) | gtesqltespr | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
 | Samsung Galaxy Tab E 9.6 (WiFi) | gtelwifiue | LineageOS | Lineage Recovery (guiada) | solo «Desbloqueo OEM» |
@@ -539,6 +596,7 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
 |---|---|---|---|---|
 | SHIFT SHIFT6mq | axolotl | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
+| SHIFT SHIFTphone 8.0 / SHIFTphone 8.1 | otter | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 
 ## Smartisan
 
@@ -602,6 +660,12 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Sony Xperia ZL | odin | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 | Sony Xperia ZR | dogo | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | código del fabricante |
 
+## Vsmart
+
+| Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
+|---|---|---|---|---|
+| Vsmart Joy 3 / Joy 3+ | casuarina | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
+
 ## Walmart
 
 | Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
@@ -625,11 +689,13 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 
 | Modelo | Nombre en clave | Sistemas | Rutas | Desbloqueo |
 |---|---|---|---|---|
+| Xiaomi 11 Lite 5G NE / 11 Lite NE 5G / Mi 11 LE | lisa | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi 12 | cupid | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi 12 Pro | zeus | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi 12S | mayfly | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi 12S Pro | unicorn | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi 12S Ultra | thor | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi 12T Pro / Redmi K50 Ultra | diting | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi 13 | fuxi | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi 13 Pro | nuwa | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Black Shark | shark | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
@@ -638,9 +704,13 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Xiaomi Mi 10 Pro | cmi | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi 10 Ultra | cas | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi 10S | thyme | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Mi 10T / Mi 10T Pro / Redmi K30S Ultra | apollon | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Mi 10T Lite 5G / Mi 10i 5G / Redmi Note 9 Pro 5G | gauguin | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi 11 | venus | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi 11 Lite 5G | renoir | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi 11 Pro | mars | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Mi 11i / Redmi K40 Pro / Redmi K40 Pro+ / Mi 11X Pro | haydn | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Mi 3 / Mi 4 | cancro | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi 4c | libra | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi 5 | gemini | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi 5s | capricorn | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
@@ -653,32 +723,55 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | Xiaomi Mi 8 Pro | equuleus | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi 8 SE | xmsirius | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi 9 SE | grus | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Mi 9T / Redmi K20 (China) / Redmi K20 (India) | davinci | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi A1 | tissot | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | Xiaomi Mi A2 | jasmine_sprout | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | Xiaomi Mi A3 | laurel_sprout | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
+| Xiaomi Mi CC9 / Mi 9 Lite | pyxis | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi CC9 Meitu Edition | vela | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi Max | hydrogen | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi MIX | lithium | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi MIX 2 | chiron | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi MIX 2S | polaris | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi MIX 3 | perseus | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Mi Note 10 / Mi Note 10 Pro / Mi CC9 Pro | tucana | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi Note 2 | scorpio | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Mi Note 3 | jason | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi MIX Fold 2 | zizhan | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi POCO F1 | beryllium | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi POCO F2 Pro / Redmi K30 Pro / Redmi K30 Pro Zoom Edition | lmi | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi POCO F3 / Redmi K40 / Mi 11X | alioth | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi POCO F4 / Redmi K40S | munch | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi POCO F5 (Global) / POCO F5 (India) / Redmi Note 12 Turbo | marble | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi POCO F5 Pro / Redmi K60 | mondrian | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi POCO F6 / Redmi Turbo 3 | peridot | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi POCO F6 Pro / Redmi K70 | vermeer | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi POCO M2 Pro / Redmi Note 9S / Redmi Note 9 Pro (Global) / Redmi Note 9 Pro (India) / Redmi Note 9 Pro Max / Redmi Note 10 Lite | miatoll | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi POCO X3 NFC | surya | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi POCO X3 Pro | vayu | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi POCO X4 GT / Redmi Note 11T Pro / Redmi Note 11T Pro+ / Redmi K50i | xaga | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Redmi 12C / Redmi 12C NFC / POCO C55 | earth | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Redmi 13C / POCO C65 / Redmi 13C NFC | gale | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Redmi 1S | armani | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Redmi 3 / Redmi 3 Prime | ido | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Redmi 3S / 3X | land | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Redmi 3S / Redmi 3X / Redmi 4 (India) / Redmi 4X / Redmi Note 5A Prime / Redmi Y1 Prime | Mi8937 | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Redmi 4(X) | santoni | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Redmi 4A / Redmi 5A / Redmi Note 5A Lite / Redmi Y1 Lite | Mi8917 | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Redmi 7 / Redmi Y3 | onclite | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Redmi 7A / Redmi 8 / Redmi 8A / Redmi 8A Dual | Mi439 | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Redmi 9 | lancelot | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Redmi K60 Pro | socrates | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Redmi Note 10 Pro / Redmi Note 10 Pro (India) / Redmi Note 10 Pro Max (India) | sweet | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Redmi Note 10S / Redmi Note 10S NFC / Redmi Note 10S Latin America / POCO M5s | rosemary | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Redmi Note 13 Pro 5G / Redmi Note 13 Pro 5G (India) / Redmi Note 13 Pro 5G (China) / POCO X6 5G / POCO X6 5G (India) | garnet | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Redmi Note 3 | kenzo | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Redmi Note 4 | mido | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Redmi Note 5 Pro | whyred | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Redmi Note 6 Pro | twolip | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Redmi Note 7 | lavender | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Redmi Note 7 Pro | violet | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
+| Xiaomi Redmi Note 8 / Redmi Note 8T | ginkgo | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Redmi Note 9 | merlinx | LineageOS | Lineage Recovery (guiada) | herramienta del fabricante, antes |
 | Xiaomi Xiaomi TV Box S (2nd gen) | jaws | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
 
@@ -694,6 +787,7 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 |---|---|---|---|---|
 | YU Yunique | jalebi | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | YU Yuphoria | lettuce | LineageOS | Lineage Recovery (guiada) | orden de fastboot |
+| YU Yureka / Yureka Plus | tomato | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 
 ## Zinwa
 
@@ -715,4 +809,4 @@ Lista generada el 2026-11-28 a partir de la wiki de LineageOS, la lista oficial 
 | ZUK Z1 | ham | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 | ZUK Z2 Plus | z2_plus | LineageOS | TWRP (autónoma), Lineage Recovery (guiada) | orden de fastboot |
 
-Total: 487 modelos.
+Total: 571 modelos.

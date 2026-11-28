@@ -13,7 +13,7 @@ The program:
 - Controls the recovery from the PC with commands when the recovery allows it.
 - Leaves Android in your chosen language, with TalkBack speaking from the very first boot.
 
-It is designed mainly for the OnePlus 6, which has a hand-reviewed profile and has already been tested on a real phone. It also includes a profile for each of the 487 models it can install: LineageOS on hundreds of phones from many brands, and GrapheneOS on Google Pixel 6 to 10. Help, Compatible phones shows the full list.
+It is designed mainly for the OnePlus 6, which has a hand-reviewed profile and has already been tested on a real phone. It also includes a profile for each of the 571 models it can install: LineageOS on hundreds of phones from many brands, and GrapheneOS on Google Pixel 6 to 10. Help, Compatible phones shows the full list.
 
 ### Important warning
 
@@ -283,7 +283,7 @@ Each compatible model has a profile (in `data/catalogo/perfiles/generados`) buil
 
 These profiles are marked as "documented", never as reviewed: they have not been tested on those models, and the program checks every step just as it does on the OnePlus 6.
 
-- **Autonomous:** after you confirm the unlock with the buttons, the PC does everything. This is the case for phones with official TWRP (almost 200) and for GrapheneOS.
+- **Autonomous:** after you confirm the unlock with the buttons, the PC does everything. This is the case for phones with official TWRP (228) and for GrapheneOS.
 - **Guided:** there are button presses in the recovery, all explained by voice and checked over USB whenever possible.
 - **Unlock with a manufacturer tool** (Xiaomi, OPPO, realme, Huawei, Amazon): unlock the phone with that tool first, then use the program.
 

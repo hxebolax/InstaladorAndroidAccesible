@@ -13,7 +13,7 @@ El programa:
 - Maneja el recovery desde el PC con órdenes cuando el recovery lo permite.
 - Deja Android en español y con TalkBack hablando desde el primer arranque.
 
-Está pensado sobre todo para el OnePlus 6, que tiene un perfil revisado a mano y ya se ha probado en un teléfono real. Además trae un perfil para cada uno de los 487 modelos que puede instalar: LineageOS en cientos de teléfonos de muchas marcas, y también GrapheneOS en los Google Pixel del 6 al 10. Ayuda, Teléfonos compatibles muestra la lista completa.
+Está pensado sobre todo para el OnePlus 6, que tiene un perfil revisado a mano y ya se ha probado en un teléfono real. Además trae un perfil para cada uno de los 571 modelos que puede instalar: LineageOS en cientos de teléfonos de muchas marcas, y también GrapheneOS en los Google Pixel del 6 al 10. Ayuda, Teléfonos compatibles muestra la lista completa.
 
 ### Aviso importante
 
@@ -283,7 +283,7 @@ Cada modelo compatible trae un perfil (en `data/catalogo/perfiles/generados`) cr
 
 Estos perfiles se marcan como «documentados», nunca como revisados: no se han probado en esos modelos, y el programa comprueba cada paso igual que con el OnePlus 6.
 
-- **Autónoma:** después de confirmar el desbloqueo con los botones, todo lo hace el PC. Es el caso de los teléfonos con TWRP oficial (casi 200) y de GrapheneOS.
+- **Autónoma:** después de confirmar el desbloqueo con los botones, todo lo hace el PC. Es el caso de los teléfonos con TWRP oficial (228) y de GrapheneOS.
 - **Guiada:** hay pulsaciones de botón en el recovery, todas explicadas por voz y comprobadas por USB cuando es posible.
 - **Desbloqueo con herramienta del fabricante** (Xiaomi, OPPO, realme, Huawei, Amazon): desbloquee antes el teléfono con esa herramienta y después use el programa.
 

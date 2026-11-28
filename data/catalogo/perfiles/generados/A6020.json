@@ -1,0 +1,104 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "A6020",
+	"fabricante": "Lenovo",
+	"nombre": "Lenovo Vibe K5 / Vibe K5 Plus",
+	"alias_codename": [
+		"A6020"
+	],
+	"modelos": [
+		"A6020a40",
+		"A6020a41",
+		"A6020a46",
+		"A6020l36",
+		"A6020l37"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8929 Snapdragon 415",
+	"lanzamiento": "2016-04",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/A6020.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/lenovo/lenovoA6020.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "14.1",
+			"versiones": [
+				"14.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/A6020"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "ninguno",
+		"explicacion": "el bootloader viene desbloqueado",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba, Volumen abajo y encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"variantes": [
+		{
+			"name": "Vibe K5",
+			"install_method": "fastboot_unlocked",
+			"models": [
+				"A6020a40",
+				"A6020a41",
+				"A6020a46",
+				"A6020l36",
+				"A6020l37"
+			]
+		},
+		{
+			"name": "Vibe K5 Plus",
+			"install_method": "fastboot_unlocked",
+			"models": [
+				"A6020a40",
+				"A6020a41",
+				"A6020a46",
+				"A6020l36",
+				"A6020l37"
+			]
+		}
+	],
+	"twrp": {
+		"nombre": "Lenovo Vibe K5/K5 Plus",
+		"oem": "Lenovo",
+		"downloadfolder": "A6020",
+		"supportstatus": "Not Current",
+		"maintainer": "Shr3ps",
+		"pagina": "https://twrp.me/lenovo/lenovoA6020.html"
+	}
+}

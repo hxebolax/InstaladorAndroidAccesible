@@ -1,0 +1,116 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "nash",
+	"fabricante": "Motorola",
+	"nombre": "Motorola moto z2 force / moto z (2018)",
+	"alias_codename": [
+		"nash"
+	],
+	"modelos": [
+		"XT1789-02",
+		"XT1789-03",
+		"XT1789-04",
+		"XT1789-05",
+		"XT1789-06",
+		"XT1789-07"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8998 Snapdragon 835",
+	"lanzamiento": "2017-07",
+	"arquitectura": "arm64",
+	"ab": true,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/nash.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/motorola/motorolamotoz2force.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "22.2",
+			"versiones": [
+				"15.1",
+				"16.0",
+				"17.1",
+				"18.1",
+				"19.1",
+				"20",
+				"21",
+				"22.1",
+				"22.2"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/nash"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "codigo",
+		"explicacion": "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Motorola: la aplicación lee los datos de desbloqueo (fastboot oem get_unlock_data); péguelos en la web de Motorola, que le enviará el código por correo, y escríbalo en la primera página del asistente."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "boot",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"variantes": [
+		{
+			"name": "moto z2 force",
+			"install_method": "fastboot_motorola",
+			"models": [
+				"XT1789-02",
+				"XT1789-03",
+				"XT1789-04",
+				"XT1789-05",
+				"XT1789-06",
+				"XT1789-07"
+			]
+		},
+		{
+			"name": "moto z (2018)",
+			"install_method": "fastboot_motorola",
+			"models": [
+				"XT1789-02",
+				"XT1789-03",
+				"XT1789-04",
+				"XT1789-05",
+				"XT1789-06",
+				"XT1789-07"
+			]
+		}
+	],
+	"twrp": {
+		"nombre": "Motorola Moto Z2 Force",
+		"oem": "Motorola",
+		"downloadfolder": "nash",
+		"supportstatus": "Current",
+		"maintainer": "kaneawk, erfanoabdi",
+		"pagina": "https://twrp.me/motorola/motorolamotoz2force.html"
+	}
+}

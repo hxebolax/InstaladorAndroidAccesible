@@ -1,0 +1,76 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "ohm",
+	"fabricante": "DroidLogic",
+	"nombre": "DroidLogic Developer Kit (S905X4-B/K) / ADT-4/4+/4 (Low Ram)",
+	"alias_codename": [
+		"ohm"
+	],
+	"modelos": [],
+	"tipo": "Set top box",
+	"soc": "Amlogic S905X4",
+	"lanzamiento": "2023-09-01",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/ohm.yml",
+		"fuentes_adicionales": [],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "24.0",
+			"versiones": [
+				"23.2",
+				"24.0"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/ohm"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz",
+	"desbloqueo": {
+		"orden": "flashing unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot flashing unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "(Texto original de la wiki, en inglés: «With the device unplugged, connect USB-C to your host machine, then connect power to the device while holding the Reset Button (rear of device) until the DroidLogic logo appears on screen, then on your host run \"fastboot reboot bootloader\".»)",
+		"recovery": "",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "vendor_boot",
+		"previas": [
+			"boot",
+			"dtbo"
+		],
+		"entrada": "fastboot_reboot"
+	},
+	"avisos": [],
+	"variantes": [
+		{
+			"name": "Developer Kit (S905X4-B/K)",
+			"install_method": "fastboot_nexus",
+			"models": []
+		},
+		{
+			"name": "ADT-4/4+/4 (Low Ram)",
+			"install_method": "fastboot_nexus",
+			"models": []
+		}
+	]
+}

@@ -37,7 +37,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
 from app.catalogo import recetas  # noqa: E402
-from app.catalogo.catalogo import DESBLOQUEO_CON_CODIGO, DESBLOQUEO_EXTERNO, _fichas, limpiar_html  # noqa: E402
+from app.catalogo.catalogo import DESBLOQUEO_CON_CODIGO, DESBLOQUEO_EXTERNO, _fichas, ficha_wiki, limpiar_html  # noqa: E402
 
 CARPETA = RAIZ / "data" / "catalogo" / "perfiles" / "generados"
 URL_FICHA = "https://github.com/LineageOS/lineage_wiki/blob/{commit}/_data/devices/{codename}.yml"
@@ -275,6 +275,14 @@ def perfil_de(codename: str, ficha: dict | None, commit: str, hoy: str) -> dict 
 		"guias": _guias(ficha or {"vendor": "Google"}),
 		"avisos": [a for r in compatibilidad.rutas for a in r.avisos],
 	}
+	variantes = ficha.get("variantes") or []
+	if variantes:
+		perfil["variantes"] = variantes
+		distintas = [v for v in variantes if v.get("install_method") != ficha.get("install_method")]
+		for v in distintas:
+			perfil["avisos"].append(
+				f"La variante «{v.get('name')}» ({', '.join(v.get('models') or []) or 'sin número de modelo'}) se desbloquea de otra forma ({v.get('install_method')}): compruebe su variante antes de empezar."
+			)
 	previo = ficha.get("before_install")
 	if isinstance(previo, dict) and previo.get("instructions") == "needs_specific_android_fw" and previo.get("version"):
 		version = str(previo["version"])
@@ -353,13 +361,134 @@ def escribir_listas(perfiles: list[dict], hoy: str) -> None:
 		destino.write_text("\n".join(lineas), encoding="utf-8")
 
 
+MARCA_INICIO = "<!-- estadisticas:inicio (las escribe tools/generar_perfiles.py; no editar a mano) -->"
+MARCA_FIN = "<!-- estadisticas:fin -->"
+TIPOS_ES = {
+	"phone": "teléfonos",
+	"phone (slider)": "teléfonos con teclado deslizante",
+	"foldable": "teléfonos plegables",
+	"tablet": "tabletas",
+	"set top box": "reproductores para el televisor",
+	"tv": "televisores",
+	"handheld game console": "consolas portátiles",
+}
+
+
+def _fila(etiqueta: str, n: int, total: int) -> str:
+	return f"| {etiqueta} | {n} | {round(100 * n / total) if total else 0} % |"
+
+
+def estadisticas_markdown(perfiles: list[dict], hoy: str) -> str:
+	"""Sección de estadísticas del README (en español) a partir de los perfiles generados."""
+	from collections import Counter
+
+	total = len(perfiles)
+	nombres = [{s["nombre"] for s in p["sistemas"]} for p in perfiles]
+	con_lineage = sum("LineageOS" in n for n in nombres)
+	con_graphene = sum("GrapheneOS" in n for n in nombres)
+	con_los_dos = sum(len(n) == 2 for n in nombres)
+	rutas = Counter(r for p in perfiles for r in set(p["rutas_permitidas"]) if r != "eos_recovery")
+	samsung = sum(p["fabricante"].lower() == "samsung" for p in perfiles)
+	mejores = Counter()
+	for p in perfiles:
+		ids = set(p["rutas_permitidas"])
+		if "grapheneos_fastboot" in ids or "twrp_temporal" in ids:
+			mejores["autonoma"] += 1
+		else:
+			mejores["guiada"] += 1
+	desbloqueo = Counter(p["desbloqueo"].get("tipo", "") for p in perfiles)
+	tipos = Counter(p.get("tipo", "phone") for p in perfiles)
+	fabricantes = Counter(p["fabricante"] for p in perfiles)
+	no_compatibles = Counter()
+	todos = recetas.todos()
+	for c in todos:
+		if not c.compatible:
+			motivo = c.motivo_no_compatible
+			if "samloader" in motivo or "vbmeta" in motivo or ("Samsung" in motivo and "previos" in motivo):
+				motivo = "Samsung con pasos previos especiales (vbmeta y restablecimiento)"
+			elif "no usa fastboot estándar" in motivo:
+				motivo = "método de instalación sin fastboot estándar (" + motivo.split("(", 1)[1].split(")", 1)[0] + ")"
+			elif "wiki de LineageOS ni en la lista de GrapheneOS" in motivo:
+				motivo = "sin ficha de instalación oficial"
+			no_compatibles[motivo] += 1
+	lineas = [
+		MARCA_INICIO,
+		"",
+		f"### Estadísticas de compatibilidad ({hoy})",
+		"",
+		f"**{total} modelos compatibles**, de {len(todos)} que conocen las fuentes oficiales. Cada uno tiene su propio perfil en `data/catalogo/perfiles/generados/`.",
+		"",
+		"**Por sistema:**",
+		"",
+		"| Sistema | Modelos | Del total |",
+		"|---|---|---|",
+		_fila("LineageOS", con_lineage, total),
+		_fila("GrapheneOS", con_graphene, total),
+		_fila("Los dos (LineageOS y GrapheneOS)", con_los_dos, total),
+		"",
+		"**Por ruta de instalación** (un modelo puede tener varias):",
+		"",
+		"| Ruta | Modelos | Del total |",
+		"|---|---|---|",
+		_fila("TWRP arrancado desde el PC: autónoma", rutas["twrp_temporal"], total),
+		_fila("Lineage Recovery: guiada por voz", rutas["lineage_recovery"], total),
+		_fila("GrapheneOS por fastboot: autónoma", rutas["grapheneos_fastboot"], total),
+		_fila("Lineage Recovery escrito en modo Download de Samsung (experimental)", samsung, total),
+		"",
+		"**Por autonomía de la mejor ruta:**",
+		"",
+		"| Autonomía | Modelos | Del total |",
+		"|---|---|---|",
+		_fila("Autónoma: tras confirmar el desbloqueo, todo lo hace el PC", mejores["autonoma"], total),
+		_fila("Guiada: pulsaciones en el recovery, explicadas por voz", mejores["guiada"], total),
+		"",
+		"**Por desbloqueo del bootloader:**",
+		"",
+		"| Desbloqueo | Modelos | Del total |",
+		"|---|---|---|",
+	]
+	for clave, n in desbloqueo.most_common():
+		lineas.append(_fila(DESBLOQUEO_ES.get(clave, clave).replace("«", "").replace("»", ""), n, total))
+	lineas += ["", "**Por tipo de aparato:**", "", "| Tipo | Modelos | Del total |", "|---|---|---|"]
+	for clave, n in tipos.most_common():
+		lineas.append(_fila(TIPOS_ES.get(str(clave).lower(), str(clave)), n, total))
+	lineas += ["", f"**Por fabricante** ({len(fabricantes)} marcas):", "", "| Fabricante | Modelos | Del total |", "|---|---|---|"]
+	for nombre, n in sorted(fabricantes.items(), key=lambda par: (-par[1], par[0].lower())):
+		lineas.append(_fila(nombre, n, total))
+	lineas += ["", f"**No compatibles todavía** ({sum(no_compatibles.values())} modelos):", "", "| Motivo | Modelos |", "|---|---|"]
+	for motivo, n in no_compatibles.most_common():
+		lineas.append(f"| {motivo} | {n} |")
+	lineas += [
+		"",
+		"Probado en un teléfono real: solo el OnePlus 6 (ruta TWRP, 28-11-2026). Los demás perfiles se generan de las fuentes oficiales y la aplicación comprueba cada paso. La lista completa, modelo por modelo, está en [data/docs/compatibles.md](data/docs/compatibles.md).",
+		"",
+		MARCA_FIN,
+	]
+	return "\n".join(lineas)
+
+
+def escribir_estadisticas(perfiles: list[dict], hoy: str) -> None:
+	"""Sustituye en README.md lo que hay entre las dos marcas (o lo añade tras «Teléfonos compatibles»)."""
+	readme = RAIZ / "README.md"
+	texto = readme.read_text(encoding="utf-8")
+	seccion = estadisticas_markdown(perfiles, hoy)
+	if MARCA_INICIO in texto and MARCA_FIN in texto:
+		antes = texto.split(MARCA_INICIO, 1)[0]
+		despues = texto.split(MARCA_FIN, 1)[1]
+		texto = antes + seccion + despues
+	else:
+		ancla = "### Lo que hay que saber antes"
+		texto = texto.replace(ancla, seccion + "\n\n" + ancla, 1)
+	readme.write_text(texto, encoding="utf-8")
+
+
 def main() -> int:
 	parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
 	parser.add_argument("--destino", type=Path, default=CARPETA)
 	argumentos = parser.parse_args()
 	datos_wiki = json.loads((RAIZ / "data" / "catalogo" / "dispositivos_lineage.json").read_text(encoding="utf-8"))
 	commit = datos_wiki.get("commit", "master")
-	fichas = {f.get("codename", c): f for c, f in _fichas().items()}
+	fichas = {cod: ficha_wiki(cod) for cod in {f.get("codename", c) for c, f in _fichas().items()}}
 	gos = json.loads((RAIZ / "data" / "catalogo" / "grapheneos_dispositivos.json").read_text(encoding="utf-8")).get("dispositivos", {})
 	revisados = {p.stem for p in (RAIZ / "data" / "catalogo" / "perfiles").glob("*.json")}
 	hoy = date.today().isoformat()
@@ -400,6 +529,7 @@ def main() -> int:
 		encoding="utf-8",
 	)
 	escribir_listas(indice, hoy)
+	escribir_estadisticas(indice, hoy)
 	print(f"{escritos} perfiles; LineageOS {sistemas['LineageOS']}, GrapheneOS {sistemas['GrapheneOS']}, con los dos {sistemas['ambos']}; teclas con alguna frase sin traducir: {sin_traducir}")
 	return 0
 

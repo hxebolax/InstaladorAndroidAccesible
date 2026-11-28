@@ -1,0 +1,95 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "FP3",
+	"fabricante": "Fairphone",
+	"nombre": "Fairphone 3 / 3+",
+	"alias_codename": [
+		"FP3"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "Qualcomm SDM632 Snapdragon 632",
+	"lanzamiento": "2019-09",
+	"arquitectura": "arm64",
+	"ab": true,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/FP3.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/fairphone/fairphone3.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "22.2",
+			"versiones": [
+				"16.0",
+				"17.1",
+				"18.1",
+				"19.1",
+				"20",
+				"21",
+				"22.1",
+				"22.2"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/FP3"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "codigo",
+		"explicacion": "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Fairphone: pida el código de desbloqueo en la web de Fairphone."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Suéltelos cuando aparezca el logotipo de arranque.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido. Suéltelos cuando aparezca el logotipo de arranque.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "boot",
+		"previas": [],
+		"entrada": "fastboot_menu"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP.",
+		"Si el bootloader no acepta «fastboot reboot recovery», se entra al recovery con el menú del bootloader (unas 3 pulsaciones)."
+	],
+	"variantes": [
+		{
+			"name": "3",
+			"install_method": "fastboot_fairphone",
+			"models": []
+		},
+		{
+			"name": "3+",
+			"install_method": "fastboot_fairphone",
+			"models": []
+		}
+	],
+	"twrp": {
+		"nombre": "Fairphone 3",
+		"oem": "Fairphone",
+		"downloadfolder": "FP3",
+		"supportstatus": "Current",
+		"maintainer": "Chaosmaster",
+		"pagina": "https://twrp.me/fairphone/fairphone3.html"
+	}
+}

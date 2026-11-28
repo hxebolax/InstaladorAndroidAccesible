@@ -1,0 +1,93 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "iceland",
+	"fabricante": "OnePlus",
+	"nombre": "OnePlus Pad 3 Pro / Pad 4",
+	"alias_codename": [
+		"iceland"
+	],
+	"modelos": [
+		"OPD2513",
+		"OPD2514"
+	],
+	"tipo": "tablet",
+	"soc": "Qualcomm SM8850 Snapdragon 8 Elite Gen 5",
+	"lanzamiento": "2026-04",
+	"arquitectura": "arm64",
+	"ab": true,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/iceland.yml",
+		"fuentes_adicionales": [],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "24.0",
+			"versiones": [
+				"24.0"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/iceland"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz",
+	"desbloqueo": {
+		"orden": "flashing unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot flashing unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba, Volumen abajo y encendido.",
+		"recovery": "",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [
+			"boot",
+			"dtbo",
+			"init_boot",
+			"vbmeta",
+			"vendor_boot"
+		],
+		"entrada": "fastboot_menu"
+	},
+	"avisos": [
+		"Si el bootloader no acepta «fastboot reboot recovery», se entra al recovery con el menú del bootloader (unas 3 pulsaciones)."
+	],
+	"variantes": [
+		{
+			"name": "Pad 3 Pro",
+			"install_method": "fastboot_oplus",
+			"models": [
+				"OPD2513"
+			]
+		},
+		{
+			"name": "Pad 4",
+			"install_method": "fastboot_oplus",
+			"models": [
+				"OPD2514"
+			]
+		}
+	],
+	"firmware": {
+		"android_requerido": "16",
+		"incluido_en_rom": true,
+		"descripcion": "LineageOS para este teléfono necesita el firmware del fabricante de Android 16 instalado antes (no se aplica a GrapheneOS, que trae el suyo).",
+		"aviso_si_desconocido": "No se puede confirmar el firmware. Si el teléfono tiene el sistema original del fabricante con Android 16, es el correcto."
+	}
+}

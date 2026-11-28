@@ -1,0 +1,100 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "oneplus3",
+	"fabricante": "OnePlus",
+	"nombre": "OnePlus 3 / 3T",
+	"alias_codename": [
+		"oneplus3"
+	],
+	"modelos": [
+		"A3000",
+		"A3003"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8996 Snapdragon 820",
+	"lanzamiento": "2016-06",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/oneplus3.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/oneplus/oneplusthree.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "18.1",
+			"versiones": [
+				"14.1",
+				"15.1",
+				"16.0",
+				"17.1",
+				"18.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/oneplus3"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "fastboot_menu"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP.",
+		"Si el bootloader no acepta «fastboot reboot recovery», se entra al recovery con el menú del bootloader (unas 3 pulsaciones)."
+	],
+	"variantes": [
+		{
+			"name": "3",
+			"install_method": "fastboot_nexus",
+			"models": [
+				"A3000",
+				"A3003"
+			]
+		},
+		{
+			"name": "3T",
+			"install_method": "fastboot_nexus",
+			"models": [
+				"A3000",
+				"A3003"
+			]
+		}
+	],
+	"twrp": {
+		"nombre": "OnePlus 3/3T",
+		"oem": "OnePlus",
+		"downloadfolder": "oneplus3",
+		"supportstatus": "Current",
+		"maintainer": "dianlujitao",
+		"pagina": "https://twrp.me/oneplus/oneplusthree.html"
+	}
+}

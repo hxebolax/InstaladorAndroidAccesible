@@ -1,0 +1,80 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "umts_spyder",
+	"fabricante": "Motorola",
+	"nombre": "Motorola DROID RAZR (GSM) / DROID RAZR MAXX (GSM)",
+	"alias_codename": [
+		"umts_spyder"
+	],
+	"modelos": [
+		"XT910"
+	],
+	"tipo": "phone",
+	"soc": "TI OMAP4430",
+	"lanzamiento": "2011-11-11",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/umts_spyder.yml",
+		"fuentes_adicionales": [],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "14.1",
+			"versiones": [
+				"13.0",
+				"14.1"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/umts_spyder"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "codigo",
+		"explicacion": "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Motorola: la aplicación lee los datos de desbloqueo (fastboot oem get_unlock_data); péguelos en la web de Motorola, que le enviará el código por correo, y escríbalo en la primera página del asistente."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba, Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez encendido. (Texto original de la wiki, en inglés: «At the SafeStrap splash screen press Menu within 10 seconds.»)",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [],
+	"variantes": [
+		{
+			"name": "DROID RAZR (GSM)",
+			"install_method": "fastboot_motorola",
+			"models": [
+				"XT910"
+			]
+		},
+		{
+			"name": "DROID RAZR MAXX (GSM)",
+			"install_method": "fastboot_motorola",
+			"models": [
+				"XT910"
+			]
+		}
+	]
+}

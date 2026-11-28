@@ -29,7 +29,7 @@ def test_todos_los_telefonos_tienen_una_respuesta():
 	todos = recetas.todos()
 	assert len(todos) > 600
 	compatibles = [c for c in todos if c.compatible]
-	assert len(compatibles) > 350
+	assert len(compatibles) > 550
 	assert all(c.motivo_no_compatible for c in todos if not c.compatible)
 
 
@@ -65,3 +65,15 @@ def test_traduccion_de_las_teclas():
 	assert completo and texto.startswith("Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.") and "«FASTBOOT»" in texto
 	texto, completo = modulo.traducir_teclas("Do a strange dance.")
 	assert not completo and "en inglés" in texto
+
+
+def test_modelos_con_variantes_en_la_wiki():
+	"""alioth está en la wiki como alioth_variant1..3: antes no se encontraba."""
+	from app.catalogo import catalogo
+
+	perfil = catalogo.cargar_perfil("alioth")
+	assert perfil is not None and "POCO F3" in perfil.nombre and "Mi 11X" in perfil.nombre
+	assert recetas.compatibilidad("alioth").compatible
+	oneplus = catalogo.cargar_perfil("guacamole")
+	assert len(oneplus.ficha["variantes"]) == 2
+	assert any("T-Mobile" in a for a in oneplus.revisado.get("avisos", []))

@@ -1,0 +1,118 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "hotdogb",
+	"fabricante": "OnePlus",
+	"nombre": "OnePlus 7T / 7T (T-Mobile)",
+	"alias_codename": [
+		"hotdogb"
+	],
+	"modelos": [
+		"HD1900",
+		"HD1901",
+		"HD1903",
+		"HD1905",
+		"HD1907"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm SM8150-AC Snapdragon 855+",
+	"lanzamiento": "2019-09",
+	"arquitectura": "arm64",
+	"ab": true,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/hotdogb.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/oneplus/oneplus7t.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "24.0",
+			"versiones": [
+				"18.1",
+				"19.1",
+				"20",
+				"21",
+				"22.1",
+				"22.2",
+				"23.0",
+				"23.2",
+				"24.0"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/hotdogb"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba, Volumen abajo y encendido.",
+		"recovery": "",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [
+			"dtbo",
+			"vbmeta"
+		],
+		"entrada": "fastboot_menu"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP.",
+		"Si el bootloader no acepta «fastboot reboot recovery», se entra al recovery con el menú del bootloader (unas 3 pulsaciones).",
+		"La variante «7T (T-Mobile)» (HD1907) se desbloquea de otra forma (fastboot_oneplus_tmo): compruebe su variante antes de empezar."
+	],
+	"variantes": [
+		{
+			"name": "7T",
+			"install_method": "fastboot_nexus",
+			"models": [
+				"HD1900",
+				"HD1901",
+				"HD1903",
+				"HD1905"
+			]
+		},
+		{
+			"name": "7T (T-Mobile)",
+			"install_method": "fastboot_oneplus_tmo",
+			"models": [
+				"HD1907"
+			]
+		}
+	],
+	"firmware": {
+		"android_requerido": "12",
+		"incluido_en_rom": true,
+		"descripcion": "LineageOS para este teléfono necesita el firmware del fabricante de Android 12 instalado antes (no se aplica a GrapheneOS, que trae el suyo).",
+		"aviso_si_desconocido": "No se puede confirmar el firmware. Si el teléfono tiene el sistema original del fabricante con Android 12, es el correcto."
+	},
+	"twrp": {
+		"nombre": "OnePlus 7T (hotdogb)",
+		"oem": "OnePlus",
+		"downloadfolder": "hotdog",
+		"supportstatus": "Unmaintained",
+		"maintainer": "Unmaintained",
+		"pagina": "https://twrp.me/oneplus/oneplus7t.html"
+	}
+}

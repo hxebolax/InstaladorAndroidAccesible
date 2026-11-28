@@ -1,0 +1,107 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "foster",
+	"fabricante": "NVIDIA",
+	"nombre": "NVIDIA Shield TV (2015 / 2015 Pro / 2017 / 2019 Pro) [Android TV] / Jetson TX1 [Android TV]",
+	"alias_codename": [
+		"foster"
+	],
+	"modelos": [
+		"darcy",
+		"foster_e",
+		"foster_e_hdd",
+		"mdarcy",
+		"jetson_cv"
+	],
+	"tipo": "Set top box",
+	"soc": "NVIDIA Tegra X1 (T210)",
+	"lanzamiento": "2015-05-28",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/foster.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/nvidia/nvidiahshieldandroidtv.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "22.2",
+			"versiones": [
+				"14.1",
+				"15.1",
+				"17.1",
+				"18.1",
+				"20",
+				"21",
+				"22.1",
+				"22.2"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/foster"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": false,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "",
+		"recovery": "(Texto original de la wiki, en inglés: «With the device powered off, plug the included Shield controller into the USB-A port on the back of the device.») (Texto original de la wiki, en inglés: «Next, hold the A button and B button while plugging the device into power, continue until a menu is displayed.») (Texto original de la wiki, en inglés: «Tap the Y button until \"Boot recovery kernel\" is selected.») (Texto original de la wiki, en inglés: «Now, press the A button to select this option.»)",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP.",
+		"La variante «Jetson TX1 [Android TV]» (jetson_cv) se desbloquea de otra forma (apx): compruebe su variante antes de empezar."
+	],
+	"variantes": [
+		{
+			"name": "Shield TV (2015 / 2015 Pro / 2017 / 2019 Pro) [Android TV]",
+			"install_method": "fastboot_nexus",
+			"models": [
+				"darcy",
+				"foster_e",
+				"foster_e_hdd",
+				"mdarcy"
+			]
+		},
+		{
+			"name": "Jetson TX1 [Android TV]",
+			"install_method": "apx",
+			"models": [
+				"jetson_cv"
+			]
+		}
+	],
+	"twrp": {
+		"nombre": "NVidia Shield Android TV",
+		"oem": "NVidia",
+		"downloadfolder": "foster",
+		"supportstatus": "Current",
+		"maintainer": "webgeek1234",
+		"pagina": "https://twrp.me/nvidia/nvidiahshieldandroidtv.html"
+	}
+}

@@ -36,11 +36,135 @@ Si te gusta este trabajo, puedes [invitarme a un café](https://www.paypal.com/p
 ### Teléfonos compatibles
 
 - **OnePlus 6 (enchilada)**: perfil revisado a mano. La instalación autónoma con TWRP se ha probado entera en un teléfono real (28-11-2026).
-- **487 modelos con perfil propio**, generado a partir de la wiki oficial de LineageOS, la lista oficial de TWRP y la de GrapheneOS. Cada perfil trae los sistemas que admite, sus rutas (autónoma con TWRP o guiada con Lineage Recovery), el desbloqueo, los botones en español y las particiones. La lista completa está en [data/docs/compatibles.md](data/docs/compatibles.md) y en Ayuda, Teléfonos compatibles.
+- **571 modelos con perfil propio**, generado a partir de la wiki oficial de LineageOS, la lista oficial de TWRP y la de GrapheneOS. Cada perfil trae los sistemas que admite, sus rutas (autónoma con TWRP o guiada con Lineage Recovery), el desbloqueo, los botones en español y las particiones. La lista completa está en [data/docs/compatibles.md](data/docs/compatibles.md) y en Ayuda, Teléfonos compatibles.
 - **GrapheneOS** en los Google Pixel del 6 al 10 (21 modelos): instalación autónoma por fastboot desde el zip oficial, con la firma comprobada.
-- **Samsung** (92 modelos, experimental y sin probar todavía en ninguno): modo Download con samloader-rs, como indica la guía oficial de LineageOS.
+- **Samsung** (95 modelos, experimental y sin probar todavía en ninguno): modo Download con samloader-rs, como indica la guía oficial de LineageOS.
 - Los que se desbloquean con una herramienta del fabricante (Xiaomi, OPPO, realme, Huawei, Amazon) se pueden instalar una vez desbloqueados con esa herramienta.
 - **Gestor del teléfono** (Herramientas): instalar, desinstalar, quitar y restaurar apps del sistema, desactivar, extraer el APK y explorar, subir y bajar archivos.
+
+<!-- estadisticas:inicio (las escribe tools/generar_perfiles.py; no editar a mano) -->
+
+### Estadísticas de compatibilidad (2026-11-28)
+
+**571 modelos compatibles**, de 649 que conocen las fuentes oficiales. Cada uno tiene su propio perfil en `data/catalogo/perfiles/generados/`.
+
+**Por sistema:**
+
+| Sistema | Modelos | Del total |
+|---|---|---|
+| LineageOS | 571 | 100 % |
+| GrapheneOS | 21 | 4 % |
+| Los dos (LineageOS y GrapheneOS) | 21 | 4 % |
+
+**Por ruta de instalación** (un modelo puede tener varias):
+
+| Ruta | Modelos | Del total |
+|---|---|---|
+| TWRP arrancado desde el PC: autónoma | 228 | 40 % |
+| Lineage Recovery: guiada por voz | 571 | 100 % |
+| GrapheneOS por fastboot: autónoma | 21 | 4 % |
+| Lineage Recovery escrito en modo Download de Samsung (experimental) | 95 | 17 % |
+
+**Por autonomía de la mejor ruta:**
+
+| Autonomía | Modelos | Del total |
+|---|---|---|
+| Autónoma: tras confirmar el desbloqueo, todo lo hace el PC | 249 | 44 % |
+| Guiada: pulsaciones en el recovery, explicadas por voz | 322 | 56 % |
+
+**Por desbloqueo del bootloader:**
+
+| Desbloqueo | Modelos | Del total |
+|---|---|---|
+| orden de fastboot | 210 | 37 % |
+| herramienta del fabricante, antes | 142 | 25 % |
+| código del fabricante | 132 | 23 % |
+| solo Desbloqueo OEM | 73 | 13 % |
+| ya desbloqueado | 14 | 2 % |
+
+**Por tipo de aparato:**
+
+| Tipo | Modelos | Del total |
+|---|---|---|
+| teléfonos | 485 | 85 % |
+| tabletas | 50 | 9 % |
+| reproductores para el televisor | 15 | 3 % |
+| consolas portátiles | 10 | 2 % |
+| teléfonos plegables | 5 | 1 % |
+| teléfonos con teclado deslizante | 4 | 1 % |
+| televisores | 2 | 0 % |
+
+**Por fabricante** (47 marcas):
+
+| Fabricante | Modelos | Del total |
+|---|---|---|
+| Samsung | 95 | 17 % |
+| Xiaomi | 85 | 15 % |
+| Motorola | 80 | 14 % |
+| Google | 58 | 10 % |
+| OnePlus | 46 | 8 % |
+| Sony | 45 | 8 % |
+| LG | 23 | 4 % |
+| ASUS | 16 | 3 % |
+| BQ | 10 | 2 % |
+| HTC | 10 | 2 % |
+| Nubia | 10 | 2 % |
+| Huawei | 8 | 1 % |
+| AYN | 7 | 1 % |
+| Lenovo | 7 | 1 % |
+| NVIDIA | 6 | 1 % |
+| OPPO | 6 | 1 % |
+| Realme | 6 | 1 % |
+| Fairphone | 5 | 1 % |
+| Nokia | 4 | 1 % |
+| Amazon | 3 | 1 % |
+| LeEco | 3 | 1 % |
+| Razer | 3 | 1 % |
+| YU | 3 | 1 % |
+| F(x)tec | 2 | 0 % |
+| Freebox | 2 | 0 % |
+| Nothing | 2 | 0 % |
+| Retroid Pocket | 2 | 0 % |
+| SHIFT | 2 | 0 % |
+| Wileyfox | 2 | 0 % |
+| Zinwa | 2 | 0 % |
+| ZUK | 2 | 0 % |
+| 10.or | 1 | 0 % |
+| ARK | 1 | 0 % |
+| Daylight | 1 | 0 % |
+| DroidLogic | 1 | 0 % |
+| Dynalink | 1 | 0 % |
+| Essential | 1 | 0 % |
+| Nextbit | 1 | 0 % |
+| OSOM | 1 | 0 % |
+| SDMC | 1 | 0 % |
+| Smartisan | 1 | 0 % |
+| Solana | 1 | 0 % |
+| Vsmart | 1 | 0 % |
+| Walmart | 1 | 0 % |
+| Wingtech | 1 | 0 % |
+| Yandex | 1 | 0 % |
+| ZTE | 1 | 0 % |
+
+**No compatibles todavía** (78 modelos):
+
+| Motivo | Modelos |
+|---|---|
+| método de instalación sin fastboot estándar (dd) | 33 |
+| Samsung con pasos previos especiales (vbmeta y restablecimiento) | 21 |
+| método de instalación sin fastboot estándar (amlogic_update) | 8 |
+| método de instalación sin fastboot estándar (apx) | 4 |
+| método de instalación sin fastboot estándar (fastboot_realme_china) | 3 |
+| método de instalación sin fastboot estándar (nintendo) | 2 |
+| método de instalación sin fastboot estándar (oor) | 2 |
+| método de instalación sin fastboot estándar (edl_custom) | 2 |
+| método de instalación sin fastboot estándar (desconocido) | 1 |
+| Este teléfono no tiene USB para datos. | 1 |
+| método de instalación sin fastboot estándar (fastboot_zte) | 1 |
+
+Probado en un teléfono real: solo el OnePlus 6 (ruta TWRP, 28-11-2026). Los demás perfiles se generan de las fuentes oficiales y la aplicación comprueba cada paso. La lista completa, modelo por modelo, está en [data/docs/compatibles.md](data/docs/compatibles.md).
+
+<!-- estadisticas:fin -->
 
 ### Lo que hay que saber antes
 

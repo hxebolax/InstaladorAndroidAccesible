@@ -1,0 +1,123 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "haydn",
+	"fabricante": "Xiaomi",
+	"nombre": "Xiaomi Mi 11i / Redmi K40 Pro / Redmi K40 Pro+ / Mi 11X Pro",
+	"alias_codename": [
+		"haydn"
+	],
+	"modelos": [
+		"M2012K11G",
+		"M2012K11C",
+		"M2012K11I"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm SM8350 Snapdragon 888",
+	"lanzamiento": "2021-01",
+	"arquitectura": "arm64",
+	"ab": true,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/haydn.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/xiaomi/xiaomiredmik40pro.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "23.2",
+			"versiones": [
+				"19.1",
+				"20",
+				"21",
+				"22.1",
+				"22.2",
+				"23.2"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/haydn"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "externo",
+		"explicacion": "con la herramienta del fabricante, antes de usar esta aplicación",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Desbloquee el bootloader antes con la herramienta oficial del fabricante; la aplicación sigue desde un bootloader desbloqueado."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Siga pulsando los dos botones hasta que aparezca en pantalla «FASTBOOT» (el teléfono suele vibrar antes); después suéltelos.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido. Siga pulsando los dos botones hasta que aparezca el logotipo «MI»; después suéltelos.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "boot",
+		"previas": [
+			"dtbo",
+			"vendor_boot"
+		],
+		"entrada": "fastboot_reboot"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"variantes": [
+		{
+			"name": "Mi 11i",
+			"install_method": "fastboot_xiaomi_hyperos",
+			"models": [
+				"M2012K11G"
+			]
+		},
+		{
+			"name": "Redmi K40 Pro",
+			"install_method": "fastboot_xiaomi_hyperos",
+			"models": [
+				"M2012K11C"
+			]
+		},
+		{
+			"name": "Redmi K40 Pro+",
+			"install_method": "fastboot_xiaomi_hyperos",
+			"models": [
+				"M2012K11C"
+			]
+		},
+		{
+			"name": "Mi 11X Pro",
+			"install_method": "fastboot_xiaomi_hyperos",
+			"models": [
+				"M2012K11I"
+			]
+		}
+	],
+	"firmware": {
+		"android_requerido": "14",
+		"incluido_en_rom": true,
+		"descripcion": "LineageOS para este teléfono necesita el firmware del fabricante de Android 14 instalado antes (no se aplica a GrapheneOS, que trae el suyo).",
+		"aviso_si_desconocido": "No se puede confirmar el firmware. Si el teléfono tiene el sistema original del fabricante con Android 14, es el correcto."
+	},
+	"twrp": {
+		"nombre": "Xiaomi Redmi K40 Pro",
+		"oem": "Xiaomi",
+		"downloadfolder": "haydn",
+		"supportstatus": "Current",
+		"maintainer": "Nebrassy",
+		"pagina": "https://twrp.me/xiaomi/xiaomiredmik40pro.html"
+	}
+}

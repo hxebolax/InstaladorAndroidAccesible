@@ -258,7 +258,36 @@ def ficha_wiki(codename: str) -> dict | None:
 			return json.loads(actualizada.read_text(encoding="utf-8"))
 		except (OSError, ValueError):
 			log.warning("Ficha actualizada ilegible: %s", actualizada)
-	return _fichas().get(codename)
+	return _fichas().get(codename) or _ficha_con_variantes(codename)
+
+
+def _ficha_con_variantes(codename: str) -> dict | None:
+	"""Fichas de la wiki con variantes (``alioth_variant1``, ``_variant2``...): una sola ficha.
+
+	La base es la primera variante; se juntan los nombres y los números de
+	modelo, y cada variante se guarda en ``variantes`` con su método de
+	instalación, porque a veces difiere (p. ej. la versión T-Mobile de un
+	OnePlus necesita un token de desbloqueo).
+	"""
+	variantes = sorted(
+		(f for clave, f in _fichas().items() if f.get("codename") == codename and "_variant" in clave),
+		key=lambda f: str(f.get("name", "")),
+	)
+	if not variantes:
+		return None
+	claves = sorted(k for k, f in _fichas().items() if f.get("codename") == codename and "_variant" in k)
+	base = dict(_fichas()[claves[0]])
+	nombres = []
+	modelos = []
+	for f in (_fichas()[k] for k in claves):
+		if f.get("name") and f["name"] not in nombres:
+			nombres.append(str(f["name"]))
+		modelos.extend(m for m in (f.get("models") or []) if m not in modelos)
+	base["name"] = " / ".join(nombres) or base.get("name", codename)
+	if modelos:
+		base["models"] = modelos
+	base["variantes"] = [{"name": _fichas()[k].get("name"), "install_method": _fichas()[k].get("install_method"), "models": _fichas()[k].get("models") or []} for k in claves]
+	return base
 
 
 def perfil_revisado(codename: str) -> dict:

@@ -1,0 +1,86 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "vegetalte",
+	"fabricante": "BQ",
+	"nombre": "BQ Aquaris E5 4G / Aquaris E5s",
+	"alias_codename": [
+		"vegetalte"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8916 Snapdragon 410",
+	"lanzamiento": "2014",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/vegetalte.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/bq/bqaquarise54g.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "14.1",
+			"versiones": [
+				"14.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/vegetalte"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Cuando el teléfono vibre, suelte encendido, espere un segundo y suelte Volumen abajo.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido. Cuando el teléfono vibre, suelte encendido, espere un segundo y suelte Volumen arriba.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"variantes": [
+		{
+			"name": "Aquaris E5 4G",
+			"install_method": "fastboot_nexus",
+			"models": []
+		},
+		{
+			"name": "Aquaris E5s",
+			"install_method": "fastboot_nexus",
+			"models": []
+		}
+	],
+	"twrp": {
+		"nombre": "BQ Aquaris E5 4G",
+		"oem": "BQ",
+		"downloadfolder": "vegetalte",
+		"supportstatus": "Current",
+		"maintainer": "Kra1o5",
+		"pagina": "https://twrp.me/bq/bqaquarise54g.html"
+	}
+}

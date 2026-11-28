@@ -1,0 +1,110 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "nx659j",
+	"fabricante": "Nubia",
+	"nombre": "Nubia Red Magic 5G (Global) / Red Magic 5G (China) / Red Magic 5S (Global) / Red Magic 5S (China)",
+	"alias_codename": [
+		"nx659j"
+	],
+	"modelos": [
+		"NX659J",
+		"NX659J-EEA",
+		"NX659J-UN"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm SM8250 Snapdragon 865",
+	"lanzamiento": "2020-03",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/nx659j.yml",
+		"fuentes_adicionales": [],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "23.2",
+			"versiones": [
+				"20",
+				"22.2",
+				"23.2"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/nx659j"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz",
+	"desbloqueo": {
+		"orden": "oem nubia_unlock NUBIA_NX659J",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem nubia_unlock NUBIA_NX659J» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [],
+	"variantes": [
+		{
+			"name": "Red Magic 5G (Global)",
+			"install_method": "fastboot_nubia",
+			"models": [
+				"NX659J",
+				"NX659J-EEA",
+				"NX659J-UN"
+			]
+		},
+		{
+			"name": "Red Magic 5G (China)",
+			"install_method": "fastboot_nubia",
+			"models": [
+				"NX659J",
+				"NX659J-EEA",
+				"NX659J-UN"
+			]
+		},
+		{
+			"name": "Red Magic 5S (Global)",
+			"install_method": "fastboot_nubia",
+			"models": [
+				"NX659J",
+				"NX659J-EEA",
+				"NX659J-UN"
+			]
+		},
+		{
+			"name": "Red Magic 5S (China)",
+			"install_method": "fastboot_nubia",
+			"models": [
+				"NX659J",
+				"NX659J-EEA",
+				"NX659J-UN"
+			]
+		}
+	],
+	"firmware": {
+		"android_requerido": "10",
+		"incluido_en_rom": true,
+		"descripcion": "LineageOS para este teléfono necesita el firmware del fabricante de Android 10 instalado antes (no se aplica a GrapheneOS, que trae el suyo).",
+		"aviso_si_desconocido": "No se puede confirmar el firmware. Si el teléfono tiene el sistema original del fabricante con Android 10, es el correcto."
+	}
+}

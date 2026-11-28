@@ -6,6 +6,8 @@ Cada versión tiene su apartado, de la más reciente a la más antigua.
 
 Primera versión publicada en GitHub. Sirve también para comprobar que el actualizador funciona: si tenía la 1.0.0, Ayuda, Buscar actualizaciones la encuentra, comprueba su firma, la instala conservando su carpeta `data` y vuelve a abrir el programa.
 
+- Los modelos que la wiki de LineageOS divide en variantes (por ejemplo, POCO F3, Redmi K40 y Mi 11X) ya se reconocen: 571 modelos compatibles en lugar de 487. Si una variante se desbloquea de otra forma, su perfil lo avisa.
+- Estadísticas de compatibilidad en el README.
 - Opciones, Lectura de las listas: elija si al moverse por las columnas se dice el número de fila, el nombre de la columna y el contenido de la celda, como en las preferencias de accesibilidad de SocialRSS.
 - Al recompilar ya no se pierden la clave ADB, la configuración, las sesiones ni las descargas de la versión compilada.
 - El aviso de preparación de los binarios vuelve a decir «data\bin».
@@ -15,7 +17,7 @@ Primera versión publicada en GitHub. Sirve también para comprobar que el actua
 ### Novedades de la segunda prueba
 
 - Instalación completa y autónoma comprobada en un OnePlus 6 real con la ruta TWRP: LineageOS 22.2, MindTheGapps, eSpeak NG, idioma español, TalkBack y voz activos.
-- Un perfil para cada uno de los 487 teléfonos compatibles, con todos sus sistemas y rutas, y la lista en Ayuda, Teléfonos compatibles.
+- Un perfil para cada uno de los 571 teléfonos compatibles, con todos sus sistemas y rutas, y la lista en Ayuda, Teléfonos compatibles.
 - GrapheneOS en los Google Pixel del 6 al 10: instalación por fastboot desde el zip oficial firmado, con la firma comprobada y la opción de volver a bloquear.
 - Samsung (experimental, sin probar): modo Download y samloader-rs, avisando por voz del momento de cambiar de botón.
 - Motorola: lectura de los datos de desbloqueo para la web del fabricante.

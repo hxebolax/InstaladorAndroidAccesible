@@ -1,0 +1,87 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "Z00T",
+	"fabricante": "ASUS",
+	"nombre": "ASUS Zenfone 2 Laser (1080p) / Zenfone 2 Selfie (1080p)",
+	"alias_codename": [
+		"Z00T"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8939 Snapdragon 615",
+	"lanzamiento": "2015-11",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/Z00T.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/asus/asuszenfone2laser1080p.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "15.1",
+			"versiones": [
+				"14.1",
+				"15.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/Z00T"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido. En la pantalla siguiente (modo fastboot) use Volumen abajo para ir hasta «RECOVERY» y pulse encendido para elegirlo.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"variantes": [
+		{
+			"name": "Zenfone 2 Laser (1080p)",
+			"install_method": "fastboot_zenfone",
+			"models": []
+		},
+		{
+			"name": "Zenfone 2 Selfie (1080p)",
+			"install_method": "fastboot_zenfone",
+			"models": []
+		}
+	],
+	"twrp": {
+		"nombre": "Asus ZenFone 2 Laser 1080p",
+		"oem": "Asus",
+		"downloadfolder": "Z00T",
+		"supportstatus": "Current",
+		"maintainer": "LuK1337",
+		"pagina": "https://twrp.me/asus/asuszenfone2laser1080p.html"
+	}
+}
