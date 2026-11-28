@@ -58,3 +58,7 @@
 - Ctrl+F: buscar.
 - F3: siguiente resultado.
 - Escape: cerrar.
+
+## Opciones
+
+- Alt+F, Alt+M, Alt+N: qué se dice al recorrer las columnas de las listas (fila, columna, contenido).

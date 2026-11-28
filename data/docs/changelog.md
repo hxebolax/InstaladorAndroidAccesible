@@ -2,6 +2,14 @@
 
 Cada versión tiene su apartado, de la más reciente a la más antigua.
 
+## Versión 1.0.1 - 2026-11-28
+
+Primera versión publicada en GitHub. Sirve también para comprobar que el actualizador funciona: si tenía la 1.0.0, Ayuda, Buscar actualizaciones la encuentra, comprueba su firma, la instala conservando su carpeta `data` y vuelve a abrir el programa.
+
+- Opciones, Lectura de las listas: elija si al moverse por las columnas se dice el número de fila, el nombre de la columna y el contenido de la celda, como en las preferencias de accesibilidad de SocialRSS.
+- Al recompilar ya no se pierden la clave ADB, la configuración, las sesiones ni las descargas de la versión compilada.
+- El aviso de preparación de los binarios vuelve a decir «data\bin».
+
 ## Versión 1.0.0 - 2026-11-28
 
 ### Novedades de la segunda prueba

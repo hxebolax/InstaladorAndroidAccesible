@@ -122,3 +122,39 @@ def test_documento_inexistente_avisa_en_espanol(app_wx, monkeypatch):
 	assert dialogo_texto.mostrar_documento(None, "no_existe_nunca", "Manual") is False
 	assert len(vistos) == 1 and vistos[0][0] == "Manual" and vistos[0][2] == "&Aceptar"
 	assert "no_existe_nunca" in vistos[0][1]
+
+
+def test_opciones_de_lectura_de_las_listas(app_wx, datos_temporales, monkeypatch):
+	"""Como Preferencias, Accesibilidad de SocialRSS: fila, columna y contenido, cada uno opcional."""
+	from app.ui.accesibilidad import composicion, lista as modulo_lista
+	from app.ui.accesibilidad.lista import ListaAccesible
+
+	config = Configuracion()
+	composicion.establecer_preferencias_globales(
+		lambda: composicion.PreferenciasLectura(
+			numero_fila=bool(config.obtener("accesibilidad.lista_numero_fila", True)),
+			cabecera=bool(config.obtener("accesibilidad.lista_cabecera", True)),
+			contenido=bool(config.obtener("accesibilidad.lista_contenido", True)),
+		)
+	)
+	dichos = []
+	monkeypatch.setattr(modulo_lista.voz, "hablar", lambda texto, **_k: dichos.append(texto))
+	marco = wx.Frame(None)
+	try:
+		lista = ListaAccesible(marco, "Teléfonos", [("Modelo", 100), ("Estado", 100)])
+		lista.agregar_fila(["Pixel 9", "Android"])
+		lista.anunciar_celda(0, 1)
+		assert "Fila 1" in dichos[-1] and "Estado" in dichos[-1] and "Android" in dichos[-1]
+		dialogo = DialogoOpciones(None, config)
+		dialogo.casillas["accesibilidad.lista_numero_fila"].SetValue(False)
+		dialogo.casillas["accesibilidad.lista_cabecera"].SetValue(False)
+		dialogo.aplicar()
+		dialogo.Destroy()
+		lista.anunciar_celda(0, 1)
+		assert dichos[-1] == "Android", "el cambio se aplica al momento, sin reiniciar"
+		config.establecer("accesibilidad.lista_contenido", False)
+		lista.anunciar_celda(0, 1)
+		assert dichos[-1] == "Android", "con las tres desactivadas se dice igualmente el contenido"
+	finally:
+		composicion.establecer_preferencias_globales(None)
+		marco.Destroy()

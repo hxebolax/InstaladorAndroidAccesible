@@ -255,7 +255,17 @@ Instalación, Modo simulación. Sustituye el teléfono por uno simulado que se c
 
 ## Opciones
 
-Herramientas, Opciones (Ctrl+coma): idioma de la aplicación (automático, español o inglés; se aplica al reiniciar), avisos hablados, porcentajes, búsqueda de actualizaciones al iniciar, cada cuántos segundos buscar teléfonos, el puerto del servidor de adb y los valores iniciales del asistente.
+Herramientas, Opciones (Ctrl+coma): idioma de la aplicación (automático, español o inglés; se aplica al reiniciar), avisos hablados, porcentajes, lectura de las listas, búsqueda de actualizaciones al iniciar, cada cuántos segundos buscar teléfonos, el puerto del servidor de adb y los valores iniciales del asistente.
+
+### Lectura de las listas
+
+Al moverse por las columnas de cualquier lista con las flechas izquierda y derecha, o con Control más un número, el programa dice de cada celda lo que elija en Opciones:
+
+- **Decir el número de fila** (Alt+F): «Fila 1».
+- **Decir el nombre de la columna** (Alt+M): «Modelo», «Estado»...
+- **Decir el contenido de la celda** (Alt+N).
+
+Las tres vienen activadas. Si desactiva las tres, se dice igualmente el contenido. El cambio se aplica al momento en todas las listas, sin reiniciar.
 
 ## Actualizaciones del programa
 

@@ -39,3 +39,6 @@ data/bin/samloader/
 data/locales/**/*.mo
 # Datos personales de la versión compilada apartados mientras se recompila
 conservado_de_build/
+
+# Copia de una versión anterior para probar el actualizador
+pruebas_actualizacion/

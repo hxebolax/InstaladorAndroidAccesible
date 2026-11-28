@@ -78,6 +78,12 @@ VALORES_POR_DEFECTO: dict[str, Any] = {
 	"actualizaciones": {
 		"comprobar_al_iniciar": True,
 	},
+	"accesibilidad": {
+		# Qué se dice al moverse por las columnas de las listas (como en SocialRSS).
+		"lista_numero_fila": True,
+		"lista_cabecera": True,
+		"lista_contenido": True,
+	},
 	"instalacion": {
 		"activar_adb_recovery": True,
 		"paquete_accesible": True,

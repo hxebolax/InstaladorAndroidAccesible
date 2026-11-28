@@ -257,6 +257,16 @@ Installation, Simulation mode. It replaces the phone with a simulated one that b
 
 Tools, Options (Ctrl+comma): application language (automatic, Spanish, or English; applied after restarting), spoken messages, percentages, checking for updates at startup, how often to search for phones (in seconds), the adb server port, and the wizard's default values.
 
+### Reading lists
+
+When you move through the columns of any list with the left and right arrows, or with Control plus a number, the program says what you choose in Options for each cell:
+
+- **Say the row number:** “Row 1”.
+- **Say the column name:** “Model”, “Status”...
+- **Say the cell contents.**
+
+All three are on by default. If you turn off all three, the contents are still read. The change applies immediately to every list, without restarting.
+
 ## Program updates
 
 Help, Check for updates. The program checks the GitHub releases. Each version is signed: if the signature or the checksum does not match, it is not installed. The update keeps your `data` folder and, if the new version does not start, it automatically goes back to the previous one.

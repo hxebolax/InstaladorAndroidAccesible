@@ -1,4 +1,4 @@
-"""Opciones de la aplicación: idioma, voz, detección, adb y actualizaciones.
+"""Opciones de la aplicación: idioma, voz, lectura de las listas, detección, adb y actualizaciones.
 
 Patrón accesible: etiqueta creada justo antes de cada campo, casillas que se
 nombran solas, Aceptar (Intro) y Cancelar (Escape) en español, ayuda Ctrl+H
@@ -33,6 +33,12 @@ CASILLAS = [
 	("instalacion.activar_adb_recovery", N_("Proponer activar ADB en el &recovery en el asistente"), N_("Valor inicial de esa casilla en el asistente.")),
 	("instalacion.paquete_accesible", N_("Proponer el paquete «Primer arranque accesi&ble»"), N_("Valor inicial de esa casilla en el asistente.")),
 ]
+# Lectura de las listas al moverse por sus columnas (como Preferencias, Accesibilidad de SocialRSS).
+CASILLAS_LISTAS = [
+	("accesibilidad.lista_numero_fila", N_("Decir el número de &fila («Fila 1»)"), N_("Al moverse por las columnas, empieza diciendo en qué fila está.")),
+	("accesibilidad.lista_cabecera", N_("Decir el nombre de la colu&mna («Modelo», «Estado»...)"), N_("Al moverse por las columnas, dice el nombre de la columna antes de su contenido.")),
+	("accesibilidad.lista_contenido", N_("Decir el conte&nido de la celda"), N_("Al moverse por las columnas, dice lo que pone en la celda.")),
+]
 
 
 class DialogoOpciones(wx.Dialog):
@@ -60,6 +66,23 @@ class DialogoOpciones(wx.Dialog):
 			casilla.SetHelpText(_(ayuda))
 			self.casillas[clave] = casilla
 			principal.Add(casilla, 0, wx.ALL, 6)
+
+		caja = wx.StaticBoxSizer(wx.VERTICAL, self, _("Lectura de las listas"))
+		explicacion = wx.StaticText(
+			caja.GetStaticBox(),
+			label=_("Al moverse por las columnas de las listas (flechas izquierda y derecha, o Control más un número), elija qué se dice de cada celda:"),
+		)
+		explicacion.Wrap(self.FromDIP(460))
+		caja.Add(explicacion, 0, wx.ALL, 6)
+		for clave, etiqueta, ayuda in CASILLAS_LISTAS:
+			casilla = wx.CheckBox(caja.GetStaticBox(), label=_(etiqueta))
+			casilla.SetValue(bool(configuracion.obtener(clave, True)))
+			casilla.SetHelpText(_(ayuda))
+			self.casillas[clave] = casilla
+			caja.Add(casilla, 0, wx.ALL, 6)
+		nota = wx.StaticText(caja.GetStaticBox(), label=_("Si desactiva las tres, se dirá igualmente el contenido de la celda."))
+		caja.Add(nota, 0, wx.ALL, 6)
+		principal.Add(caja, 0, wx.EXPAND | wx.ALL, 8)
 
 		etiqueta_intervalo = wx.StaticText(self, label=_("Buscar teléfonos cada estos &segundos (0 = solo con F5):"))
 		self.intervalo = wx.SpinCtrl(self, min=0, max=600, initial=int(configuracion.obtener("dispositivos.intervalo_deteccion", 5)), name=_("Segundos entre búsquedas"))

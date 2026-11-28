@@ -2,6 +2,14 @@
 
 Each version has its own section, from newest to oldest.
 
+## Version 1.0.1 - 2026-11-28
+
+First version published on GitHub. It also serves to check that the updater works: if you had 1.0.0, Help, Check for updates finds it, verifies its signature, installs it while keeping your `data` folder, and reopens the program.
+
+- Options, Reading lists: choose whether moving through the columns says the row number, the column name, and the cell contents, as in SocialRSS's accessibility preferences.
+- Recompiling no longer loses the compiled version's ADB key, settings, sessions, or downloads.
+- The message when preparing the binaries shows “data\bin” again.
+
 ## Version 1.0.0 - 2026-11-28
 
 ### New in the second test

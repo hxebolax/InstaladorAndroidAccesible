@@ -137,6 +137,15 @@ class VentanaPrincipal(wx.Frame):
 	def __init__(self, configuracion: Configuracion, instancia: InstanciaUnica | None = None, controlador: Controlador | None = None) -> None:
 		super().__init__(None, title=NOMBRE_APLICACION)
 		self._config = configuracion
+		from app.ui.accesibilidad.composicion import PreferenciasLectura, establecer_preferencias_globales
+
+		establecer_preferencias_globales(
+			lambda: PreferenciasLectura(
+				numero_fila=bool(self._config.obtener("accesibilidad.lista_numero_fila", True)),
+				cabecera=bool(self._config.obtener("accesibilidad.lista_cabecera", True)),
+				contenido=bool(self._config.obtener("accesibilidad.lista_contenido", True)),
+			)
+		)
 		self._instancia = instancia
 		self.controlador = controlador or Controlador(configuracion)
 		self._bandeja: IconoBandeja | None = None

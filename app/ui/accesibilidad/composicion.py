@@ -47,6 +47,29 @@ class PreferenciasLectura:
 		)
 
 
+_proveedor_global = None
+
+
+def establecer_preferencias_globales(proveedor) -> None:
+	"""Fija la función que devuelve las preferencias de lectura de la configuración.
+
+	Todas las listas accesibles la consultan en cada anuncio, así que un cambio
+	en Opciones se aplica al momento, sin reiniciar.
+	"""
+	global _proveedor_global
+	_proveedor_global = proveedor
+
+
+def preferencias_globales() -> PreferenciasLectura:
+	"""Preferencias vigentes (todo activado si nadie ha fijado un proveedor)."""
+	if _proveedor_global is None:
+		return PreferenciasLectura()
+	try:
+		return _proveedor_global()
+	except Exception:  # noqa: BLE001 - leer la lista nunca debe fallar por la configuración
+		return PreferenciasLectura()
+
+
 def limpiar_para_voz(texto: str | None) -> str:
 	"""Normaliza espacios y saltos de línea para que la voz no lea caracteres raros."""
 	if not texto:

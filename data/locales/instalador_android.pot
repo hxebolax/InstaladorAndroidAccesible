@@ -3,9 +3,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: instalador_android 1.0.0\n"
+"Project-Id-Version: instalador_android 1.0.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 12:27+0100\n"
+"POT-Creation-Date: 2026-11-28 12:56+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -3171,7 +3171,7 @@ msgstr ""
 msgid "- Ninguna. Compruebe el cable (de datos, no solo de carga) y el puerto USB."
 msgstr ""
 
-#: app/services/controlador.py:184 app/ui/ventana_principal.py:325
+#: app/services/controlador.py:184 app/ui/ventana_principal.py:334
 #, python-brace-format
 msgid "Teléfonos detectados: {n}"
 msgstr ""
@@ -3707,28 +3707,28 @@ msgstr ""
 msgid "Todas desmarcadas"
 msgstr ""
 
-#: app/ui/accesibilidad/composicion.py:85 app/ui/accesibilidad/lista.py:393
+#: app/ui/accesibilidad/composicion.py:108 app/ui/accesibilidad/lista.py:393
 #, python-brace-format
 msgid "Fila {numero}"
 msgstr ""
 
-#: app/ui/accesibilidad/composicion.py:91
+#: app/ui/accesibilidad/composicion.py:114
 msgid "Contenido no disponible"
 msgstr ""
 
-#: app/ui/accesibilidad/composicion.py:93 app/ui/accesibilidad/composicion.py:94
+#: app/ui/accesibilidad/composicion.py:116 app/ui/accesibilidad/composicion.py:117
 msgid "Sin datos"
 msgstr ""
 
-#: app/ui/accesibilidad/composicion.py:99
+#: app/ui/accesibilidad/composicion.py:122
 msgid "marcada"
 msgstr ""
 
-#: app/ui/accesibilidad/composicion.py:99
+#: app/ui/accesibilidad/composicion.py:122
 msgid "no marcada"
 msgstr ""
 
-#: app/ui/accesibilidad/composicion.py:100
+#: app/ui/accesibilidad/composicion.py:123
 msgid "Elemento"
 msgstr ""
 
@@ -3766,7 +3766,7 @@ msgstr ""
 msgid "Información"
 msgstr ""
 
-#: app/ui/accesibilidad/dialogos.py:254 app/ui/dialogo_texto.py:56 app/ui/ventana_principal.py:409
+#: app/ui/accesibilidad/dialogos.py:254 app/ui/dialogo_texto.py:56 app/ui/ventana_principal.py:418
 msgid "Error"
 msgstr ""
 
@@ -4725,43 +4725,79 @@ msgstr ""
 msgid "Proponer el paquete «Primer arranque accesi&ble»"
 msgstr ""
 
-#: app/ui/dialogo_opciones.py:42
+#: app/ui/dialogo_opciones.py:38
+msgid "Decir el número de &fila («Fila 1»)"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:38
+msgid "Al moverse por las columnas, empieza diciendo en qué fila está."
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:39
+msgid "Decir el nombre de la colu&mna («Modelo», «Estado»...)"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:39
+msgid "Al moverse por las columnas, dice el nombre de la columna antes de su contenido."
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:40
+msgid "Decir el conte&nido de la celda"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:40
+msgid "Al moverse por las columnas, dice lo que pone en la celda."
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:48
 msgid "Opciones"
 msgstr ""
 
-#: app/ui/dialogo_opciones.py:47
+#: app/ui/dialogo_opciones.py:53
 msgid "&Idioma de la aplicación (se aplica al reiniciar):"
 msgstr ""
 
-#: app/ui/dialogo_opciones.py:49
+#: app/ui/dialogo_opciones.py:55
 msgid "Automático (el de Windows)"
 msgstr ""
 
-#: app/ui/dialogo_opciones.py:50
+#: app/ui/dialogo_opciones.py:56
 msgid "Idioma de la aplicación"
 msgstr ""
 
-#: app/ui/dialogo_opciones.py:53
+#: app/ui/dialogo_opciones.py:59
 msgid "El español es el idioma principal; el inglés viene incluido. Se aplica al volver a abrir la aplicación."
 msgstr ""
 
-#: app/ui/dialogo_opciones.py:64
+#: app/ui/dialogo_opciones.py:70
+msgid "Lectura de las listas"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:73
+msgid "Al moverse por las columnas de las listas (flechas izquierda y derecha, o Control más un número), elija qué se dice de cada celda:"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:83
+msgid "Si desactiva las tres, se dirá igualmente el contenido de la celda."
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:87
 msgid "Buscar teléfonos cada estos &segundos (0 = solo con F5):"
 msgstr ""
 
-#: app/ui/dialogo_opciones.py:65
+#: app/ui/dialogo_opciones.py:88
 msgid "Segundos entre búsquedas"
 msgstr ""
 
-#: app/ui/dialogo_opciones.py:69
+#: app/ui/dialogo_opciones.py:92
 msgid "&Puerto del servidor de adb (0 = el estándar, 5037):"
 msgstr ""
 
-#: app/ui/dialogo_opciones.py:70
+#: app/ui/dialogo_opciones.py:93
 msgid "Puerto del servidor de adb"
 msgstr ""
 
-#: app/ui/dialogo_opciones.py:71
+#: app/ui/dialogo_opciones.py:94
 msgid "Cámbielo solo si otro programa usa su propio adb y se pelean por el teléfono. Se aplica al reiniciar."
 msgstr ""
 
@@ -6459,123 +6495,123 @@ msgstr ""
 msgid "Compatibilidad"
 msgstr ""
 
-#: app/ui/ventana_principal.py:156
+#: app/ui/ventana_principal.py:165
 msgid "Listo"
 msgstr ""
 
-#: app/ui/ventana_principal.py:191
+#: app/ui/ventana_principal.py:200
 msgid "Teléfonos co&nectados:"
 msgstr ""
 
-#: app/ui/ventana_principal.py:192
+#: app/ui/ventana_principal.py:201
 msgid "Teléfonos conectados"
 msgstr ""
 
-#: app/ui/ventana_principal.py:194
+#: app/ui/ventana_principal.py:203
 msgid "Lista de teléfonos detectados por USB. Flechas arriba y abajo para elegir; izquierda y derecha leen cada columna. Intro abre el asistente de instalación; F5 vuelve a buscar."
 msgstr ""
 
-#: app/ui/ventana_principal.py:200
+#: app/ui/ventana_principal.py:209
 msgid "&Ficha del teléfono:"
 msgstr ""
 
-#: app/ui/ventana_principal.py:201
+#: app/ui/ventana_principal.py:210
 msgid "Ficha del teléfono"
 msgstr ""
 
-#: app/ui/ventana_principal.py:202
+#: app/ui/ventana_principal.py:211
 msgid "Datos del teléfono seleccionado y si esta aplicación puede instalarle una ROM. Campo de solo lectura: léalo con las flechas."
 msgstr ""
 
-#: app/ui/ventana_principal.py:204
+#: app/ui/ventana_principal.py:213
 msgid "&Detectar (F5)"
 msgstr ""
 
-#: app/ui/ventana_principal.py:205
+#: app/ui/ventana_principal.py:214
 msgid "Instalar una &ROM..."
 msgstr ""
 
-#: app/ui/ventana_principal.py:206 app/ui/ventana_principal.py:488
+#: app/ui/ventana_principal.py:215 app/ui/ventana_principal.py:497
 msgid "Panel del r&ecovery..."
 msgstr ""
 
-#: app/ui/ventana_principal.py:207
+#: app/ui/ventana_principal.py:216
 msgid "Dia&gnóstico..."
 msgstr ""
 
-#: app/ui/ventana_principal.py:209
+#: app/ui/ventana_principal.py:218
 msgid "Busca teléfonos conectados ahora mismo."
 msgstr ""
 
-#: app/ui/ventana_principal.py:210
+#: app/ui/ventana_principal.py:219
 msgid "Abre el asistente que instala una ROM desde cero en el teléfono seleccionado."
 msgstr ""
 
-#: app/ui/ventana_principal.py:211
+#: app/ui/ventana_principal.py:220
 msgid "Maneja el recovery del teléfono desde el PC."
 msgstr ""
 
-#: app/ui/ventana_principal.py:212
+#: app/ui/ventana_principal.py:221
 msgid "Informe completo de solo lectura."
 msgstr ""
 
-#: app/ui/ventana_principal.py:245
+#: app/ui/ventana_principal.py:254
 msgid "No se encuentran adb y fastboot. ¿Quiere descargar ahora las Platform-Tools oficiales de Google (unos 8 MB)?"
 msgstr ""
 
-#: app/ui/ventana_principal.py:279
+#: app/ui/ventana_principal.py:288
 msgid "Buscando teléfonos..."
 msgstr ""
 
-#: app/ui/ventana_principal.py:292 app/ui/ventana_principal.py:401
+#: app/ui/ventana_principal.py:301 app/ui/ventana_principal.py:410
 msgid "detectar teléfonos"
 msgstr ""
 
-#: app/ui/ventana_principal.py:297
+#: app/ui/ventana_principal.py:306
 msgid "adb vuelve a funcionar."
 msgstr ""
 
-#: app/ui/ventana_principal.py:319
+#: app/ui/ventana_principal.py:328
 #, python-brace-format
 msgid "Conectado: {n}, {m}."
 msgstr ""
 
-#: app/ui/ventana_principal.py:321
+#: app/ui/ventana_principal.py:330
 #, python-brace-format
 msgid "{n} ahora está en: {m}."
 msgstr ""
 
-#: app/ui/ventana_principal.py:324
+#: app/ui/ventana_principal.py:333
 #, python-brace-format
 msgid "Se ha desconectado un teléfono (serial {s})."
 msgstr ""
 
-#: app/ui/ventana_principal.py:325
+#: app/ui/ventana_principal.py:334
 msgid "No hay ningún teléfono detectado. Conéctelo por USB con un cable de datos."
 msgstr ""
 
-#: app/ui/ventana_principal.py:327
+#: app/ui/ventana_principal.py:336
 msgid "(modo simulación)"
 msgstr ""
 
-#: app/ui/ventana_principal.py:344
+#: app/ui/ventana_principal.py:353
 msgid "No hay ningún teléfono seleccionado."
 msgstr ""
 
-#: app/ui/ventana_principal.py:358 app/ui/ventana_principal.py:408
+#: app/ui/ventana_principal.py:367 app/ui/ventana_principal.py:417
 msgid "ficha"
 msgstr ""
 
-#: app/ui/ventana_principal.py:363
+#: app/ui/ventana_principal.py:372
 msgid "Primero conecte y seleccione un teléfono en la lista (F5 para buscar)."
 msgstr ""
 
-#: app/ui/ventana_principal.py:400
+#: app/ui/ventana_principal.py:409
 #, python-brace-format
 msgid "Error en «{tarea}»: {m}"
 msgstr ""
 
-#: app/ui/ventana_principal.py:405
+#: app/ui/ventana_principal.py:414
 #, python-brace-format
 msgid ""
 "No se pueden detectar teléfonos:\n"
@@ -6583,12 +6619,12 @@ msgid ""
 "{m}"
 msgstr ""
 
-#: app/ui/ventana_principal.py:406
+#: app/ui/ventana_principal.py:415
 #, python-brace-format
 msgid "No se pueden detectar teléfonos. {m}"
 msgstr ""
 
-#: app/ui/ventana_principal.py:409
+#: app/ui/ventana_principal.py:418
 #, python-brace-format
 msgid ""
 "No se pudo completar «{tarea}»:\n"
@@ -6598,100 +6634,100 @@ msgid ""
 "Los detalles están en el registro (Ctrl+L)."
 msgstr ""
 
-#: app/ui/ventana_principal.py:441
+#: app/ui/ventana_principal.py:450
 msgid "Hay una instalación en curso. Ciérrela desde su propia ventana: no se interrumpe una escritura en el teléfono."
 msgstr ""
 
-#: app/ui/ventana_principal.py:487
+#: app/ui/ventana_principal.py:496
 msgid "&Instalar una ROM..."
 msgstr ""
 
-#: app/ui/ventana_principal.py:489
+#: app/ui/ventana_principal.py:498
 msgid "&ROMs disponibles..."
 msgstr ""
 
-#: app/ui/ventana_principal.py:490
+#: app/ui/ventana_principal.py:499
 msgid "Rei&niciar en otro modo..."
 msgstr ""
 
-#: app/ui/ventana_principal.py:491
+#: app/ui/ventana_principal.py:500
 msgid "&Copiar la ficha"
 msgstr ""
 
-#: app/ui/ventana_principal.py:492
+#: app/ui/ventana_principal.py:501
 msgid "&Detectar otra vez"
 msgstr ""
 
-#: app/ui/ventana_principal.py:533
+#: app/ui/ventana_principal.py:542
 msgid "Preparando el diagnóstico..."
 msgstr ""
 
-#: app/ui/ventana_principal.py:536
+#: app/ui/ventana_principal.py:545
 msgid "Guardar el diagnóstico"
 msgstr ""
 
-#: app/ui/ventana_principal.py:536
+#: app/ui/ventana_principal.py:545
 msgid "Texto (*.txt)|*.txt"
 msgstr ""
 
-#: app/ui/ventana_principal.py:539 app/ui/ventana_principal.py:540
+#: app/ui/ventana_principal.py:548 app/ui/ventana_principal.py:549
 msgid "Diagnóstico guardado."
 msgstr ""
 
-#: app/ui/ventana_principal.py:542 app/ui/ventana_principal.py:557
+#: app/ui/ventana_principal.py:551 app/ui/ventana_principal.py:566
 msgid "diagnóstico"
 msgstr ""
 
-#: app/ui/ventana_principal.py:550
+#: app/ui/ventana_principal.py:559
 msgid "Preparando el diagnóstico (solo lectura)..."
 msgstr ""
 
-#: app/ui/ventana_principal.py:551
+#: app/ui/ventana_principal.py:560
 msgid "Preparando el diagnóstico."
 msgstr ""
 
-#: app/ui/ventana_principal.py:554
+#: app/ui/ventana_principal.py:563
 msgid "Diagnóstico listo."
 msgstr ""
 
-#: app/ui/ventana_principal.py:555
+#: app/ui/ventana_principal.py:564
 msgid "Diagnóstico"
 msgstr ""
 
-#: app/ui/ventana_principal.py:555
+#: app/ui/ventana_principal.py:564
 msgid "&Informe (solo lectura, sin datos personales):"
 msgstr ""
 
-#: app/ui/ventana_principal.py:560
+#: app/ui/ventana_principal.py:569
 msgid "No hay ficha."
 msgstr ""
 
-#: app/ui/ventana_principal.py:564
+#: app/ui/ventana_principal.py:573
 msgid "Ficha copiada al portapapeles."
 msgstr ""
 
-#: app/ui/ventana_principal.py:625
+#: app/ui/ventana_principal.py:634
 msgid "Modo simulación activado: el teléfono de la lista es simulado y nada se envía a un móvil real."
 msgstr ""
 
-#: app/ui/ventana_principal.py:625
+#: app/ui/ventana_principal.py:634
 msgid "Modo simulación desactivado."
 msgstr ""
 
-#: app/ui/ventana_principal.py:637
+#: app/ui/ventana_principal.py:646
 msgid "No se ha podido leer el nombre en clave de este teléfono. Arranque Android con la depuración USB autorizada."
 msgstr ""
 
-#: app/ui/ventana_principal.py:657
+#: app/ui/ventana_principal.py:666
 #, python-brace-format
 msgid "Ficha de {c} actualizada desde la wiki de LineageOS."
 msgstr ""
 
-#: app/ui/ventana_principal.py:662
+#: app/ui/ventana_principal.py:671
 msgid "actualizar la ficha"
 msgstr ""
 
-#: app/ui/ventana_principal.py:732
+#: app/ui/ventana_principal.py:741
 msgid "Gracias. Se ha abierto la página de donaciones en el navegador."
 msgstr ""
 

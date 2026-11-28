@@ -34,7 +34,7 @@ from collections.abc import Callable, Sequence
 import wx
 
 from app.ui.accesibilidad import voz
-from app.ui.accesibilidad.composicion import PreferenciasLectura, componer_anuncio_celda, componer_estado_casilla
+from app.ui.accesibilidad.composicion import PreferenciasLectura, componer_anuncio_celda, componer_estado_casilla, preferencias_globales
 
 
 def _(texto: str) -> str:
@@ -87,7 +87,7 @@ class ListaAccesible(wx.ListCtrl):
 		self._celdas: dict[int, dict[int, str]] = {}
 		self._num_filas = 0
 		self._columna = 0
-		self._leer_preferencias = leer_preferencias or PreferenciasLectura
+		self._leer_preferencias = leer_preferencias or preferencias_globales
 		self.preferencias_locales = preferencias_locales
 		self.columnas_protegidas = set(columnas_protegidas)
 		self._accion_espacio = accion_espacio
