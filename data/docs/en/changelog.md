@@ -2,6 +2,11 @@
 
 Each version has its own section, from newest to oldest.
 
+## Version 1.0.2 - 2026-11-28
+
+- Fixed: the compiled version said “The component that verifies signatures is missing; it cannot be updated safely” and could not update. The native part of the signature checker (cryptography) did not load because a wrong Python 3.15 DLL (`python3t.dll`) was included. The right one is now included and, before publishing, the build actually verifies a signature: if it fails, nothing is published.
+- If you have 1.0.0 or 1.0.1, download this version manually once (those versions cannot check the signature). From 1.0.2 on, updates are automatic again.
+
 ## Version 1.0.1 - 2026-11-28
 
 First version published on GitHub. It also serves to check that the updater works: if you had 1.0.0, Help, Check for updates finds it, verifies its signature, installs it while keeping your `data` folder, and reopens the program.

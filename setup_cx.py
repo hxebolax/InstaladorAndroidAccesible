@@ -43,6 +43,29 @@ EXCLUDES = ["tkinter", "unittest", "pydoc_data", "pip", "pytest", "_pytest", "ru
 DESTINO = RAIZ / "build" / NOMBRE_APP
 
 
+def corregir_python3t() -> None:
+	"""Pone en la compilación el ``python3t.dll`` correcto (Python 3.15, ABI estable «abi3t»).
+
+	Las extensiones abi3t (por ejemplo, la parte en Rust de cryptography) se
+	enlazan con ``python3t.dll``. En un Python normal (con GIL), el bueno es
+	``<python>/abi3t-compat/python3t.dll``, que redirige a ``python315.dll``.
+	cx_Freeze copia el de la raíz, que redirige a ``python315t.dll`` (el
+	intérprete free-threaded, que no se incluye): la extensión no cargaba y
+	la versión compilada no podía verificar las firmas de las actualizaciones.
+	"""
+	import sysconfig
+
+	if sysconfig.get_config_var("Py_GIL_DISABLED"):
+		return  # en un Python free-threaded el de la raíz es el correcto
+	compat = Path(sys.base_prefix) / "abi3t-compat" / "python3t.dll"
+	destino = DESTINO / "python3t.dll"
+	if compat.is_file() and destino.is_file():
+		shutil.copy2(compat, destino)
+		print(f"python3t.dll sustituido por el adaptador abi3t-compat ({compat}).")
+	elif destino.is_file():
+		print(f"AVISO: no se encontró {compat}; las extensiones abi3t pueden no cargar.")
+
+
 def leer_version() -> str:
 	"""Lee APP_VERSION con una expresión regular: importar la app arrastraría wx."""
 	texto = (RAIZ / "app" / "core" / "version.py").read_text(encoding="utf-8")
@@ -98,7 +121,7 @@ if __name__ == "__main__":
 				f"(adb kill-server) y vuelva a compilar. Los datos personales están a salvo en {conservar_datos.CONSERVADO}."
 			) from error
 
-	setup(
+	resultado_setup = setup(
 		name=NOMBRE_APP,
 		version=leer_version(),
 		description=DESCRIPCION,
@@ -124,3 +147,6 @@ if __name__ == "__main__":
 			)
 		],
 	)
+
+	if any(orden.startswith("build") for orden in sys.argv[1:]):
+		corregir_python3t()

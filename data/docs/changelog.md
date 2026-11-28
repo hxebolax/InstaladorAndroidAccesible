@@ -2,6 +2,11 @@
 
 Cada versión tiene su apartado, de la más reciente a la más antigua.
 
+## Versión 1.0.2 - 2026-11-28
+
+- Corregido: la versión compilada decía «Falta el componente que verifica las firmas; no se puede actualizar de forma segura» y no podía actualizarse. La parte nativa del verificador de firmas (cryptography) no cargaba porque se incluía una DLL equivocada de Python 3.15 (`python3t.dll`). Ahora se incluye la correcta y, antes de publicar, la compilación comprueba de verdad una firma: si falla, no se publica.
+- Si tiene la 1.0.0 o la 1.0.1, descargue esta versión a mano una sola vez (esas versiones no pueden comprobar la firma). Desde la 1.0.2, las actualizaciones vuelven a ser automáticas.
+
 ## Versión 1.0.1 - 2026-11-28
 
 Primera versión publicada en GitHub. Sirve también para comprobar que el actualizador funciona: si tenía la 1.0.0, Ayuda, Buscar actualizaciones la encuentra, comprueba su firma, la instala conservando su carpeta `data` y vuelve a abrir el programa.

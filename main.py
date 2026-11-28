@@ -47,6 +47,30 @@ ARGUMENTO_COMPROBAR = "--comprobar-arranque"
 ARGUMENTO_DIAGNOSTICO = "--diagnostico"
 
 
+def autocomprobacion() -> list[str]:
+	"""Comprueba que funcionan los componentes nativos imprescindibles. Devuelve los fallos.
+
+	Se ejecuta con ``--comprobar-arranque`` al compilar: si algo falla, la
+	compilación se para en vez de publicar una versión que no podría
+	verificar las actualizaciones (pasó en la 1.0.0 y 1.0.1: la extensión
+	de cryptography no cargaba en la versión compilada).
+	"""
+	fallos: list[str] = []
+	try:
+		from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+
+		clave = Ed25519PrivateKey.generate()
+		clave.public_key().verify(clave.sign(b"autocomprobacion"), b"autocomprobacion")
+	except Exception as error:  # noqa: BLE001 - se informa de cualquier fallo
+		fallos.append(f"firmas Ed25519 (cryptography): {error!r}")
+	for modulo in ("ssl", "yaml", "requests", "certifi"):
+		try:
+			__import__(modulo)
+		except Exception as error:  # noqa: BLE001
+			fallos.append(f"{modulo}: {error!r}")
+	return fallos
+
+
 def _diagnostico_sin_ventana(argumentos: list[str], configuracion) -> int:
 	"""Escribe el diagnóstico en el archivo indicado (o en data/logs/diagnostico.txt) y sale."""
 	from pathlib import Path
@@ -225,6 +249,15 @@ def _principal(argumentos: list[str]) -> int:
 		ventana.abrir_archivos([Path(a) for a in archivos])
 
 	if comprobar:
+		fallos = autocomprobacion()
+		if fallos:
+			for fallo in fallos:
+				log.error("Autocomprobación: falla %s", fallo)
+			sys.stderr.write("Autocomprobación fallida: " + "; ".join(fallos) + "\n")
+			ventana.Destroy()
+			instancia.liberar()
+			return 3
+		log.info("Autocomprobación correcta: firmas Ed25519, ssl, yaml, requests y certifi.")
 		# Sin mostrar nada: se cierra en cuanto arranca el bucle de eventos.
 		ventana._temporizador_deteccion.Stop()
 		wx.CallAfter(ventana.Close, True)
