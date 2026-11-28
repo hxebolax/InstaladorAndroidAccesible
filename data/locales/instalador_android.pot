@@ -1,0 +1,6793 @@
+# Plantilla de traducción de instalador_android.
+# El idioma de los textos originales (msgid) es el español.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: instalador_android 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 12:27+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: extraer_cadenas.py\n"
+
+#: app/catalogo/artefactos.py:83
+#, python-brace-format
+msgid "Firma oficial de GrapheneOS comprobada (clave {huella})."
+msgstr ""
+
+#: app/catalogo/artefactos.py:85
+#, python-brace-format
+msgid "¡La firma de GrapheneOS NO es válida ({motivo})! No se usará."
+msgstr ""
+
+#: app/catalogo/artefactos.py:88
+#, python-brace-format
+msgid "No se pudo comprobar la firma de GrapheneOS: {e}"
+msgstr ""
+
+#: app/catalogo/artefactos.py:102
+msgid "El archivo no existe."
+msgstr ""
+
+#: app/catalogo/artefactos.py:104
+#, python-brace-format
+msgid "El tamaño no coincide con el publicado ({esperado} bytes)."
+msgstr ""
+
+#: app/catalogo/artefactos.py:115
+#, python-brace-format
+msgid "La fuente no publica ningún hash: solo se ha calculado la huella local {huella}. No se puede comprobar que el archivo sea el original."
+msgstr ""
+
+#: app/catalogo/artefactos.py:120
+msgid " (suma débil: la fuente no publica SHA-256)"
+msgstr ""
+
+#: app/catalogo/artefactos.py:122
+#, python-brace-format
+msgid "Integridad comprobada con {algoritmo}{debil}."
+msgstr ""
+
+#: app/catalogo/artefactos.py:124
+#, python-brace-format
+msgid "¡El archivo NO coincide con el {algoritmo} publicado! No se usará."
+msgstr ""
+
+#: app/catalogo/artefactos.py:201
+msgid "El archivo no es un ZIP válido."
+msgstr ""
+
+#: app/catalogo/artefactos.py:205
+msgid "El paquete no declara para qué teléfono es (pre-device). Se confía en el catálogo."
+msgstr ""
+
+#: app/catalogo/artefactos.py:209
+#, python-brace-format
+msgid "El paquete declara ser para {dispositivo}{tipo}."
+msgstr ""
+
+#: app/catalogo/artefactos.py:210
+#, python-brace-format
+msgid "¡El paquete es para {otros}, no para {codename}! No se instalará."
+msgstr ""
+
+#: app/catalogo/artefactos.py:220
+msgid "El ZIP no contiene ninguna imagen .img."
+msgstr ""
+
+#: app/catalogo/artefactos.py:224
+#, python-brace-format
+msgid "El ZIP contiene una ruta peligrosa: {ruta}"
+msgstr ""
+
+#: app/catalogo/artefactos.py:226
+msgid "La imagen del ZIP es desproporcionadamente grande."
+msgstr ""
+
+#: app/catalogo/catalogo.py:45 app/catalogo/catalogo.py:46
+msgid "desbloqueo con fastboot estándar"
+msgstr ""
+
+#: app/catalogo/catalogo.py:47
+msgid "el bootloader ya viene desbloqueado"
+msgstr ""
+
+#: app/catalogo/catalogo.py:48
+msgid "desbloqueo con fastboot y código del fabricante"
+msgstr ""
+
+#: app/catalogo/catalogo.py:49
+msgid "desbloqueo con token de T-Mobile"
+msgstr ""
+
+#: app/catalogo/catalogo.py:50
+msgid "desbloqueo con código que da la web de Motorola"
+msgstr ""
+
+#: app/catalogo/catalogo.py:51
+msgid "desbloqueo con código que da la web de Sony"
+msgstr ""
+
+#: app/catalogo/catalogo.py:52 app/catalogo/catalogo.py:53 app/catalogo/catalogo.py:54 app/catalogo/catalogo.py:59 app/catalogo/catalogo.py:60
+msgid "desbloqueo con fastboot"
+msgstr ""
+
+#: app/catalogo/catalogo.py:55
+msgid "desbloqueo con la aplicación de desbloqueo de realme"
+msgstr ""
+
+#: app/catalogo/catalogo.py:56 app/catalogo/catalogo.py:57
+msgid "desbloqueo con la herramienta Mi Unlock de Xiaomi (fuera de esta aplicación)"
+msgstr ""
+
+#: app/catalogo/catalogo.py:58
+msgid "desbloqueo con código que da la web de Lenovo"
+msgstr ""
+
+#: app/catalogo/catalogo.py:61
+msgid "desbloqueo con la web de HTC"
+msgstr ""
+
+#: app/catalogo/catalogo.py:62
+msgid "desbloqueo con código de Huawei"
+msgstr ""
+
+#: app/catalogo/catalogo.py:63
+msgid "procedimiento propio del fabricante"
+msgstr ""
+
+#: app/catalogo/catalogo.py:64
+msgid "desbloqueo con la aplicación de OPPO"
+msgstr ""
+
+#: app/catalogo/catalogo.py:181
+msgid "Este teléfono no tiene USB para datos."
+msgstr ""
+
+#: app/catalogo/catalogo.py:185
+msgid "Este Samsung necesita pasos previos especiales (vbmeta y restablecimiento) que esta aplicación todavía no guía."
+msgstr ""
+
+#: app/catalogo/catalogo.py:187 app/motor/planificador.py:209
+msgid "Este Samsung necesita escribir otras particiones antes del recovery; esta aplicación todavía no lo hace."
+msgstr ""
+
+#: app/catalogo/catalogo.py:188
+msgid "modo Download de Samsung con samloader-rs (experimental: sin probar todavía en un Samsung real)"
+msgstr ""
+
+#: app/catalogo/catalogo.py:190
+#, python-brace-format
+msgid "Su método de instalación ({metodo}) no usa fastboot estándar; esta aplicación no lo automatiza."
+msgstr ""
+
+#: app/catalogo/catalogo.py:190 app/catalogo/modelos.py:122 app/catalogo/proveedores/roms.py:311 app/motor/ejecutor.py:543 app/services/controlador.py:200
+msgid "desconocido"
+msgstr ""
+
+#: app/catalogo/catalogo.py:192
+msgid "Compatible, con pasos adicionales en fastbootd que la receta genérica todavía no automatiza."
+msgstr ""
+
+#: app/catalogo/catalogo.py:201
+#, python-brace-format
+msgid "Es otro modelo ({codename}), excluido expresamente de este perfil."
+msgstr ""
+
+#: app/catalogo/catalogo.py:203
+#, python-brace-format
+msgid "El número de modelo {modelo} está excluido de este perfil."
+msgstr ""
+
+#: app/catalogo/catalogo.py:206
+msgid "No se ha podido leer el nombre en clave del teléfono."
+msgstr ""
+
+#: app/catalogo/catalogo.py:209
+#, python-brace-format
+msgid "El teléfono dice ser «{codename}», no «{esperado}»."
+msgstr ""
+
+#: app/catalogo/catalogo.py:212
+#, python-brace-format
+msgid "El modelo {modelo} no figura en la lista de modelos admitidos; compruébelo antes de seguir."
+msgstr ""
+
+#: app/catalogo/catalogo.py:214
+#, python-brace-format
+msgid "En fastboot solo se ve la plataforma ({codename}); se confirmará al arrancar Android o el recovery."
+msgstr ""
+
+#: app/catalogo/catalogo.py:215
+#, python-brace-format
+msgid "Coincide con {nombre}."
+msgstr ""
+
+#: app/catalogo/catalogo.py:224
+msgid "Con el teléfono apagado, mantenga pulsados"
+msgstr ""
+
+#: app/catalogo/catalogo.py:225 app/recovery/lineage.py:72
+msgid "Volumen arriba"
+msgstr ""
+
+#: app/catalogo/catalogo.py:226 app/recovery/lineage.py:71
+msgid "Volumen abajo"
+msgstr ""
+
+#: app/catalogo/catalogo.py:227
+msgid "encendido"
+msgstr ""
+
+#: app/catalogo/catalogo.py:228
+msgid "Inicio"
+msgstr ""
+
+#: app/catalogo/catalogo.py:229
+msgid " y "
+msgstr ""
+
+#: app/catalogo/catalogo.py:407
+#, python-brace-format
+msgid "Consultando {nombre}..."
+msgstr ""
+
+#: app/catalogo/catalogo.py:414
+#, python-brace-format
+msgid "No se pudo comprobar {nombre}: {error}"
+msgstr ""
+
+#: app/catalogo/catalogo.py:440
+#, python-brace-format
+msgid "Android {version} del fabricante"
+msgstr ""
+
+#: app/catalogo/modelos.py:33
+msgid "Descubierta: encontrada en un proveedor, sin revisar"
+msgstr ""
+
+#: app/catalogo/modelos.py:34
+msgid "Documentada: hay una guía oficial, la receta se genera automáticamente"
+msgstr ""
+
+#: app/catalogo/modelos.py:35
+msgid "Revisada: receta escrita y revisada a mano a partir de la guía oficial, sin probar en este teléfono"
+msgstr ""
+
+#: app/catalogo/modelos.py:36
+msgid "Probada en hardware real con estas imágenes"
+msgstr ""
+
+#: app/catalogo/modelos.py:37
+msgid "Cualificada para instalación autónoma, incluido el primer arranque accesible"
+msgstr ""
+
+#: app/catalogo/modelos.py:120
+#, python-brace-format
+msgid "Canal: {canal}"
+msgstr ""
+
+#: app/catalogo/modelos.py:121
+#, python-brace-format
+msgid "Fecha de compilación: {fecha}"
+msgstr ""
+
+#: app/catalogo/modelos.py:121 app/motor/ejecutor.py:543
+msgid "desconocida"
+msgstr ""
+
+#: app/catalogo/modelos.py:122
+#, python-brace-format
+msgid "Parche de seguridad de Android: {parche}"
+msgstr ""
+
+#: app/catalogo/modelos.py:123 app/catalogo/modelos.py:190
+#, python-brace-format
+msgid "Estado en esta aplicación: {estado}"
+msgstr ""
+
+#: app/catalogo/modelos.py:126
+#, python-brace-format
+msgid "Firmware del fabricante requerido: {fw}"
+msgstr ""
+
+#: app/catalogo/modelos.py:128
+msgid "Ya incluye los servicios de Google: no instale otro paquete de GApps."
+msgstr ""
+
+#: app/catalogo/modelos.py:130
+msgid "Incluye lector de pantalla."
+msgstr ""
+
+#: app/catalogo/modelos.py:132
+msgid "No incluye lector de pantalla: necesitará un paquete que lo aporte para el primer arranque."
+msgstr ""
+
+#: app/catalogo/modelos.py:135 app/catalogo/modelos.py:240
+msgid "sin hash publicado"
+msgstr ""
+
+#: app/catalogo/modelos.py:136
+msgid "tamaño desconocido"
+msgstr ""
+
+#: app/catalogo/modelos.py:137
+#, python-brace-format
+msgid "Archivo {nombre}: {tamano}, {huella}"
+msgstr ""
+
+#: app/catalogo/modelos.py:140
+msgid "Problemas conocidos:"
+msgstr ""
+
+#: app/catalogo/modelos.py:142 app/catalogo/modelos.py:194 app/catalogo/modelos.py:244
+#, python-brace-format
+msgid "Fuente: {fuente}"
+msgstr ""
+
+#: app/catalogo/modelos.py:144
+#, python-brace-format
+msgid "Consultado: {fecha}"
+msgstr ""
+
+#: app/catalogo/modelos.py:180
+#, python-brace-format
+msgid "Método: {metodo}"
+msgstr ""
+
+#: app/catalogo/modelos.py:182
+msgid "se escribe en la partición boot (la propia ROM lo reemplaza después)"
+msgstr ""
+
+#: app/catalogo/modelos.py:183
+msgid "se escribe en la partición recovery"
+msgstr ""
+
+#: app/catalogo/modelos.py:184
+msgid "arranque temporal con fastboot boot: no se escribe nada en el teléfono"
+msgstr ""
+
+#: app/catalogo/modelos.py:187
+#, python-brace-format
+msgid "Control desde el PC: {control}"
+msgstr ""
+
+#: app/catalogo/modelos.py:188
+msgid "completo por órdenes ADB (sin tocar la pantalla)"
+msgstr ""
+
+#: app/catalogo/modelos.py:188
+msgid "menú por botones físicos, guiado por voz desde el PC"
+msgstr ""
+
+#: app/catalogo/modelos.py:220
+msgid "Recomendado para este teléfono."
+msgstr ""
+
+#: app/catalogo/modelos.py:222
+#, python-brace-format
+msgid "Lector de pantalla incluido: {valor}"
+msgstr ""
+
+#: app/catalogo/modelos.py:223
+msgid "sí (TalkBack)"
+msgstr ""
+
+#: app/catalogo/modelos.py:223 app/catalogo/modelos.py:228 app/primer_arranque/configurar.py:53 app/services/controlador.py:175 app/services/controlador.py:200 app/ui/acerca_de.py:51 app/ui/asistente.py:360 app/ui/dialogos_catalogo.py:87 app/ui/dialogos_catalogo.py:87 app/ui/dialogos_catalogo.py:197 app/ui/dialogos_catalogo.py:198
+msgid "no"
+msgstr ""
+
+#: app/catalogo/modelos.py:223 app/catalogo/modelos.py:228 app/primer_arranque/configurar.py:53 app/primer_arranque/configurar.py:57 app/primer_arranque/configurar.py:60
+msgid "no comprobado"
+msgstr ""
+
+#: app/catalogo/modelos.py:227
+#, python-brace-format
+msgid "Voz incluida: {valor}"
+msgstr ""
+
+#: app/catalogo/modelos.py:228 app/catalogo/proveedores/recoveries.py:150 app/primer_arranque/configurar.py:53 app/services/controlador.py:175 app/services/controlador.py:200 app/ui/acerca_de.py:51 app/ui/asistente.py:359 app/ui/asistente.py:360 app/ui/dialogos_catalogo.py:87 app/ui/dialogos_catalogo.py:87 app/ui/dialogos_catalogo.py:197 app/ui/dialogos_catalogo.py:198
+msgid "sí"
+msgstr ""
+
+#: app/catalogo/modelos.py:232
+msgid "Contiene:"
+msgstr ""
+
+#: app/catalogo/modelos.py:238
+#, python-brace-format
+msgid "Archivo: {nombre}, {huella}"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:32
+msgid "Servicios de Google Play (GmsCore) y Google Services Framework"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:33
+msgid "Google Play Store"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:34
+msgid "Asistente de configuración de Google (SetupWizard) y restauración de copias"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:35
+msgid "TalkBack (Android Accessibility Suite): lector de pantalla"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:36
+msgid "Servicios de voz de Google (Google TTS): síntesis de voz, también en español"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:37
+msgid "Atajo de accesibilidad preparado: mantener las dos teclas de volumen activa TalkBack en el asistente"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:38
+msgid "Búsqueda de Google y Asistente"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:39
+msgid "Sincronización de contactos y calendario, Exchange, Bienestar digital, Android Auto (mínimo)"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:40
+msgid "No incluye Gboard (el teclado de Google)"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:48
+#, python-brace-format
+msgid "no hay paquete para Android {android}"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:52
+msgid "la publicación no trae el ZIP"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:74
+msgid "Es el paquete que recomienda LineageOS. Se instala antes del primer arranque; el recovery avisará de que la firma no es la de LineageOS (es lo esperado)."
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:85
+msgid "Servicios de Google Play, Google Services Framework y Play Store"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:85
+msgid "Sincronización de contactos y calendario"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:86
+msgid "Todo lo de core"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:86
+msgid "Servicios del operador, Bienestar digital, Reloj, Contactos, Teléfono y Mensajes de Google"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:87
+msgid "Todo lo de basic"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:87
+msgid "Gboard, Drive, Calculadora, Calendario, Keep, Maps, Fotos"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:87
+msgid "Asistente de configuración de Google y restauración de copias"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:88
+msgid "Todo lo de omni"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:88
+msgid "Archivos, Grabadora, Gemini, Sonidos, Google TTS (voz), Markup, Play Juegos"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:89
+msgid "Todo lo de stock"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:89
+msgid "Android Auto, Gmail, Chrome, WebView de Google, Feedback"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:90
+msgid "Servicios mínimos y aplicaciones Go, para teléfonos con poca memoria"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:99
+msgid "no se pudo leer el índice"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:106
+#, python-brace-format
+msgid "no hay paquetes verificables para Android {android}"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:139
+msgid "No incluye TalkBack: añada también el complemento GoogleTalkback de NikGApps."
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:157
+msgid "TalkBack (Android Accessibility Suite)"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:157
+msgid "Servicios de voz de Google (Google TTS)"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:160
+msgid "Complemento suelto: sirve también sin GApps completas (por ejemplo, con LineageOS para microG)."
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:196
+msgid "Servicios de Google Play y Play Store en versión reducida"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:199
+msgid "No se ha comprobado que incluya TalkBack ni voz: no se recomienda para el primer arranque accesible."
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:211
+msgid "eSpeak NG"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:211
+msgid "Voz sintética libre y sin conexión, con español. Suena robótica pero no necesita Internet ni cuenta."
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:212
+msgid "RHVoice"
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:212
+msgid "Voz libre más natural; la voz española (Mateo, latinoamericana) puede necesitar descargarse desde la propia aplicación."
+msgstr ""
+
+#: app/catalogo/proveedores/complementos.py:239
+msgid "Versión nueva en F-Droid: su hash se comprobará contra el índice de F-Droid antes de instalarla."
+msgstr ""
+
+#: app/catalogo/proveedores/comun.py:40
+#, python-brace-format
+msgid "No se pudo comprobar {proveedor}: {motivo}"
+msgstr ""
+
+#: app/catalogo/proveedores/comun.py:92
+#, python-brace-format
+msgid "el servidor respondió con el código {codigo}"
+msgstr ""
+
+#: app/catalogo/proveedores/comun.py:103
+msgid "la respuesta no es JSON válido"
+msgstr ""
+
+#: app/catalogo/proveedores/grapheneos.py:30
+msgid "respuesta del canal inesperada"
+msgstr ""
+
+#: app/catalogo/proveedores/grapheneos.py:40
+msgid "este teléfono no está en la lista de GrapheneOS"
+msgstr ""
+
+#: app/catalogo/proveedores/grapheneos.py:63
+msgid "Sistema centrado en la privacidad y la seguridad, sin servicios de Google (se pueden añadir después en un entorno aislado desde su tienda)."
+msgstr ""
+
+#: app/catalogo/proveedores/grapheneos.py:64
+msgid "Se instala por completo desde el PC con fastboot; no usa recovery. La imagen se comprueba con la firma oficial de GrapheneOS."
+msgstr ""
+
+#: app/catalogo/proveedores/grapheneos.py:65
+msgid "Incluye TalkBack y el atajo de las teclas de volumen en el asistente, pero su voz es solo en inglés de Estados Unidos: el asistente hablará en inglés."
+msgstr ""
+
+#: app/catalogo/proveedores/grapheneos.py:66
+msgid "Para tener voz en español, al terminar el asistente active la depuración USB y use Herramientas, Gestor del teléfono, para instalar eSpeak NG o RHVoice."
+msgstr ""
+
+#: app/catalogo/proveedores/grapheneos.py:67
+msgid "Se recomienda volver a bloquear el bootloader al terminar (otra confirmación con los botones)."
+msgstr ""
+
+#: app/catalogo/proveedores/herramientas.py:49
+msgid "el repositorio no es XML válido"
+msgstr ""
+
+#: app/catalogo/proveedores/herramientas.py:84
+#, python-brace-format
+msgid "el repositorio no tiene el paquete {ruta}"
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:31
+#, python-brace-format
+msgid "Recovery de {proyecto}"
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:39
+msgid "Es el recovery que recomienda la guía oficial de la ROM: coincide con su cifrado y sus particiones."
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:40
+msgid "Se maneja con los botones del teléfono. La aplicación le dice qué pulsar en cada momento y comprueba por USB que el teléfono llega al estado esperado."
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:68
+msgid "no hay imágenes oficiales para este teléfono"
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:98
+msgid "Se arranca de forma temporal (fastboot boot): no se escribe en el teléfono."
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:99
+msgid "Permite formatear, instalar por sideload y reiniciar con órdenes ADB, sin tocar la pantalla."
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:100
+#, python-brace-format
+msgid "Imagen de {fecha}: su compatibilidad con ROMs de Android 15 o posterior no está garantizada; la aplicación comprueba cada resultado."
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:101 app/motor/planificador.py:422
+msgid "fecha desconocida"
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:103
+#, python-brace-format
+msgid "Firma OpenPGP de TeamWin, huella {huella}."
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:122
+msgid "este teléfono no está en OrangeFox"
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:149
+msgid "Derivado de TWRP: admite las mismas órdenes ADB."
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:150
+#, python-brace-format
+msgid "Soporte oficial vigente: {valor}"
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:150
+msgid "no, abandonado"
+msgstr ""
+
+#: app/catalogo/proveedores/recoveries.py:151
+msgid "Solo publica MD5: la integridad se comprueba con una suma débil."
+msgstr ""
+
+#: app/catalogo/proveedores/roms.py:69 app/catalogo/proveedores/roms.py:144
+msgid "formato inesperado"
+msgstr ""
+
+#: app/catalogo/proveedores/roms.py:115
+msgid "ROM oficial de LineageOS. No incluye servicios de Google ni lector de pantalla: elija MindTheGapps para tener TalkBack y voz de Google."
+msgstr ""
+
+#: app/catalogo/proveedores/roms.py:188
+msgid "Proyecto separado de LineageOS oficial, con microG en lugar de los servicios de Google."
+msgstr ""
+
+#: app/catalogo/proveedores/roms.py:189
+msgid "No incluye lector de pantalla: añada el complemento de TalkBack y la voz eSpeak NG. No mezcle con GApps."
+msgstr ""
+
+#: app/catalogo/proveedores/roms.py:251
+msgid "Sistema /e/OS con microG. Tiene su propia guía y su propio recovery: no se reutiliza la receta de LineageOS."
+msgstr ""
+
+#: app/catalogo/proveedores/roms.py:251
+msgid "No vuelva a bloquear el bootloader con /e/OS en este modelo."
+msgstr ""
+
+#: app/catalogo/proveedores/roms.py:310
+msgid "ROM de la comunidad crDroid, basada en LineageOS. El boot.img no tiene hash publicado: solo se comprueba su huella local."
+msgstr ""
+
+#: app/catalogo/proveedores/roms.py:311
+#, python-brace-format
+msgid "Mantenedor: {nombre}"
+msgstr ""
+
+#: app/catalogo/proveedores/roms.py:318
+msgid "no hay builds publicadas para este teléfono"
+msgstr ""
+
+#: app/catalogo/recetas.py:72
+#, python-brace-format
+msgid "No compatible: {motivo}"
+msgstr ""
+
+#: app/catalogo/recetas.py:75
+msgid "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+msgstr ""
+
+#: app/catalogo/recetas.py:76
+#, python-brace-format
+msgid "Guiada: unas {n} pulsaciones de botón explicadas por voz"
+msgstr ""
+
+#: app/catalogo/recetas.py:79
+msgid "; el fabricante exige un código de desbloqueo"
+msgstr ""
+
+#: app/catalogo/recetas.py:81
+msgid "; el desbloqueo se hace antes con la herramienta del fabricante"
+msgstr ""
+
+#: app/catalogo/recetas.py:85 app/ui/dialogos_catalogo.py:194
+#, python-brace-format
+msgid "Nombre en clave: {c}"
+msgstr ""
+
+#: app/catalogo/recetas.py:85
+#, python-brace-format
+msgid "Desbloqueo: {d}"
+msgstr ""
+
+#: app/catalogo/recetas.py:87
+#, python-brace-format
+msgid "No compatible con esta aplicación: {m}"
+msgstr ""
+
+#: app/catalogo/recetas.py:89
+#, python-brace-format
+msgid "- {sistema}, ruta {id}: {desc}"
+msgstr ""
+
+#: app/catalogo/recetas.py:147
+msgid "activar «Desbloqueo OEM» y desbloquear antes desde el modo Download («Device unlock mode»), siguiendo el asistente de Samsung con su lector de pantalla"
+msgstr ""
+
+#: app/catalogo/recetas.py:148
+msgid "solo hay que activar «Desbloqueo OEM» en Opciones para desarrolladores (Samsung no tiene orden de desbloqueo)"
+msgstr ""
+
+#: app/catalogo/recetas.py:150
+msgid "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web"
+msgstr ""
+
+#: app/catalogo/recetas.py:152
+msgid "con la herramienta del fabricante, antes de usar esta aplicación"
+msgstr ""
+
+#: app/catalogo/recetas.py:154
+msgid "el bootloader viene desbloqueado"
+msgstr ""
+
+#: app/catalogo/recetas.py:156
+#, python-brace-format
+msgid "«fastboot {orden}» y confirmarlo con los botones del teléfono"
+msgstr ""
+
+#: app/catalogo/recetas.py:176
+msgid "todo por fastboot desde el PC con la imagen firmada de GrapheneOS; sin recovery."
+msgstr ""
+
+#: app/catalogo/recetas.py:189
+msgid "ruta oficial para Samsung: «adb reboot download», Lineage Recovery escrito con samloader-rs y después el menú del recovery guiado por voz."
+msgstr ""
+
+#: app/catalogo/recetas.py:191
+msgid "EXPERIMENTAL: no se ha probado todavía con ningún Samsung real; hay que aceptarlo expresamente en el asistente."
+msgstr ""
+
+#: app/catalogo/recetas.py:192
+msgid "Necesita el controlador USB de Samsung en Windows."
+msgstr ""
+
+#: app/catalogo/recetas.py:193
+msgid "Tras escribir el recovery hay que forzar el reinicio con los botones; la aplicación avisa por voz del momento exacto."
+msgstr ""
+
+#: app/catalogo/recetas.py:205
+msgid "TWRP oficial arrancado desde el PC: formato, instalación y reinicios por órdenes."
+msgstr ""
+
+#: app/catalogo/recetas.py:206
+msgid "La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+msgstr ""
+
+#: app/catalogo/recetas.py:212
+msgid "Si el bootloader no acepta «fastboot reboot recovery», se entra al recovery con el menú del bootloader (unas 3 pulsaciones)."
+msgstr ""
+
+#: app/catalogo/recetas.py:219
+msgid "ruta oficial con el recovery de LineageOS; las pulsaciones del menú se explican por voz y se comprueban por USB."
+msgstr ""
+
+#: app/catalogo/recetas.py:224
+msgid "no está en la wiki de LineageOS ni en la lista de GrapheneOS"
+msgstr ""
+
+#: app/catalogo/recetas.py:226
+#, python-brace-format
+msgid "su método de instalación ({m}) no usa fastboot estándar"
+msgstr ""
+
+#: app/core/descargas.py:72
+msgid "Descarga cancelada."
+msgstr ""
+
+#: app/core/descargas.py:166
+msgid "No se ha encontrado un nombre libre para el archivo."
+msgstr ""
+
+#: app/core/descargas.py:309
+msgid "El servidor ha redirigido la descarga a una conexión no cifrada; se ha detenido por seguridad."
+msgstr ""
+
+#: app/core/descargas.py:331
+#, python-brace-format
+msgid "El archivo es demasiado grande ({megas:.0f} MB)."
+msgstr ""
+
+#: app/core/descargas.py:350
+msgid "El servidor no permite descargar este archivo."
+msgstr ""
+
+#: app/core/descargas.py:354
+msgid "La descarga se ha cortado antes de terminar. Vuelve a intentarlo para continuar donde se quedó."
+msgstr ""
+
+#: app/core/descargas.py:361
+msgid "El archivo descargado está dañado (su suma de comprobación no coincide) y se ha descartado. Vuelve a intentarlo."
+msgstr ""
+
+#: app/core/descargas.py:440
+msgid "El archivo es más grande de lo permitido."
+msgstr ""
+
+#: app/core/herramientas.py:51
+#, python-brace-format
+msgid "Platform-Tools {version} ({origen}) en {carpeta}"
+msgstr ""
+
+#: app/core/herramientas.py:79
+msgid "descargadas por la aplicación"
+msgstr ""
+
+#: app/core/herramientas.py:79
+msgid "incluidas con el programa"
+msgstr ""
+
+#: app/core/herramientas.py:111
+msgid "El ZIP de Platform-Tools no contiene adb.exe, fastboot.exe y sus DLL."
+msgstr ""
+
+#: app/core/herramientas.py:139
+msgid "No se encuentran las herramientas tras instalarlas."
+msgstr ""
+
+#: app/core/red.py:173
+#, python-brace-format
+msgid "El servidor ha pedido que esperemos unos {minutos} minutos antes de volver a intentarlo."
+msgstr ""
+
+#: app/core/red.py:500
+msgid "Error desconocido."
+msgstr ""
+
+#: app/core/red.py:519
+msgid "Operación cancelada."
+msgstr ""
+
+#: app/core/red.py:525
+msgid "No se ha podido comprobar la identidad del servidor (certificado no válido). Por seguridad no se ha conectado. Revisa la fecha y la hora del equipo o avisa al administrador del servidor."
+msgstr ""
+
+#: app/core/red.py:529
+msgid "No se ha podido conectar a través del proxy. Revisa la configuración del proxy en las preferencias."
+msgstr ""
+
+#: app/core/red.py:532
+msgid "El servidor no ha respondido a tiempo al conectar. Comprueba la conexión e inténtalo de nuevo."
+msgstr ""
+
+#: app/core/red.py:534
+msgid "El servidor ha dejado de responder. Inténtalo de nuevo dentro de un momento."
+msgstr ""
+
+#: app/core/red.py:536
+msgid "El servidor redirige una y otra vez sin llegar a ningún sitio."
+msgstr ""
+
+#: app/core/red.py:539
+msgid "La dirección no es válida."
+msgstr ""
+
+#: app/core/red.py:545
+msgid "No se ha encontrado el servidor. Comprueba la dirección y que haya conexión a Internet."
+msgstr ""
+
+#: app/core/red.py:549
+msgid "La conexión se ha cortado mientras se recibían los datos. Inténtalo de nuevo."
+msgstr ""
+
+#: app/core/red.py:552
+msgid "No se ha podido conectar con el servidor. Comprueba la conexión a Internet e inténtalo de nuevo."
+msgstr ""
+
+#: app/core/red.py:555
+msgid "No hay permiso para escribir en la carpeta de destino, o el archivo está abierto en otro programa."
+msgstr ""
+
+#: app/core/red.py:557
+msgid "No queda espacio libre en el disco."
+msgstr ""
+
+#: app/core/red.py:559
+msgid "Ha fallado la comunicación con el servidor."
+msgstr ""
+
+#: app/core/red.py:560
+msgid "Se ha producido un error inesperado."
+msgstr ""
+
+#: app/core/tareas.py:222
+msgid "Cancelado por el usuario"
+msgstr ""
+
+#: app/core/tareas.py:726
+msgid "Esa operación ya está en curso."
+msgstr ""
+
+#: app/core/tareas.py:794
+msgid "La aplicación se está cerrando"
+msgstr ""
+
+#: app/core/tareas.py:880
+msgid "Cancelada"
+msgstr ""
+
+#: app/core/tareas.py:984
+#, python-brace-format
+msgid "La operación «{nombre}» superó el tiempo máximo de {segundos:g} s."
+msgstr ""
+
+#: app/core/tareas.py:988
+msgid "Tiempo agotado"
+msgstr ""
+
+#: app/dispositivos/inventario.py:174
+msgid "Identificado por su número de serie."
+msgstr ""
+
+#: app/dispositivos/inventario.py:176
+msgid "Hay varios teléfonos con el mismo número de serie."
+msgstr ""
+
+#: app/dispositivos/inventario.py:182
+msgid "El número de serie ha cambiado pero está en el mismo puerto USB. Hay que confirmarlo."
+msgstr ""
+
+#: app/dispositivos/inventario.py:185
+msgid "No se ve ningún teléfono."
+msgstr ""
+
+#: app/dispositivos/inventario.py:186
+msgid "Ninguno de los teléfonos conectados coincide con el elegido."
+msgstr ""
+
+#: app/dispositivos/modelos.py:40
+msgid "Android en marcha, depuración autorizada"
+msgstr ""
+
+#: app/dispositivos/modelos.py:41
+msgid "Android en marcha, falta autorizar la depuración USB en el teléfono"
+msgstr ""
+
+#: app/dispositivos/modelos.py:42
+msgid "Modo recovery"
+msgstr ""
+
+#: app/dispositivos/modelos.py:43
+msgid "Recovery esperando un paquete (sideload)"
+msgstr ""
+
+#: app/dispositivos/modelos.py:44 app/ui/dialogos_telefono.py:98
+msgid "Bootloader (modo fastboot)"
+msgstr ""
+
+#: app/dispositivos/modelos.py:45
+msgid "Fastbootd (fastboot en espacio de usuario)"
+msgstr ""
+
+#: app/dispositivos/modelos.py:46
+msgid "Modo de rescate"
+msgstr ""
+
+#: app/dispositivos/modelos.py:47
+msgid "Conectado pero sin respuesta (offline)"
+msgstr ""
+
+#: app/dispositivos/modelos.py:48
+msgid "Modo de descarga de emergencia de Qualcomm (EDL 9008)"
+msgstr ""
+
+#: app/dispositivos/modelos.py:49
+msgid "Modo Download de Samsung"
+msgstr ""
+
+#: app/dispositivos/modelos.py:50
+msgid "Windows ve el teléfono pero no tiene un controlador funcional"
+msgstr ""
+
+#: app/dispositivos/modelos.py:51
+msgid "Modo desconocido"
+msgstr ""
+
+#: app/dispositivos/modelos.py:175
+msgid "Teléfono sin identificar"
+msgstr ""
+
+#: app/dispositivos/pnp.py:59
+msgid "fastboot (bootloader)"
+msgstr ""
+
+#: app/dispositivos/pnp.py:60
+msgid "fastboot"
+msgstr ""
+
+#: app/dispositivos/pnp.py:61
+msgid "ADB"
+msgstr ""
+
+#: app/dispositivos/pnp.py:62
+msgid "ADB en recovery o sideload"
+msgstr ""
+
+#: app/dispositivos/pnp.py:63
+msgid "Qualcomm EDL 9008 (descarga de emergencia)"
+msgstr ""
+
+#: app/dispositivos/pnp.py:64
+msgid "Qualcomm diagnóstico (volcado de fallo)"
+msgstr ""
+
+#: app/dispositivos/pnp.py:117
+msgid "Dispositivo sin nombre"
+msgstr ""
+
+#: app/dispositivos/pnp.py:123
+msgid "SIN CONTROLADOR FUNCIONAL"
+msgstr ""
+
+#: app/motor/ejecutor.py:211
+msgid "Se detendrá en cuanto termine la operación actual."
+msgstr ""
+
+#: app/motor/ejecutor.py:223
+msgid "El plan tiene bloqueos y no se puede ejecutar."
+msgstr ""
+
+#: app/motor/ejecutor.py:235
+#, python-brace-format
+msgid "El paso «{titulo}» quedó con resultado desconocido. No se repite automáticamente: revise el teléfono con el diagnóstico antes de decidir."
+msgstr ""
+
+#: app/motor/ejecutor.py:239
+#, python-brace-format
+msgid "Instalación detenida a petición suya antes de «{titulo}». Puede reanudarla desde el menú Instalación."
+msgstr ""
+
+#: app/motor/ejecutor.py:261
+#, python-brace-format
+msgid "Paso {n} de {total}: {titulo}."
+msgstr ""
+
+#: app/motor/ejecutor.py:266
+#, python-brace-format
+msgid "Operación desconocida: {op}"
+msgstr ""
+
+#: app/motor/ejecutor.py:270 app/motor/ejecutor.py:303 app/motor/ejecutor.py:354
+msgid "Cancelado por usted."
+msgstr ""
+
+#: app/motor/ejecutor.py:276
+#, python-brace-format
+msgid "Error inesperado: {error}"
+msgstr ""
+
+#: app/motor/ejecutor.py:286
+#, python-brace-format
+msgid "Hecho: {titulo}. {evidencia}"
+msgstr ""
+
+#: app/motor/ejecutor.py:287
+#, python-brace-format
+msgid "Omitido: {titulo}. {evidencia}"
+msgstr ""
+
+#: app/motor/ejecutor.py:288
+#, python-brace-format
+msgid "Ha fallado: {titulo}. {evidencia}"
+msgstr ""
+
+#: app/motor/ejecutor.py:289
+#, python-brace-format
+msgid "No se puede confirmar el resultado de {titulo}. {evidencia}"
+msgstr ""
+
+#: app/motor/ejecutor.py:313
+msgid "Confirmar teléfono"
+msgstr ""
+
+#: app/motor/ejecutor.py:314
+#, python-brace-format
+msgid "{motivo} ¿Es su teléfono el que aparece ahora con el serial {serial}?"
+msgstr ""
+
+#: app/motor/ejecutor.py:315
+msgid "Sí, es el mismo"
+msgstr ""
+
+#: app/motor/ejecutor.py:315
+msgid "No"
+msgstr ""
+
+#: app/motor/ejecutor.py:357
+msgid "Comprobando..."
+msgstr ""
+
+#: app/motor/ejecutor.py:361
+msgid "Todavía no se detecta el cambio en el teléfono. Siga esperando o repita las instrucciones."
+msgstr ""
+
+#: app/motor/ejecutor.py:386
+#, python-brace-format
+msgid "Falta el archivo «{nombre}» o no se ha verificado."
+msgstr ""
+
+#: app/motor/ejecutor.py:388
+#, python-brace-format
+msgid "El archivo «{nombre}» no ha pasado la comprobación de integridad."
+msgstr ""
+
+#: app/motor/ejecutor.py:398
+msgid "La aplicación lo detectará por USB."
+msgstr ""
+
+#: app/motor/ejecutor.py:407
+#, python-brace-format
+msgid "Llevar el teléfono a {destino} con los botones"
+msgstr ""
+
+#: app/motor/ejecutor.py:409
+msgid "Si el teléfono está encendido, mantenga pulsado el botón de encendido unos 15 segundos hasta que se apague (o vibre al reiniciarse) y suéltelo."
+msgstr ""
+
+#: app/motor/ejecutor.py:410
+msgid "Use la combinación de botones de su teléfono."
+msgstr ""
+
+#: app/motor/ejecutor.py:411
+msgid "Cuando vibre, suelte los botones."
+msgstr ""
+
+#: app/motor/ejecutor.py:413
+msgid "La aplicación detectará el teléfono por USB en cuanto llegue."
+msgstr ""
+
+#: app/motor/ejecutor.py:414
+msgid "Ficha del dispositivo en la wiki de LineageOS"
+msgstr ""
+
+#: app/motor/ejecutor.py:424
+msgid "No se encuentra el teléfono elegido. Conéctelo y vuelva a intentarlo."
+msgstr ""
+
+#: app/motor/ejecutor.py:433
+#, python-brace-format
+msgid "Modo actual: {modo}."
+msgstr ""
+
+#: app/motor/ejecutor.py:438
+#, python-brace-format
+msgid "Faltan archivos o no están verificados: {lista}"
+msgstr ""
+
+#: app/motor/ejecutor.py:439
+#, python-brace-format
+msgid "{n} archivos presentes y verificados."
+msgstr ""
+
+#: app/motor/ejecutor.py:445 app/ui/ventana_principal.py:131
+msgid "Batería"
+msgstr ""
+
+#: app/motor/ejecutor.py:445
+msgid "Sí"
+msgstr ""
+
+#: app/motor/ejecutor.py:445
+msgid "No, voy a cargarlo"
+msgstr ""
+
+#: app/motor/ejecutor.py:445
+#, python-brace-format
+msgid "No se pudo leer la batería. ¿Tiene al menos un {n} por ciento de carga?"
+msgstr ""
+
+#: app/motor/ejecutor.py:446
+msgid "Batería confirmada por usted."
+msgstr ""
+
+#: app/motor/ejecutor.py:446
+msgid "Cargue el teléfono y reanude la instalación."
+msgstr ""
+
+#: app/motor/ejecutor.py:448
+#, python-brace-format
+msgid "La batería está al {nivel} %. Cárguela por encima del {minimo} % y reanude."
+msgstr ""
+
+#: app/motor/ejecutor.py:449
+#, python-brace-format
+msgid "Batería al {nivel} %."
+msgstr ""
+
+#: app/motor/ejecutor.py:460
+#, python-brace-format
+msgid "Firmware del fabricante con Android {v} ({id})."
+msgstr ""
+
+#: app/motor/ejecutor.py:461
+msgid "No se puede confirmar el firmware."
+msgstr ""
+
+#: app/motor/ejecutor.py:463
+msgid "Firmware"
+msgstr ""
+
+#: app/motor/ejecutor.py:464
+#, python-brace-format
+msgid "El teléfono tiene Android {v} ({id}). {texto} ¿Quiere continuar igualmente?"
+msgstr ""
+
+#: app/motor/ejecutor.py:465
+msgid "No, me detengo"
+msgstr ""
+
+#: app/motor/ejecutor.py:465
+msgid "Sí, sé que el firmware es el correcto"
+msgstr ""
+
+#: app/motor/ejecutor.py:468
+msgid "Firmware confirmado por usted (no se pudo comprobar)."
+msgstr ""
+
+#: app/motor/ejecutor.py:469
+msgid "Detenido para revisar el firmware."
+msgstr ""
+
+#: app/motor/ejecutor.py:476
+msgid "El teléfono informa de que el desbloqueo OEM está permitido."
+msgstr ""
+
+#: app/motor/ejecutor.py:478
+msgid "Permitir el desbloqueo OEM"
+msgstr ""
+
+#: app/motor/ejecutor.py:480
+msgid "Con TalkBack, abra Ajustes, Información del teléfono, y toque siete veces Número de compilación para activar las opciones para desarrolladores."
+msgstr ""
+
+#: app/motor/ejecutor.py:481
+msgid "Vuelva a Ajustes, Sistema, Opciones para desarrolladores."
+msgstr ""
+
+#: app/motor/ejecutor.py:482
+msgid "Active «Desbloqueo OEM» y confirme. Puede pedirle el PIN."
+msgstr ""
+
+#: app/motor/ejecutor.py:483
+msgid "Compruebe que «Depuración USB» sigue activada."
+msgstr ""
+
+#: app/motor/ejecutor.py:485
+msgid "La aplicación lo comprobará sola si el teléfono lo informa; si no, pulse «Ya lo he hecho»."
+msgstr ""
+
+#: app/motor/ejecutor.py:491
+msgid "Desbloqueo OEM permitido (comprobado)."
+msgstr ""
+
+#: app/motor/ejecutor.py:493
+msgid "Desbloqueo OEM confirmado por usted; se comprobará al desbloquear."
+msgstr ""
+
+#: app/motor/ejecutor.py:494
+msgid "No se confirmó el desbloqueo OEM."
+msgstr ""
+
+#: app/motor/ejecutor.py:501
+#, python-brace-format
+msgid "adb no pudo reiniciar el teléfono: {texto}"
+msgstr ""
+
+#: app/motor/ejecutor.py:502 app/motor/ejecutor.py:508 app/ui/dialogos_telefono.py:116
+msgid "Orden de reinicio enviada."
+msgstr ""
+
+#: app/motor/ejecutor.py:507
+#, python-brace-format
+msgid "fastboot no pudo reiniciar: {motivo}"
+msgstr ""
+
+#: app/motor/ejecutor.py:529
+#, python-brace-format
+msgid "El teléfono está en: {modo}."
+msgstr ""
+
+#: app/motor/ejecutor.py:530
+#, python-brace-format
+msgid "El teléfono no llegó a {modo} a tiempo."
+msgstr ""
+
+#: app/motor/ejecutor.py:541
+#, python-brace-format
+msgid "El bootloader dice que el producto es «{p}»: no coincide con {c}."
+msgstr ""
+
+#: app/motor/ejecutor.py:543
+#, python-brace-format
+msgid "Producto {p}; desbloqueado: {u}; ranura activa: {r}."
+msgstr ""
+
+#: app/motor/ejecutor.py:549
+msgid "El bootloader ya está desbloqueado."
+msgstr ""
+
+#: app/motor/ejecutor.py:551
+msgid "Confirmar el desbloqueo en el teléfono"
+msgstr ""
+
+#: app/motor/ejecutor.py:552
+msgid "El teléfono pregunta si quiere desbloquear el bootloader."
+msgstr ""
+
+#: app/motor/ejecutor.py:552
+msgid "Use los botones de volumen para elegir la opción de desbloquear y el de encendido para confirmar."
+msgstr ""
+
+#: app/motor/ejecutor.py:553
+msgid "La aplicación detectará el reinicio."
+msgstr ""
+
+#: app/motor/ejecutor.py:560
+#, python-brace-format
+msgid "El bootloader rechazó el desbloqueo: {motivo}. ¿Está activado el desbloqueo OEM en Android?"
+msgstr ""
+
+#: app/motor/ejecutor.py:567
+msgid "El teléfono sigue en fastboot. Puede que no se confirmara en pantalla."
+msgstr ""
+
+#: app/motor/ejecutor.py:568
+msgid "Orden aceptada y el teléfono se ha reiniciado; se comprobará el desbloqueo."
+msgstr ""
+
+#: app/motor/ejecutor.py:573
+msgid "Bootloader desbloqueado (comprobado con fastboot)."
+msgstr ""
+
+#: app/motor/ejecutor.py:575
+msgid "El bootloader sigue bloqueado: quizá se eligió no desbloquear. Puede reanudar para intentarlo de nuevo."
+msgstr ""
+
+#: app/motor/ejecutor.py:576
+msgid "El bootloader no informa de su estado de desbloqueo."
+msgstr ""
+
+#: app/motor/ejecutor.py:581
+#, python-brace-format
+msgid "Escribiendo {p}..."
+msgstr ""
+
+#: app/motor/ejecutor.py:584
+#, python-brace-format
+msgid "{p} escrito: fastboot respondió OKAY."
+msgstr ""
+
+#: app/motor/ejecutor.py:586
+#, python-brace-format
+msgid "La escritura de {p} no terminó con normalidad."
+msgstr ""
+
+#: app/motor/ejecutor.py:587
+#, python-brace-format
+msgid "No se pudo escribir {p}: {motivo}"
+msgstr ""
+
+#: app/motor/ejecutor.py:593
+msgid "Particiones dinámicas preparadas (fastboot respondió OKAY)."
+msgstr ""
+
+#: app/motor/ejecutor.py:595
+msgid "La preparación de las particiones dinámicas no terminó con normalidad."
+msgstr ""
+
+#: app/motor/ejecutor.py:596
+#, python-brace-format
+msgid "No se pudieron preparar las particiones dinámicas: {m}"
+msgstr ""
+
+#: app/motor/ejecutor.py:602
+#, python-brace-format
+msgid "El teléfono no aceptó el arranque temporal: {motivo}"
+msgstr ""
+
+#: app/motor/ejecutor.py:605
+msgid "La imagen se envió, pero el recovery no apareció por USB."
+msgstr ""
+
+#: app/motor/ejecutor.py:606
+msgid "Recovery arrancado de forma temporal (no se ha escrito nada)."
+msgstr ""
+
+#: app/motor/ejecutor.py:623
+msgid "Recovery detectado tras «fastboot reboot recovery»."
+msgstr ""
+
+#: app/motor/ejecutor.py:625
+msgid "el recovery"
+msgstr ""
+
+#: app/motor/ejecutor.py:628 app/motor/ejecutor.py:718
+msgid "Recovery detectado por USB."
+msgstr ""
+
+#: app/motor/ejecutor.py:629 app/motor/ejecutor.py:722
+msgid "No se detectó el recovery."
+msgstr ""
+
+#: app/motor/ejecutor.py:635
+msgid "Falta samloader-rs en data/bin/samloader. Ejecute «entorno.bat preparar» o vuelva a instalar la aplicación."
+msgstr ""
+
+#: app/motor/ejecutor.py:642
+msgid "Llevar el Samsung al modo Download"
+msgstr ""
+
+#: app/motor/ejecutor.py:644
+msgid "Si el teléfono sigue encendido, apáguelo manteniendo pulsados Volumen abajo y encendido unos 10 segundos."
+msgstr ""
+
+#: app/motor/ejecutor.py:645
+msgid "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y Volumen abajo y conecte el cable USB."
+msgstr ""
+
+#: app/motor/ejecutor.py:646
+msgid "Aparece un aviso de Samsung: pulse una vez Volumen arriba para continuar (es la opción «Continue»)."
+msgstr ""
+
+#: app/motor/ejecutor.py:647
+msgid "Si la aplicación no lo detecta, compruebe que tiene instalado el controlador USB de Samsung en Windows."
+msgstr ""
+
+#: app/motor/ejecutor.py:649
+msgid "La aplicación lo comprueba con «samloader detect» (solo lectura)."
+msgstr ""
+
+#: app/motor/ejecutor.py:650 app/motor/ejecutor.py:691
+msgid "Guía oficial de LineageOS para Samsung (recovery_install_samloader_rs)"
+msgstr ""
+
+#: app/motor/ejecutor.py:656
+#, python-brace-format
+msgid "Samsung detectado en modo Download (conexión USB «{b}»)."
+msgstr ""
+
+#: app/motor/ejecutor.py:657
+msgid "samloader-rs no detecta el teléfono en modo Download. Compruebe el controlador USB de Samsung y el cable."
+msgstr ""
+
+#: app/motor/ejecutor.py:665
+msgid "El teléfono ya no está en modo Download; no se ha escrito nada."
+msgstr ""
+
+#: app/motor/ejecutor.py:668
+msgid "samloader-rs terminó sin errores. El teléfono seguirá mostrando «Downloading... Do not turn off target»: es normal."
+msgstr ""
+
+#: app/motor/ejecutor.py:670
+#, python-brace-format
+msgid "samloader-rs devolvió un error al escribir el recovery: {t}"
+msgstr ""
+
+#: app/motor/ejecutor.py:681
+msgid "Volumen arriba y encendido"
+msgstr ""
+
+#: app/motor/ejecutor.py:683
+msgid "Forzar el reinicio y entrar en el recovery"
+msgstr ""
+
+#: app/motor/ejecutor.py:685
+msgid "Mantenga pulsados a la vez Volumen abajo y encendido, y no los suelte."
+msgstr ""
+
+#: app/motor/ejecutor.py:686
+msgid "Pasados unos 8 segundos el teléfono se apaga y la aplicación dirá «¡Ahora!»."
+msgstr ""
+
+#: app/motor/ejecutor.py:687
+#, python-brace-format
+msgid "En ese momento, sin soltar el botón de encendido, pase enseguida a la combinación del recovery: {c}"
+msgstr ""
+
+#: app/motor/ejecutor.py:688
+msgid "Suelte cuando la aplicación diga que ha detectado el recovery. Si arranca el sistema de Samsung, repita desde el modo Download: el sistema puede volver a poner su recovery."
+msgstr ""
+
+#: app/motor/ejecutor.py:690
+msgid "La aplicación detecta por USB el apagado y después el recovery."
+msgstr ""
+
+#: app/motor/ejecutor.py:700
+msgid "El teléfono sigue en modo Download."
+msgstr ""
+
+#: app/motor/ejecutor.py:701
+msgid "¡Ahora! Sin soltar encendido, cambie a la combinación del recovery."
+msgstr ""
+
+#: app/motor/ejecutor.py:720
+msgid "Ha arrancado el sistema de Samsung, que puede haber vuelto a poner su recovery. Vuelva al modo Download y reanude desde «Escribir Lineage Recovery»."
+msgstr ""
+
+#: app/motor/ejecutor.py:728
+msgid "ADB ya está activo en el recovery."
+msgstr ""
+
+#: app/motor/ejecutor.py:731
+msgid "ADB activo en el recovery (comprobado con una orden)."
+msgstr ""
+
+#: app/motor/ejecutor.py:734
+msgid "ADB activo en el recovery (con la secuencia alternativa)."
+msgstr ""
+
+#: app/motor/ejecutor.py:735
+msgid "No se pudo activar ADB en el recovery. Puede reanudar sin esta opción desde el asistente."
+msgstr ""
+
+#: app/motor/ejecutor.py:754
+msgid "Formato completado: el registro del recovery dice «Data wipe complete»."
+msgstr ""
+
+#: app/motor/ejecutor.py:755
+msgid "El registro del recovery dice que el formato falló."
+msgstr ""
+
+#: app/motor/ejecutor.py:757
+msgid "Formato confirmado por usted (sin ADB no se puede leer el registro)."
+msgstr ""
+
+#: app/motor/ejecutor.py:758
+msgid "No se pudo confirmar que el formato terminara."
+msgstr ""
+
+#: app/motor/ejecutor.py:763
+msgid "El recovery ya espera un paquete."
+msgstr ""
+
+#: app/motor/ejecutor.py:767
+msgid "Modo sideload activado con una orden (sin botones)."
+msgstr ""
+
+#: app/motor/ejecutor.py:770
+msgid "El recovery espera el paquete (modo sideload detectado)."
+msgstr ""
+
+#: app/motor/ejecutor.py:771
+msgid "El recovery no llegó al modo sideload."
+msgstr ""
+
+#: app/motor/ejecutor.py:785 app/motor/ejecutor.py:929
+#, python-brace-format
+msgid "Transferido aproximadamente el {p} %"
+msgstr ""
+
+#: app/motor/ejecutor.py:788
+#, python-brace-format
+msgid "{p} por ciento."
+msgstr ""
+
+#: app/motor/ejecutor.py:809
+msgid "La transferencia ha terminado o está a punto. "
+msgstr ""
+
+#: app/motor/ejecutor.py:818
+msgid "La transferencia no terminó a tiempo."
+msgstr ""
+
+#: app/motor/ejecutor.py:821
+msgid "Transferencia completa (Total xfer). El recovery la ha procesado; la instalación se confirmará con el registro o en el primer arranque."
+msgstr ""
+
+#: app/motor/ejecutor.py:824
+msgid "Transferencia terminada y el recovery se ha reiniciado (es lo esperado tras responder Yes)."
+msgstr ""
+
+#: app/motor/ejecutor.py:826
+msgid "El recovery rechazó la firma del paquete."
+msgstr ""
+
+#: app/motor/ejecutor.py:827 app/motor/ejecutor.py:944
+msgid "Transferencia finalizada; resultado de instalación pendiente de confirmar."
+msgstr ""
+
+#: app/motor/ejecutor.py:831
+msgid "El recovery no permite leer su registro; se comprobará todo en el primer arranque."
+msgstr ""
+
+#: app/motor/ejecutor.py:835
+msgid "El registro del recovery confirma la última instalación (estado 0, correcto)."
+msgstr ""
+
+#: app/motor/ejecutor.py:837
+msgid "El registro no contiene el estado de la instalación."
+msgstr ""
+
+#: app/motor/ejecutor.py:838
+#, python-brace-format
+msgid "El registro del recovery dice que la instalación terminó con el estado {e} ({nombre})."
+msgstr ""
+
+#: app/motor/ejecutor.py:845
+msgid "Orden de reinicio al sistema enviada."
+msgstr ""
+
+#: app/motor/ejecutor.py:854
+msgid "El teléfono se está reiniciando."
+msgstr ""
+
+#: app/motor/ejecutor.py:855
+msgid "El teléfono no se reinició."
+msgstr ""
+
+#: app/motor/ejecutor.py:869
+#, python-brace-format
+msgid "TWRP responde a órdenes ({v})."
+msgstr ""
+
+#: app/motor/ejecutor.py:872
+msgid "TWRP no responde."
+msgstr ""
+
+#: app/motor/ejecutor.py:877
+#, python-brace-format
+msgid "Formato hecho: {motivo}"
+msgstr ""
+
+#: app/motor/ejecutor.py:879
+#, python-brace-format
+msgid "El formato falló: {motivo}"
+msgstr ""
+
+#: app/motor/ejecutor.py:905
+msgid "adb (TWRP estaba en modo sideload)"
+msgstr ""
+
+#: app/motor/ejecutor.py:909
+msgid "TWRP"
+msgstr ""
+
+#: app/motor/ejecutor.py:912
+#, python-brace-format
+msgid "Reiniciado por {via}; el teléfono ha llegado al modo pedido."
+msgstr ""
+
+#: app/motor/ejecutor.py:916
+msgid "Reiniciado por adb en el segundo intento."
+msgstr ""
+
+#: app/motor/ejecutor.py:917
+msgid "El teléfono no llegó al modo pedido tras reiniciar desde TWRP."
+msgstr ""
+
+#: app/motor/ejecutor.py:925 app/ui/panel_recovery.py:271
+msgid "TWRP no pasó al modo sideload."
+msgstr ""
+
+#: app/motor/ejecutor.py:933
+msgid "Transferencia terminada, pero TWRP no volvió a responder."
+msgstr ""
+
+#: app/motor/ejecutor.py:941
+#, python-brace-format
+msgid "Instalado: {motivo}"
+msgstr ""
+
+#: app/motor/ejecutor.py:943
+#, python-brace-format
+msgid "La instalación falló: {motivo}"
+msgstr ""
+
+#: app/motor/ejecutor.py:958
+#, python-brace-format
+msgid "La ranura activa ha pasado de {a} a {b}: la ROM se instaló."
+msgstr ""
+
+#: app/motor/ejecutor.py:960
+#, python-brace-format
+msgid "La ranura activa sigue siendo {a}: la instalación no se puede confirmar."
+msgstr ""
+
+#: app/motor/ejecutor.py:961
+msgid "El bootloader no informa de la ranura activa."
+msgstr ""
+
+#: app/motor/ejecutor.py:984
+msgid "Primer arranque en curso. Puede tardar hasta 15 minutos; la aplicación le avisará."
+msgstr ""
+
+#: app/motor/ejecutor.py:987
+msgid "Android ha arrancado y confía en este PC."
+msgstr ""
+
+#: app/motor/ejecutor.py:990
+msgid "Android no respondió por USB a tiempo. Si el teléfono ha arrancado, active TalkBack con las teclas de volumen como se indica."
+msgstr ""
+
+#: app/motor/ejecutor.py:999
+msgid "TalkBack activo y voz configurada."
+msgstr ""
+
+#: app/motor/ejecutor.py:1000
+msgid "Configuración aplicada con avisos."
+msgstr ""
+
+#: app/motor/ejecutor.py:1004
+msgid "Activar TalkBack en el asistente de Android"
+msgstr ""
+
+#: app/motor/ejecutor.py:1006
+msgid "Espere a que el teléfono termine de arrancar: vibrará y mostrará el asistente de bienvenida."
+msgstr ""
+
+#: app/motor/ejecutor.py:1007
+msgid "Mantenga pulsadas a la vez las dos teclas de volumen durante unos tres segundos."
+msgstr ""
+
+#: app/motor/ejecutor.py:1008
+msgid "La primera vez, Android lee un aviso. Suelte y vuelva a mantener las dos teclas de volumen otros tres segundos: TalkBack se activa y empieza a hablar."
+msgstr ""
+
+#: app/motor/ejecutor.py:1009
+msgid "Si no habla, compruebe que el volumen multimedia no está al mínimo."
+msgstr ""
+
+#: app/motor/ejecutor.py:1011
+msgid "Este atajo funciona si la ROM o las GApps instaladas incluyen TalkBack (por ejemplo MindTheGapps)."
+msgstr ""
+
+#: app/motor/ejecutor.py:1012
+msgid "Ayuda de accesibilidad de Google y código AOSP AccessibilityShortcutController"
+msgstr ""
+
+#: app/motor/ejecutor.py:1027
+msgid "Extrayendo la imagen de GrapheneOS (unos 2 GB; tarda unos minutos)..."
+msgstr ""
+
+#: app/motor/ejecutor.py:1028
+msgid "Extrayendo"
+msgstr ""
+
+#: app/motor/ejecutor.py:1032
+#, python-brace-format
+msgid "El script de instalación no se puede usar: {e}. No se ha escrito nada."
+msgstr ""
+
+#: app/motor/ejecutor.py:1038
+#, python-brace-format
+msgid "Orden {n} de {t}: {o}"
+msgstr ""
+
+#: app/motor/ejecutor.py:1045
+#, python-brace-format
+msgid "El teléfono no cumple «{o}» (tiene «{v}»)."
+msgstr ""
+
+#: app/motor/ejecutor.py:1046 app/motor/ejecutor.py:1068
+msgid "No se ha escrito nada."
+msgstr ""
+
+#: app/motor/ejecutor.py:1052
+#, python-brace-format
+msgid "El teléfono no volvió al bootloader tras «{o}»."
+msgstr ""
+
+#: app/motor/ejecutor.py:1066
+#, python-brace-format
+msgid "Falló «{o}»: {d}"
+msgstr ""
+
+#: app/motor/ejecutor.py:1070
+#, python-brace-format
+msgid "GrapheneOS escrito: las {n} órdenes del script oficial respondieron OKAY."
+msgstr ""
+
+#: app/motor/ejecutor.py:1074
+msgid "El bootloader ya está bloqueado."
+msgstr ""
+
+#: app/motor/ejecutor.py:1076
+msgid "Confirmar el bloqueo del bootloader en el teléfono"
+msgstr ""
+
+#: app/motor/ejecutor.py:1078
+msgid "El teléfono pregunta si quiere bloquear el bootloader. La opción seleccionada es la de no bloquear."
+msgstr ""
+
+#: app/motor/ejecutor.py:1079
+msgid "Pulse Volumen abajo (o Volumen arriba) una vez para seleccionar la opción de bloquear."
+msgstr ""
+
+#: app/motor/ejecutor.py:1080
+msgid "Pulse una vez el botón de encendido para confirmar. El teléfono se borra otra vez y vuelve al bootloader."
+msgstr ""
+
+#: app/motor/ejecutor.py:1082
+msgid "La aplicación comprobará por USB que el bootloader queda bloqueado."
+msgstr ""
+
+#: app/motor/ejecutor.py:1083
+msgid "Guía de instalación de GrapheneOS (grapheneos.org/install/cli)"
+msgstr ""
+
+#: app/motor/ejecutor.py:1089
+#, python-brace-format
+msgid "El bootloader rechazó el bloqueo: {m}"
+msgstr ""
+
+#: app/motor/ejecutor.py:1098
+msgid "Bootloader bloqueado (comprobado con fastboot)."
+msgstr ""
+
+#: app/motor/ejecutor.py:1099
+msgid "No se pudo comprobar que el bootloader quedara bloqueado."
+msgstr ""
+
+#: app/motor/ejecutor.py:1103
+msgid "Primer arranque de GrapheneOS con TalkBack"
+msgstr ""
+
+#: app/motor/ejecutor.py:1105
+msgid "El teléfono arranca GrapheneOS. Si se para en una pantalla del bootloader, pulse una vez el botón de encendido (opción Start)."
+msgstr ""
+
+#: app/motor/ejecutor.py:1106
+msgid "En el asistente de bienvenida, mantenga pulsadas a la vez las dos teclas de volumen unos tres segundos. La primera vez se lee un aviso: vuelva a mantenerlas otros tres segundos y TalkBack se activa."
+msgstr ""
+
+#: app/motor/ejecutor.py:1107
+msgid "La voz de GrapheneOS es solo en inglés de Estados Unidos: el asistente hablará en inglés. Deje el idioma en inglés durante el asistente."
+msgstr ""
+
+#: app/motor/ejecutor.py:1108
+msgid "Al terminar el asistente, active la depuración USB (Ajustes, Acerca del teléfono, tocar siete veces Número de compilación; después Sistema, Opciones para desarrolladores, Depuración USB) y conecte el teléfono."
+msgstr ""
+
+#: app/motor/ejecutor.py:1109
+msgid "Después, en esta aplicación, Herramientas, Gestor del teléfono, instale la voz española (eSpeak NG o RHVoice) y cambie el idioma."
+msgstr ""
+
+#: app/motor/ejecutor.py:1111
+msgid "Pulse «Ya lo he hecho» cuando TalkBack esté hablando."
+msgstr ""
+
+#: app/motor/ejecutor.py:1112
+msgid "grapheneos.org/usage#accessibility y foro oficial de GrapheneOS"
+msgstr ""
+
+#: app/motor/ejecutor.py:1122
+msgid "Instrucciones del primer arranque dadas."
+msgstr ""
+
+#: app/motor/ejecutor.py:1127
+#, python-brace-format
+msgid "Informe guardado en {ruta}."
+msgstr ""
+
+#: app/motor/ejecutor.py:1130
+#, python-brace-format
+msgid "Informe de la instalación {id}"
+msgstr ""
+
+#: app/motor/ejecutor.py:1135
+#, python-brace-format
+msgid "Paso {n} de {t}: {titulo} — {estado}. {evidencia}"
+msgstr ""
+
+#: app/motor/ejecutor.py:1138 app/ui/dialogo_instalacion.py:304
+msgid "Historial:"
+msgstr ""
+
+#: app/motor/pasos.py:36
+msgid "automático"
+msgstr ""
+
+#: app/motor/pasos.py:37
+msgid "con botones del teléfono, guiado y comprobado por USB"
+msgstr ""
+
+#: app/motor/pasos.py:38
+msgid "sin comprobación posible: depende de su confirmación"
+msgstr ""
+
+#: app/motor/pasos.py:51
+msgid "solo lectura"
+msgstr ""
+
+#: app/motor/pasos.py:52
+msgid "cambia el modo del teléfono"
+msgstr ""
+
+#: app/motor/pasos.py:53
+msgid "escribe en el teléfono"
+msgstr ""
+
+#: app/motor/pasos.py:54
+msgid "BORRA datos del teléfono"
+msgstr ""
+
+#: app/motor/pasos.py:75
+msgid "pendiente"
+msgstr ""
+
+#: app/motor/pasos.py:76
+msgid "en curso"
+msgstr ""
+
+#: app/motor/pasos.py:77
+msgid "esperando a la persona"
+msgstr ""
+
+#: app/motor/pasos.py:78
+msgid "hecho"
+msgstr ""
+
+#: app/motor/pasos.py:79
+msgid "omitido"
+msgstr ""
+
+#: app/motor/pasos.py:80
+msgid "fallido"
+msgstr ""
+
+#: app/motor/pasos.py:81
+msgid "resultado desconocido"
+msgstr ""
+
+#: app/motor/pasos.py:105
+#, python-brace-format
+msgid "Paso {n} de {total}: {titulo}. {explicacion} Riesgo: {riesgo}. Modo: {autonomia}."
+msgstr ""
+
+#: app/motor/planificador.py:69
+msgid "Resumen del plan:"
+msgstr ""
+
+#: app/motor/planificador.py:72
+msgid "No se puede ejecutar todavía:"
+msgstr ""
+
+#: app/motor/planificador.py:75
+msgid "Advertencias:"
+msgstr ""
+
+#: app/motor/planificador.py:77
+msgid "Pasos:"
+msgstr ""
+
+#: app/motor/planificador.py:112
+#, python-brace-format
+msgid "La ROM elegida es para {otro}, no para {codename}."
+msgstr ""
+
+#: app/motor/planificador.py:115
+msgid "GrapheneOS solo se instala por su propia ruta, y su ruta solo sirve para GrapheneOS."
+msgstr ""
+
+#: app/motor/planificador.py:117
+msgid "Falta elegir el recovery."
+msgstr ""
+
+#: app/motor/planificador.py:119
+#, python-brace-format
+msgid "El recovery elegido es para {otro}."
+msgstr ""
+
+#: app/motor/planificador.py:122
+msgid "La ruta automatizada necesita TWRP u OrangeFox como recovery."
+msgstr ""
+
+#: app/motor/planificador.py:124
+msgid "La ruta oficial usa el recovery de la propia ROM, no TWRP."
+msgstr ""
+
+#: app/motor/planificador.py:127
+#, python-brace-format
+msgid "La ruta {ruta} no está revisada para este teléfono."
+msgstr ""
+
+#: app/motor/planificador.py:129
+msgid "La ROM no tiene paquete de instalación."
+msgstr ""
+
+#: app/motor/planificador.py:131
+msgid "El recovery no tiene imagen descargable."
+msgstr ""
+
+#: app/motor/planificador.py:134
+msgid "No se pueden mezclar microG y GApps."
+msgstr ""
+
+#: app/motor/planificador.py:136
+msgid "Esta ROM ya incluye servicios de Google: no añada otro paquete de GApps."
+msgstr ""
+
+#: app/motor/planificador.py:139
+#, python-brace-format
+msgid "{nombre} es para Android {a}, y la ROM es Android {b}."
+msgstr ""
+
+#: app/motor/planificador.py:142
+msgid "La ROM o el recovery solo están «descubiertos» (sin guía oficial revisada). Para instalarlos tiene que aceptar expresamente ese riesgo en el asistente."
+msgstr ""
+
+#: app/motor/planificador.py:144
+msgid "Esta combinación no se ha probado todavía en un teléfono real con esta aplicación. La aplicación comprobará cada paso y se detendrá ante cualquier duda."
+msgstr ""
+
+#: app/motor/planificador.py:147
+#, python-brace-format
+msgid "{nombre} no tiene hash publicado por su fuente: solo se comprobará su huella local."
+msgstr ""
+
+#: app/motor/planificador.py:151
+msgid "Ningún paquete elegido incluye un lector de pantalla: el primer arranque NO será accesible. Elija MindTheGapps o el complemento GoogleTalkback."
+msgstr ""
+
+#: app/motor/planificador.py:153
+msgid "GrapheneOS habla solo en inglés de Estados Unidos en el asistente. La voz española se instala después, con la depuración USB activada, desde el Gestor del teléfono."
+msgstr ""
+
+#: app/motor/planificador.py:155
+msgid "Ningún paquete elegido incluye una voz. Añada eSpeak NG o Google TTS."
+msgstr ""
+
+#: app/motor/planificador.py:157
+#, python-brace-format
+msgid "Requisito de firmware: {texto}"
+msgstr ""
+
+#: app/motor/planificador.py:157
+#, python-brace-format
+msgid "Android {v} del fabricante."
+msgstr ""
+
+#: app/motor/planificador.py:160
+msgid "Comprobar el teléfono"
+msgstr ""
+
+#: app/motor/planificador.py:160
+msgid "Vuelve a leer la identidad del teléfono y la compara con el perfil."
+msgstr ""
+
+#: app/motor/planificador.py:161
+msgid "Comprobar los archivos"
+msgstr ""
+
+#: app/motor/planificador.py:161
+msgid "Comprueba que todos los archivos descargados siguen íntegros."
+msgstr ""
+
+#: app/motor/planificador.py:168
+msgid "En los Samsung solo se admite la ruta oficial con Lineage Recovery (modo Download y samloader-rs)."
+msgstr ""
+
+#: app/motor/planificador.py:170
+msgid "Samsung: la ruta con samloader-rs sigue la guía oficial de LineageOS, pero NO se ha probado todavía con ningún Samsung real. Necesita el controlador USB de Samsung instalado en Windows."
+msgstr ""
+
+#: app/motor/planificador.py:173
+msgid "Comprobar la batería"
+msgstr ""
+
+#: app/motor/planificador.py:173
+#, python-brace-format
+msgid "La batería debe tener al menos el {n} %."
+msgstr ""
+
+#: app/motor/planificador.py:176
+msgid "Comprobar el firmware"
+msgstr ""
+
+#: app/motor/planificador.py:176
+msgid "Comprueba la versión de Android del fabricante."
+msgstr ""
+
+#: app/motor/planificador.py:180
+msgid "Permitir el desbloqueo en Android"
+msgstr ""
+
+#: app/motor/planificador.py:181
+msgid "Activa en Ajustes, Opciones para desarrolladores, «Desbloqueo OEM». La aplicación lo comprueba por USB si el teléfono lo informa."
+msgstr ""
+
+#: app/motor/planificador.py:185
+msgid "Reiniciar al modo Download"
+msgstr ""
+
+#: app/motor/planificador.py:185
+msgid "Reinicia el Samsung en modo Download con «adb reboot download», sin botones."
+msgstr ""
+
+#: app/motor/planificador.py:187 app/ui/panel_recovery.py:181 app/ui/panel_recovery.py:199
+msgid "Reiniciar al bootloader"
+msgstr ""
+
+#: app/motor/planificador.py:187 app/ui/panel_recovery.py:128
+msgid "Reinicia el teléfono en modo fastboot."
+msgstr ""
+
+#: app/motor/planificador.py:190
+msgid "Esperar el modo Download"
+msgstr ""
+
+#: app/motor/planificador.py:190
+msgid "Espera a que samloader-rs detecte el teléfono en modo Download."
+msgstr ""
+
+#: app/motor/planificador.py:193
+msgid "Escribir Lineage Recovery"
+msgstr ""
+
+#: app/motor/planificador.py:194
+#, python-brace-format
+msgid "Escribe el recovery con «samloader flash --partition {p} --no-reboot». El teléfono seguirá diciendo «Downloading... Do not turn off target»: es normal."
+msgstr ""
+
+#: app/motor/planificador.py:201 app/motor/planificador.py:293
+msgid "Entrar en el recovery"
+msgstr ""
+
+#: app/motor/planificador.py:202
+msgid "Le guía para forzar el reinicio y entrar directamente en el recovery; la aplicación le avisa por voz del momento exacto de cambiar de botón."
+msgstr ""
+
+#: app/motor/planificador.py:212
+msgid "Este Samsung necesita pasos previos especiales (vbmeta y restablecimiento de fábrica) que esta aplicación todavía no guía."
+msgstr ""
+
+#: app/motor/planificador.py:215
+msgid "Antes de empezar, el bootloader debe estar desbloqueado desde el modo Download («Device unlock mode») y el desbloqueo OEM activado de nuevo tras el asistente de Samsung. Si no lo ha hecho, el recovery no se escribirá."
+msgstr ""
+
+#: app/motor/planificador.py:218 app/motor/planificador.py:280 app/motor/planificador.py:368 app/motor/planificador.py:375
+msgid "Esperar el modo fastboot"
+msgstr ""
+
+#: app/motor/planificador.py:218
+msgid "Espera a que el teléfono aparezca en fastboot."
+msgstr ""
+
+#: app/motor/planificador.py:219
+msgid "Leer el estado del bootloader"
+msgstr ""
+
+#: app/motor/planificador.py:219
+msgid "Lee si está desbloqueado, la ranura activa y el producto."
+msgstr ""
+
+#: app/motor/planificador.py:223
+msgid "El bootloader de este teléfono se desbloquea con una herramienta del fabricante fuera de esta aplicación. Desbloquéelo primero y vuelva a empezar."
+msgstr ""
+
+#: app/motor/planificador.py:228
+msgid "Este fabricante exige un código de desbloqueo. Escríbalo en el asistente."
+msgstr ""
+
+#: app/motor/planificador.py:234
+#, python-brace-format
+msgid "La orden de desbloqueo de este teléfono («{o}») no está admitida por esta aplicación; desbloquéelo antes a mano."
+msgstr ""
+
+#: app/motor/planificador.py:239
+msgid "Desbloquear el bootloader (BORRA TODO)"
+msgstr ""
+
+#: app/motor/planificador.py:240
+msgid "Envía la orden de desbloqueo y le guía para confirmarla con los botones. El teléfono se borra por completo."
+msgstr ""
+
+#: app/motor/planificador.py:247
+msgid "Volver al modo fastboot"
+msgstr ""
+
+#: app/motor/planificador.py:247
+msgid "Tras el desbloqueo el teléfono se reinicia. Si arranca Android, la aplicación le dirá cómo volver al modo fastboot con los botones."
+msgstr ""
+
+#: app/motor/planificador.py:248
+msgid "Comprobar el desbloqueo"
+msgstr ""
+
+#: app/motor/planificador.py:248
+msgid "Comprueba que el bootloader quedó desbloqueado."
+msgstr ""
+
+#: app/motor/planificador.py:263
+msgid "Este teléfono usa particiones dinámicas reajustadas y la ROM no publica super_empty.img."
+msgstr ""
+
+#: app/motor/planificador.py:265
+msgid "Preparar las particiones dinámicas"
+msgstr ""
+
+#: app/motor/planificador.py:265
+msgid "Ejecuta «fastboot wipe-super» con super_empty.img de la misma build, como indica la guía oficial."
+msgstr ""
+
+#: app/motor/planificador.py:269
+#, python-brace-format
+msgid "La receta oficial escribe la partición {particion}, que esta aplicación no toca por seguridad."
+msgstr ""
+
+#: app/motor/planificador.py:271
+#, python-brace-format
+msgid "La receta necesita {particion}.img y la ROM no lo publica."
+msgstr ""
+
+#: app/motor/planificador.py:273
+msgid "Entrar en fastbootd"
+msgstr ""
+
+#: app/motor/planificador.py:273
+msgid "Reinicia en fastbootd, donde la guía oficial escribe estas particiones."
+msgstr ""
+
+#: app/motor/planificador.py:274
+msgid "Esperar fastbootd"
+msgstr ""
+
+#: app/motor/planificador.py:274
+msgid "Espera a que el teléfono aparezca en fastbootd."
+msgstr ""
+
+#: app/motor/planificador.py:277
+#, python-brace-format
+msgid "Escribir {particion}"
+msgstr ""
+
+#: app/motor/planificador.py:277
+#, python-brace-format
+msgid "Escribe {particion}.img de la misma build de la ROM."
+msgstr ""
+
+#: app/motor/planificador.py:279 app/ui/panel_recovery.py:239
+msgid "Reiniciar el bootloader"
+msgstr ""
+
+#: app/motor/planificador.py:279
+msgid "Reinicia el bootloader para seguir."
+msgstr ""
+
+#: app/motor/planificador.py:280
+msgid "Espera a que vuelva el bootloader."
+msgstr ""
+
+#: app/motor/planificador.py:283
+#, python-brace-format
+msgid "El recovery de este teléfono va en la partición {particion}, que esta aplicación no escribe."
+msgstr ""
+
+#: app/motor/planificador.py:285 app/motor/planificador.py:289
+msgid "Arrancar el recovery"
+msgstr ""
+
+#: app/motor/planificador.py:285
+msgid "Arranca el recovery de forma temporal."
+msgstr ""
+
+#: app/motor/planificador.py:287
+#, python-brace-format
+msgid "Escribir el recovery en {particion}"
+msgstr ""
+
+#: app/motor/planificador.py:287
+#, python-brace-format
+msgid "Escribe el recovery de la ROM en la partición {particion}."
+msgstr ""
+
+#: app/motor/planificador.py:289
+msgid "La guía oficial arranca el recovery con «fastboot boot» después de escribirlo."
+msgstr ""
+
+#: app/motor/planificador.py:294
+msgid "Intenta entrar por orden de fastboot y, si el teléfono no lo admite, le guía por el menú del bootloader."
+msgstr ""
+
+#: app/motor/planificador.py:304
+msgid "Activar ADB en el recovery"
+msgstr ""
+
+#: app/motor/planificador.py:304
+msgid "Le guía para activar ADB en el recovery; así la aplicación puede comprobar el formato y entrar sola en modo sideload."
+msgstr ""
+
+#: app/motor/planificador.py:307 app/motor/planificador.py:366
+msgid "Formatear datos (BORRA TODO)"
+msgstr ""
+
+#: app/motor/planificador.py:308
+msgid "Le guía por el menú Factory reset, Format data. Borra el almacenamiento interno y el cifrado anterior."
+msgstr ""
+
+#: app/motor/planificador.py:315
+msgid "Preparar la instalación por cable"
+msgstr ""
+
+#: app/motor/planificador.py:316
+msgid "Pone el recovery a esperar el paquete (Apply from ADB): solo con una orden si ADB está activo, o guiándole por el menú."
+msgstr ""
+
+#: app/motor/planificador.py:324 app/motor/planificador.py:372
+#, python-brace-format
+msgid "Instalar {rom}"
+msgstr ""
+
+#: app/motor/planificador.py:325
+msgid "Envía la ROM al recovery. El porcentaje puede quedarse en torno al 47 %: es normal."
+msgstr ""
+
+#: app/motor/planificador.py:334 app/motor/planificador.py:347
+msgid "Le guía para elegir otra vez Apply update, Apply from ADB."
+msgstr ""
+
+#: app/motor/planificador.py:334
+#, python-brace-format
+msgid "Preparar la instalación de {nombre}"
+msgstr ""
+
+#: app/motor/planificador.py:337 app/motor/planificador.py:380
+#, python-brace-format
+msgid "Instalar {nombre} {variante}"
+msgstr ""
+
+#: app/motor/planificador.py:338
+msgid "Envía el paquete. El recovery avisará de que la firma no es la de la ROM: la aplicación le guía para aceptarlo."
+msgstr ""
+
+#: app/motor/planificador.py:347
+msgid "Preparar la instalación del paquete de accesibilidad"
+msgstr ""
+
+#: app/motor/planificador.py:350 app/motor/planificador.py:382
+msgid "Instalar el paquete «Primer arranque accesible»"
+msgstr ""
+
+#: app/motor/planificador.py:351
+#, python-brace-format
+msgid "Idioma {idioma} por defecto{adb}."
+msgstr ""
+
+#: app/motor/planificador.py:351
+msgid " y depuración USB autorizada solo para este PC"
+msgstr ""
+
+#: app/motor/planificador.py:359
+msgid "Comprobar la instalación en el registro"
+msgstr ""
+
+#: app/motor/planificador.py:359
+msgid "Si el recovery ya confía en este PC, lee su registro para confirmar que cada paquete se instaló bien."
+msgstr ""
+
+#: app/motor/planificador.py:360 app/motor/planificador.py:383
+msgid "Arrancar Android"
+msgstr ""
+
+#: app/motor/planificador.py:360
+msgid "Reinicia al sistema con una orden si es posible, o le guía para elegir Reboot system now."
+msgstr ""
+
+#: app/motor/planificador.py:364
+msgid "Arrancar TWRP"
+msgstr ""
+
+#: app/motor/planificador.py:364
+msgid "Arranca TWRP desde el PC sin escribirlo en el teléfono."
+msgstr ""
+
+#: app/motor/planificador.py:365 app/motor/planificador.py:371 app/motor/planificador.py:378
+msgid "Comprobar TWRP"
+msgstr ""
+
+#: app/motor/planificador.py:365
+msgid "Comprueba que TWRP responde a órdenes ADB."
+msgstr ""
+
+#: app/motor/planificador.py:366
+msgid "Ejecuta «twrp format data» y comprueba el registro."
+msgstr ""
+
+#: app/motor/planificador.py:367 app/motor/planificador.py:374
+msgid "Volver al bootloader"
+msgstr ""
+
+#: app/motor/planificador.py:367
+msgid "Reinicia al bootloader para arrancar TWRP limpio."
+msgstr ""
+
+#: app/motor/planificador.py:368 app/motor/planificador.py:375
+msgid "Espera al bootloader."
+msgstr ""
+
+#: app/motor/planificador.py:369
+msgid "Anotar la ranura activa"
+msgstr ""
+
+#: app/motor/planificador.py:369
+msgid "Guarda la ranura activa para comprobar después que la ROM se instaló en la otra."
+msgstr ""
+
+#: app/motor/planificador.py:370
+msgid "Arrancar TWRP otra vez"
+msgstr ""
+
+#: app/motor/planificador.py:370
+msgid "Arranca TWRP de nuevo."
+msgstr ""
+
+#: app/motor/planificador.py:371 app/motor/planificador.py:378
+msgid "Comprueba que TWRP responde."
+msgstr ""
+
+#: app/motor/planificador.py:372
+msgid "Pone TWRP en modo sideload y envía la ROM."
+msgstr ""
+
+#: app/motor/planificador.py:374
+msgid "Reinicia al bootloader; la ranura activa debe haber cambiado."
+msgstr ""
+
+#: app/motor/planificador.py:376
+msgid "Comprobar la ranura nueva"
+msgstr ""
+
+#: app/motor/planificador.py:376
+msgid "Comprueba que la ROM quedó en la otra ranura (prueba de que se instaló)."
+msgstr ""
+
+#: app/motor/planificador.py:377
+msgid "Arrancar TWRP en la ranura nueva"
+msgstr ""
+
+#: app/motor/planificador.py:377
+msgid "Arranca TWRP para instalar los complementos en el sistema nuevo."
+msgstr ""
+
+#: app/motor/planificador.py:380
+msgid "Envía el paquete por sideload."
+msgstr ""
+
+#: app/motor/planificador.py:382
+#, python-brace-format
+msgid "Idioma {idioma} por defecto."
+msgstr ""
+
+#: app/motor/planificador.py:383
+msgid "Reinicia al sistema."
+msgstr ""
+
+#: app/motor/planificador.py:384
+msgid "Ruta automatizada con TWRP: casi sin botones, pero la imagen de TWRP de este teléfono es de 2022 y su compatibilidad con ROMs de Android 15 o posterior no está garantizada. Si algo no se puede comprobar, la aplicación se detiene."
+msgstr ""
+
+#: app/motor/planificador.py:388
+msgid "Instalar GrapheneOS (BORRA TODO)"
+msgstr ""
+
+#: app/motor/planificador.py:389
+msgid "Sigue la secuencia oficial del zip firmado de GrapheneOS para este modelo: firmware, clave de arranque verificado y sistema, todo por fastboot."
+msgstr ""
+
+#: app/motor/planificador.py:397
+msgid "Volver a bloquear el bootloader"
+msgstr ""
+
+#: app/motor/planificador.py:398
+msgid "Envía «fastboot flashing lock» y le guía para confirmarlo con los botones. Protege el teléfono con el arranque verificado de GrapheneOS."
+msgstr ""
+
+#: app/motor/planificador.py:403
+msgid "Arrancar GrapheneOS"
+msgstr ""
+
+#: app/motor/planificador.py:403
+msgid "Reinicia el teléfono para el primer arranque."
+msgstr ""
+
+#: app/motor/planificador.py:405
+#, python-brace-format
+msgid "Ruta de instalación desconocida: {ruta}"
+msgstr ""
+
+#: app/motor/planificador.py:410 app/motor/planificador.py:415
+msgid "Activar TalkBack en el asistente"
+msgstr ""
+
+#: app/motor/planificador.py:410
+msgid "Le explica cómo activar TalkBack con las dos teclas de volumen y cómo poner después la voz en español."
+msgstr ""
+
+#: app/motor/planificador.py:412
+msgid "Esperar el primer arranque"
+msgstr ""
+
+#: app/motor/planificador.py:412
+msgid "Espera a que Android termine de arrancar (hasta 20 minutos)."
+msgstr ""
+
+#: app/motor/planificador.py:413
+msgid "Activar TalkBack y la voz"
+msgstr ""
+
+#: app/motor/planificador.py:413
+#, python-brace-format
+msgid "Activa TalkBack, elige la voz en {idioma} e instala las voces elegidas."
+msgstr ""
+
+#: app/motor/planificador.py:415
+msgid "Le explica cómo activar TalkBack con las dos teclas de volumen durante el asistente."
+msgstr ""
+
+#: app/motor/planificador.py:417
+msgid "Las voces en APK solo se pueden instalar automáticamente si el teléfono confía en este PC tras el primer arranque."
+msgstr ""
+
+#: app/motor/planificador.py:418
+msgid "Informe final"
+msgstr ""
+
+#: app/motor/planificador.py:418
+msgid "Resume todo lo hecho y guarda el informe de la sesión."
+msgstr ""
+
+#: app/motor/planificador.py:421
+#, python-brace-format
+msgid "Teléfono: {nombre} ({serial})."
+msgstr ""
+
+#: app/motor/planificador.py:422
+#, python-brace-format
+msgid "ROM: {rom}, del {fecha}."
+msgstr ""
+
+#: app/motor/planificador.py:424
+#, python-brace-format
+msgid "Recovery: {nombre} {version}."
+msgstr ""
+
+#: app/motor/planificador.py:426
+#, python-brace-format
+msgid "Ruta: {ruta}."
+msgstr ""
+
+#: app/motor/planificador.py:428
+msgid "oficial, con el recovery de la ROM"
+msgstr ""
+
+#: app/motor/planificador.py:429
+msgid "oficial de /e/OS"
+msgstr ""
+
+#: app/motor/planificador.py:430
+msgid "automatizada con TWRP temporal"
+msgstr ""
+
+#: app/motor/planificador.py:431
+msgid "GrapheneOS por fastboot, sin recovery"
+msgstr ""
+
+#: app/motor/planificador.py:436
+#, python-brace-format
+msgid "Complementos: {lista}."
+msgstr ""
+
+#: app/motor/planificador.py:438
+#, python-brace-format
+msgid "Paquete de primer arranque accesible: idioma {idioma}{adb}."
+msgstr ""
+
+#: app/motor/planificador.py:438
+msgid ", depuración autorizada para este PC"
+msgstr ""
+
+#: app/motor/planificador.py:439
+msgid "Se BORRARÁN todos los datos del teléfono: aplicaciones, fotos, mensajes y cuentas."
+msgstr ""
+
+#: app/motor/planificador.py:443
+msgid "parcialmente asistido"
+msgstr ""
+
+#: app/motor/planificador.py:444
+#, python-brace-format
+msgid "Hay {n} pasos cuyo resultado no se puede comprobar por USB: se marcan como confirmados por usted."
+msgstr ""
+
+#: app/motor/planificador.py:446
+msgid "guiado"
+msgstr ""
+
+#: app/motor/planificador.py:448
+msgid "autónomo"
+msgstr ""
+
+#: app/motor/planificador.py:449
+#, python-brace-format
+msgid "Pasos totales: {total}; con botones del teléfono: {botones}."
+msgstr ""
+
+#: app/primer_arranque/configurar.py:56
+#, python-brace-format
+msgid "Android ha terminado de arrancar: {v}"
+msgstr ""
+
+#: app/primer_arranque/configurar.py:57
+#, python-brace-format
+msgid "Idioma del sistema: {v}"
+msgstr ""
+
+#: app/primer_arranque/configurar.py:58
+#, python-brace-format
+msgid "TalkBack instalado: {v}"
+msgstr ""
+
+#: app/primer_arranque/configurar.py:59
+#, python-brace-format
+msgid "TalkBack activado: {v}"
+msgstr ""
+
+#: app/primer_arranque/configurar.py:60
+#, python-brace-format
+msgid "Motor de voz: {v}"
+msgstr ""
+
+#: app/primer_arranque/configurar.py:63
+msgid "Cambios hechos:"
+msgstr ""
+
+#: app/primer_arranque/configurar.py:66
+msgid "Avisos:"
+msgstr ""
+
+#: app/primer_arranque/configurar.py:109
+#, python-brace-format
+msgid "Instalada la aplicación {nombre}"
+msgstr ""
+
+#: app/primer_arranque/configurar.py:111
+#, python-brace-format
+msgid "No se pudo instalar {nombre}"
+msgstr ""
+
+#: app/primer_arranque/configurar.py:118
+#, python-brace-format
+msgid "El idioma del sistema es {actual}. Se ha guardado {idioma} como idioma preferido; si no cambia tras reiniciar, cámbielo en Ajustes, Sistema, Idiomas."
+msgstr ""
+
+#: app/primer_arranque/configurar.py:131
+msgid "TalkBack activado"
+msgstr ""
+
+#: app/primer_arranque/configurar.py:137
+msgid "No se pudo comprobar que TalkBack quedara activo. Mantenga pulsadas las dos teclas de volumen tres segundos para activarlo."
+msgstr ""
+
+#: app/primer_arranque/configurar.py:139
+msgid "TalkBack no está instalado. Instale un paquete que lo incluya (MindTheGapps o el complemento GoogleTalkback)."
+msgstr ""
+
+#: app/primer_arranque/configurar.py:148
+#, python-brace-format
+msgid "Voz predeterminada: {voz}"
+msgstr ""
+
+#: app/primer_arranque/configurar.py:150
+msgid "No hay ningún motor de voz instalado."
+msgstr ""
+
+#: app/recovery/lineage.py:56
+#, python-brace-format
+msgid "Si algo sale mal: {texto}"
+msgstr ""
+
+#: app/recovery/lineage.py:58
+msgid "Nota: esta secuencia se ha deducido del código fuente del recovery y todavía no se ha comprobado en su teléfono."
+msgstr ""
+
+#: app/recovery/lineage.py:62
+msgid "Código fuente de Lineage Recovery 22.2 (recovery_ui/device.cpp)"
+msgstr ""
+
+#: app/recovery/lineage.py:67 app/recovery/lineage.py:167
+#, python-brace-format
+msgid "Pulse {tecla} una vez."
+msgstr ""
+
+#: app/recovery/lineage.py:68
+#, python-brace-format
+msgid "Pulse {tecla} {veces} veces, despacio, esperando medio segundo entre pulsación y pulsación."
+msgstr ""
+
+#: app/recovery/lineage.py:73
+msgid "el botón de encendido"
+msgstr ""
+
+#: app/recovery/lineage.py:80
+msgid "Activar ADB dentro de Lineage Recovery"
+msgstr ""
+
+#: app/recovery/lineage.py:82
+msgid "Está en el menú principal del recovery. La primera opción, Reboot system now, está seleccionada."
+msgstr ""
+
+#: app/recovery/lineage.py:83
+msgid "Ahora está seleccionada la opción Advanced."
+msgstr ""
+
+#: app/recovery/lineage.py:84
+#, python-brace-format
+msgid "Pulse {tecla} una vez para entrar en Advanced."
+msgstr ""
+
+#: app/recovery/lineage.py:85
+msgid "Ahora está seleccionada la opción Enable ADB."
+msgstr ""
+
+#: app/recovery/lineage.py:86
+#, python-brace-format
+msgid "Pulse {tecla} una vez para activarlo."
+msgstr ""
+
+#: app/recovery/lineage.py:88
+msgid "La aplicación lo comprobará sola: en cuanto el PC pueda dar órdenes al recovery, se lo dirá."
+msgstr ""
+
+#: app/recovery/lineage.py:90
+msgid "Si en un minuto no se detecta, puede que haya entrado en otra opción. Pulse Volumen arriba hasta llegar arriba del todo y Encendido para volver; la aplicación le ofrecerá repetir la guía."
+msgstr ""
+
+#: app/recovery/lineage.py:99
+msgid "Formatear los datos (borra todo el teléfono)"
+msgstr ""
+
+#: app/recovery/lineage.py:101 app/recovery/lineage.py:120
+msgid "Está en el menú principal del recovery, con la primera opción seleccionada."
+msgstr ""
+
+#: app/recovery/lineage.py:102
+msgid "Ahora está seleccionada la opción Factory reset."
+msgstr ""
+
+#: app/recovery/lineage.py:103 app/recovery/lineage.py:122
+#, python-brace-format
+msgid "Pulse {tecla} una vez para entrar."
+msgstr ""
+
+#: app/recovery/lineage.py:104
+#, python-brace-format
+msgid "Ahora está seleccionada la primera opción, Format data/factory reset. Pulse {tecla} una vez."
+msgstr ""
+
+#: app/recovery/lineage.py:105
+#, python-brace-format
+msgid "Aparece una confirmación con la opción Cancel seleccionada. {pulsar} Ahora está seleccionada Format data."
+msgstr ""
+
+#: app/recovery/lineage.py:106
+#, python-brace-format
+msgid "Pulse {tecla} una vez para confirmar el formato. Tarda unos segundos y después el recovery vuelve a su menú principal."
+msgstr ""
+
+#: app/recovery/lineage.py:108
+msgid "Si activó ADB en el recovery, la aplicación leerá el registro del recovery para comprobar que el formato terminó bien. Si no, tendrá que confirmarlo usted."
+msgstr ""
+
+#: app/recovery/lineage.py:118
+msgid "Poner el recovery a esperar un paquete desde el PC (Apply from ADB)"
+msgstr ""
+
+#: app/recovery/lineage.py:121
+msgid "Ahora está seleccionada la opción Apply update."
+msgstr ""
+
+#: app/recovery/lineage.py:123
+#, python-brace-format
+msgid "Ahora está seleccionada la primera opción, Apply from ADB. Pulse {tecla} una vez."
+msgstr ""
+
+#: app/recovery/lineage.py:125
+msgid "La aplicación lo detecta sola por USB: el teléfono pasa al modo sideload."
+msgstr ""
+
+#: app/recovery/lineage.py:135
+msgid "Responder «Yes» en el teléfono"
+msgstr ""
+
+#: app/recovery/lineage.py:137 app/recovery/lineage.py:152
+#, python-brace-format
+msgid "El teléfono muestra ahora esta pregunta: {pregunta}"
+msgstr ""
+
+#: app/recovery/lineage.py:138
+#, python-brace-format
+msgid "La respuesta seleccionada es No. {pulsar} Ahora está seleccionada Yes."
+msgstr ""
+
+#: app/recovery/lineage.py:139
+#, python-brace-format
+msgid "Pulse {tecla} una vez para confirmar."
+msgstr ""
+
+#: app/recovery/lineage.py:141
+msgid "La aplicación sigue con la instalación en cuanto el teléfono responde."
+msgstr ""
+
+#: app/recovery/lineage.py:142 app/recovery/lineage.py:156
+msgid "Código fuente de Lineage Recovery 22.2 (install/install.cpp)"
+msgstr ""
+
+#: app/recovery/lineage.py:150
+msgid "Responder «No» en el teléfono"
+msgstr ""
+
+#: app/recovery/lineage.py:153
+#, python-brace-format
+msgid "La respuesta seleccionada ya es No. Pulse {tecla} una vez."
+msgstr ""
+
+#: app/recovery/lineage.py:155
+msgid "La aplicación sigue en cuanto termina la transferencia."
+msgstr ""
+
+#: app/recovery/lineage.py:164
+msgid "Arrancar Android por primera vez"
+msgstr ""
+
+#: app/recovery/lineage.py:166
+msgid "Está en el menú principal del recovery. La primera opción, Reboot system now, ya está seleccionada."
+msgstr ""
+
+#: app/recovery/lineage.py:169
+msgid "El primer arranque puede tardar hasta 15 minutos. La aplicación le avisará cuando Android responda."
+msgstr ""
+
+#: app/recovery/twrp.py:110
+#, python-brace-format
+msgid "TWRP informa de un fallo al instalar: «{linea}»."
+msgstr ""
+
+#: app/recovery/twrp.py:112
+msgid " (después TWRP se reinició solo, sin afectar a la instalación)"
+msgstr ""
+
+#: app/recovery/twrp.py:113
+#, python-brace-format
+msgid "TWRP confirma la instalación: terminó con éxito{aviso}."
+msgstr ""
+
+#: app/recovery/twrp.py:114
+msgid "El registro de TWRP no confirma ni el éxito ni el fallo de la instalación."
+msgstr ""
+
+#: app/recovery/twrp.py:123
+#, python-brace-format
+msgid "Código real devuelto por TWRP: {codigo}"
+msgstr ""
+
+#: app/recovery/twrp.py:125
+msgid "TWRP estaba ocupado con otra operación."
+msgstr ""
+
+#: app/recovery/twrp.py:132
+msgid "El registro de TWRP contiene errores."
+msgstr ""
+
+#: app/recovery/twrp.py:134
+msgid "TWRP no escribió nada nuevo en su registro: no se puede confirmar el resultado."
+msgstr ""
+
+#: app/recovery/twrp.py:135
+msgid "Registro sin errores (TWRP no devuelve un código fiable; se comprueba también el estado)."
+msgstr ""
+
+#: app/recovery/twrp.py:162
+msgid "TWRP no respondió a tiempo: su servicio de órdenes no está listo."
+msgstr ""
+
+#: app/recovery/twrp.py:165
+msgid "El recovery no tiene el cliente twrp."
+msgstr ""
+
+#: app/recovery/twrp.py:183
+msgid "La orden no terminó a tiempo: resultado desconocido."
+msgstr ""
+
+#: app/services/actualizador.py:345
+msgid "La aplicación no tiene configurada ninguna clave de verificación; por seguridad no se aceptan actualizaciones."
+msgstr ""
+
+#: app/services/actualizador.py:351
+msgid "La información de la versión nueva no está firmada; no se instalará."
+msgstr ""
+
+#: app/services/actualizador.py:355
+msgid "La firma de la versión nueva está dañada; no se instalará."
+msgstr ""
+
+#: app/services/actualizador.py:362
+msgid "Falta el componente que verifica las firmas; no se puede actualizar de forma segura."
+msgstr ""
+
+#: app/services/actualizador.py:378
+msgid "La firma de la versión nueva no es válida; no se instalará."
+msgstr ""
+
+#: app/services/actualizador.py:460
+msgid "Dirección de actualización no segura: solo se admite https."
+msgstr ""
+
+#: app/services/actualizador.py:476
+msgid "No se pudo conectar con el servidor de actualizaciones. Compruebe la conexión a Internet."
+msgstr ""
+
+#: app/services/actualizador.py:491
+#, python-format
+msgid "El servidor de actualizaciones respondió con el error %s."
+msgstr ""
+
+#: app/services/actualizador.py:493
+msgid "El servidor de actualizaciones no respondió a tiempo."
+msgstr ""
+
+#: app/services/actualizador.py:495
+msgid "La información de versión del servidor es demasiado grande; se ignora."
+msgstr ""
+
+#: app/services/actualizador.py:499 app/services/actualizador.py:501
+msgid "La información de versión del servidor está dañada."
+msgstr ""
+
+#: app/services/actualizador.py:513
+msgid "La versión publicada es de otra aplicación; se ignora."
+msgstr ""
+
+#: app/services/actualizador.py:517
+msgid "El servidor publica una versión con formato no válido."
+msgstr ""
+
+#: app/services/actualizador.py:519
+msgid "El nombre del paquete publicado no es válido."
+msgstr ""
+
+#: app/services/actualizador.py:521
+msgid "El paquete publicado no trae una huella SHA-256 válida."
+msgstr ""
+
+#: app/services/actualizador.py:523
+msgid "El tamaño del paquete publicado no es válido."
+msgstr ""
+
+#: app/services/actualizador.py:562
+#, python-format
+msgid "El servidor ofrece la versión %(nueva)s, anterior a la %(confirmada)s que ya se instaló en este equipo. Por seguridad se rechaza."
+msgstr ""
+
+#: app/services/actualizador.py:634
+#, python-format
+msgid "El servidor respondió con el error %s al descargar la actualización."
+msgstr ""
+
+#: app/services/actualizador.py:650
+msgid "Descarga cancelada. Podrá continuarla más tarde."
+msgstr ""
+
+#: app/services/actualizador.py:656 app/services/actualizador.py:670
+msgid "La descarga se interrumpió. Vuelva a intentarlo: continuará donde se quedó."
+msgstr ""
+
+#: app/services/actualizador.py:665
+msgid "El paquete descargado es mayor de lo anunciado; se descarta por seguridad."
+msgstr ""
+
+#: app/services/actualizador.py:680
+msgid "El paquete descargado no tiene el tamaño anunciado; no se instalará."
+msgstr ""
+
+#: app/services/actualizador.py:685
+msgid "El paquete descargado no supera la verificación de integridad; no se instalará."
+msgstr ""
+
+#: app/services/actualizador.py:697
+msgid "El paquete contiene un nombre de archivo no válido."
+msgstr ""
+
+#: app/services/actualizador.py:700
+#, python-format
+msgid "El paquete contiene una ruta absoluta (%s); se rechaza."
+msgstr ""
+
+#: app/services/actualizador.py:704 app/services/actualizador.py:769
+#, python-format
+msgid "El paquete intenta escribir fuera de su carpeta (%s); se rechaza."
+msgstr ""
+
+#: app/services/actualizador.py:706
+#, python-format
+msgid "El paquete contiene un nombre no válido en Windows (%s)."
+msgstr ""
+
+#: app/services/actualizador.py:708
+#, python-format
+msgid "El paquete contiene un nombre reservado de Windows (%s)."
+msgstr ""
+
+#: app/services/actualizador.py:730
+msgid "El paquete contiene demasiados archivos; se rechaza."
+msgstr ""
+
+#: app/services/actualizador.py:737
+#, python-format
+msgid "El paquete contiene enlaces simbólicos (%s); se rechaza."
+msgstr ""
+
+#: app/services/actualizador.py:739
+msgid "El paquete contiene archivos cifrados; se rechaza."
+msgstr ""
+
+#: app/services/actualizador.py:744
+#, python-format
+msgid "El paquete repite el archivo %s; se rechaza."
+msgstr ""
+
+#: app/services/actualizador.py:749 app/services/actualizador.py:776
+msgid "El paquete ocupa demasiado al descomprimirse; se rechaza."
+msgstr ""
+
+#: app/services/actualizador.py:781
+msgid "El paquete descargado está dañado."
+msgstr ""
+
+#: app/services/actualizador.py:787
+#, python-format
+msgid "El paquete no parece una versión de %s; no se instalará."
+msgstr ""
+
+#: app/services/actualizador.py:1093
+msgid "La aplicación está en la raíz de una unidad; no se actualiza automáticamente."
+msgstr ""
+
+#: app/services/actualizador.py:1096
+#, python-format
+msgid "No se encuentra %s en la carpeta de la aplicación; no se puede actualizar."
+msgstr ""
+
+#: app/services/actualizador.py:1182
+msgid "Esta copia se ejecuta desde el código fuente: no se sustituye automáticamente."
+msgstr ""
+
+#: app/services/actualizador.py:1187
+msgid "No hay espacio libre suficiente en el disco para actualizar."
+msgstr ""
+
+#: app/services/actualizador.py:1286
+#, python-format
+msgid "La versión %(nueva)s no arrancó correctamente y se ha vuelto a la versión %(actual)s. Sus datos no se han tocado. Los detalles están en data/logs/actualizacion.log."
+msgstr ""
+
+#: app/services/actualizador.py:1293
+#, python-format
+msgid "La actualización a la versión %s no se aplicó porque la aplicación no llegó a cerrarse. Puede volver a intentarlo desde el menú Ayuda."
+msgstr ""
+
+#: app/services/actualizador.py:1299
+#, python-format
+msgid "La actualización a la versión %s no se aplicó y la instalación no se ha tocado. Los detalles están en data/logs/actualizacion.log."
+msgstr ""
+
+#: app/services/actualizador.py:1304
+#, python-format
+msgid "La actualización a la versión %s tuvo un problema. Consulte data/logs/actualizacion.log."
+msgstr ""
+
+#: app/services/controlador.py:147
+#, python-brace-format
+msgid ""
+"El servidor de adb no ha podido arrancar: {detalle}\n"
+"\n"
+"Si tiene abierto otro programa que use adb (Android Studio, otro instalador), ciérrelo y pulse F5."
+msgstr ""
+
+#: app/services/controlador.py:148
+msgid "sin detalles"
+msgstr ""
+
+#: app/services/controlador.py:165
+msgid "DIAGNÓSTICO (solo lectura: no se ha escrito nada en ningún teléfono)"
+msgstr ""
+
+#: app/services/controlador.py:166
+#, python-brace-format
+msgid "Windows: {v} ({arq})"
+msgstr ""
+
+#: app/services/controlador.py:168
+msgid "MODO SIMULACIÓN ACTIVO: los datos son de un teléfono simulado."
+msgstr ""
+
+#: app/services/controlador.py:171
+#, python-brace-format
+msgid "adb: {v}"
+msgstr ""
+
+#: app/services/controlador.py:172
+#, python-brace-format
+msgid "fastboot: {v}"
+msgstr ""
+
+#: app/services/controlador.py:174
+msgid "No hay Platform-Tools: use Herramientas, Descargar o actualizar adb y fastboot."
+msgstr ""
+
+#: app/services/controlador.py:175
+#, python-brace-format
+msgid "Clave ADB propia de la aplicación: {v}"
+msgstr ""
+
+#: app/services/controlador.py:177
+msgid "Interfaces USB de teléfonos vistas por Windows:"
+msgstr ""
+
+#: app/services/controlador.py:182
+msgid "- Ninguna. Compruebe el cable (de datos, no solo de carga) y el puerto USB."
+msgstr ""
+
+#: app/services/controlador.py:184 app/ui/ventana_principal.py:325
+#, python-brace-format
+msgid "Teléfonos detectados: {n}"
+msgstr ""
+
+#: app/services/controlador.py:191
+#, python-brace-format
+msgid "Serial: {s}"
+msgstr ""
+
+#: app/services/controlador.py:191 app/ui/panel_recovery.py:107
+#, python-brace-format
+msgid "Modo: {m}"
+msgstr ""
+
+#: app/services/controlador.py:193
+#, python-brace-format
+msgid "Conexión: {t}. Solo se aceptan teléfonos conectados por cable USB para instalar."
+msgstr ""
+
+#: app/services/controlador.py:195
+#, python-brace-format
+msgid "Android: {v}, parche {p}"
+msgstr ""
+
+#: app/services/controlador.py:197
+#, python-brace-format
+msgid "Compilación: {v}"
+msgstr ""
+
+#: app/services/controlador.py:199
+#, python-brace-format
+msgid "Banda base: {v}"
+msgstr ""
+
+#: app/services/controlador.py:201
+#, python-brace-format
+msgid "Bootloader desbloqueado: {v}"
+msgstr ""
+
+#: app/services/controlador.py:203
+#, python-brace-format
+msgid "Ranura activa: {v}"
+msgstr ""
+
+#: app/services/controlador.py:205
+#, python-brace-format
+msgid "Batería: {v} %"
+msgstr ""
+
+#: app/services/controlador.py:207
+#, python-brace-format
+msgid "Recovery: {v}"
+msgstr ""
+
+#: app/services/controlador.py:211
+msgid "Compatibilidad: no hay ningún perfil para este teléfono en el catálogo."
+msgstr ""
+
+#: app/services/controlador.py:215
+#, python-brace-format
+msgid "Perfil: {nombre} ({estado})."
+msgstr ""
+
+#: app/services/controlador.py:216
+#, python-brace-format
+msgid "Identidad: {m}"
+msgstr ""
+
+#: app/services/controlador.py:217
+#, python-brace-format
+msgid "Instalación: {m}"
+msgstr ""
+
+#: app/services/controlador.py:217
+#, python-brace-format
+msgid "no compatible: {m}"
+msgstr ""
+
+#: app/services/controlador.py:219
+#, python-brace-format
+msgid "Requisito de firmware: Android {v} del fabricante."
+msgstr ""
+
+#: app/services/controlador.py:228
+msgid "sin perfil"
+msgstr ""
+
+#: app/services/controlador.py:228
+msgid "sin identificar"
+msgstr ""
+
+#: app/services/controlador.py:232
+msgid "no coincide"
+msgstr ""
+
+#: app/services/controlador.py:234
+msgid "no compatible"
+msgstr ""
+
+#: app/services/controlador.py:235
+msgid "revisado"
+msgstr ""
+
+#: app/services/controlador.py:235
+msgid "documentado"
+msgstr ""
+
+#: app/services/controlador.py:280 app/services/controlador.py:282
+#, python-brace-format
+msgid "Descargando {n}"
+msgstr ""
+
+#: app/services/controlador.py:284
+#, python-brace-format
+msgid "Comprobando la integridad de {n}"
+msgstr ""
+
+#: app/services/controlador.py:290
+#, python-brace-format
+msgid "Imagen extraída del ZIP: {n}"
+msgstr ""
+
+#: app/services/controlador.py:307
+msgid "No hay clave ADB propia para autorizar el PC. Compruebe las herramientas."
+msgstr ""
+
+#: app/services/controlador.py:311
+msgid "Paquete «Primer arranque accesible» generado."
+msgstr ""
+
+#: app/services/controlador.py:327
+msgid "Reiniciando el teléfono al modo fastboot..."
+msgstr ""
+
+#: app/services/controlador.py:334
+msgid "El teléfono no está en modo fastboot. Apáguelo y enciéndalo con la combinación del bootloader, y vuelva a pulsar el botón."
+msgstr ""
+
+#: app/services/controlador.py:335
+msgid "Leyendo los datos de desbloqueo..."
+msgstr ""
+
+#: app/services/controlador.py:364
+#, python-brace-format
+msgid "Copiando {c}..."
+msgstr ""
+
+#: app/services/controlador.py:366
+#, python-brace-format
+msgid "{c}: {r}"
+msgstr ""
+
+#: app/services/controlador.py:366
+msgid "copiada"
+msgstr ""
+
+#: app/services/controlador.py:366
+msgid "no se pudo copiar (puede que no exista)"
+msgstr ""
+
+#: app/services/gestor.py:93
+msgid "ya está instalada"
+msgstr ""
+
+#: app/services/gestor.py:94
+msgid "el APK está dañado o no es válido"
+msgstr ""
+
+#: app/services/gestor.py:95
+msgid "no hay espacio suficiente en el teléfono"
+msgstr ""
+
+#: app/services/gestor.py:96
+msgid "la app instalada tiene otra firma: hay que desinstalarla antes (se pierden sus datos)"
+msgstr ""
+
+#: app/services/gestor.py:97
+msgid "es una versión más antigua que la instalada"
+msgstr ""
+
+#: app/services/gestor.py:98
+msgid "necesita un Android más moderno que el del teléfono"
+msgstr ""
+
+#: app/services/gestor.py:99 app/services/gestor.py:100
+msgid "no es para el procesador de este teléfono"
+msgstr ""
+
+#: app/services/gestor.py:101
+msgid "faltan partes del APK dividido"
+msgstr ""
+
+#: app/services/gestor.py:102
+msgid "falta una biblioteca compartida que la app necesita"
+msgstr ""
+
+#: app/services/gestor.py:103
+msgid "otra app ya define el mismo permiso"
+msgstr ""
+
+#: app/services/gestor.py:104
+msgid "otra app usa el mismo proveedor de contenido"
+msgstr ""
+
+#: app/services/gestor.py:105
+msgid "es una app de pruebas"
+msgstr ""
+
+#: app/services/gestor.py:106
+msgid "el teléfono bloquea la instalación por USB (en Xiaomi, active «Instalar vía USB» en Opciones para desarrolladores)"
+msgstr ""
+
+#: app/services/gestor.py:107
+msgid "se canceló en el teléfono"
+msgstr ""
+
+#: app/services/gestor.py:108
+msgid "Play Protect la ha rechazado"
+msgstr ""
+
+#: app/services/gestor.py:109
+msgid "la app es demasiado antigua para este Android"
+msgstr ""
+
+#: app/services/gestor.py:110
+msgid "el APK no está firmado"
+msgstr ""
+
+#: app/services/gestor.py:111
+msgid "el APK está mal empaquetado"
+msgstr ""
+
+#: app/services/gestor.py:133
+msgid "Sistema"
+msgstr ""
+
+#: app/services/gestor.py:133
+msgid "Usuario"
+msgstr ""
+
+#: app/services/gestor.py:138
+msgid "Quitada (se puede restaurar)"
+msgstr ""
+
+#: app/services/gestor.py:140
+msgid "Desactivada"
+msgstr ""
+
+#: app/services/gestor.py:141
+msgid "Activa"
+msgstr ""
+
+#: app/services/gestor.py:145
+#, python-brace-format
+msgid "Paquete: {p}"
+msgstr ""
+
+#: app/services/gestor.py:146
+#, python-brace-format
+msgid "Tipo: {t}"
+msgstr ""
+
+#: app/services/gestor.py:147 app/ui/dialogo_instalacion.py:299
+#, python-brace-format
+msgid "Estado: {e}"
+msgstr ""
+
+#: app/services/gestor.py:148
+#, python-brace-format
+msgid "Versión (código): {v}"
+msgstr ""
+
+#: app/services/gestor.py:149
+#, python-brace-format
+msgid "Instalada por: {i}"
+msgstr ""
+
+#: app/services/gestor.py:149
+msgid "desconocido o de fábrica"
+msgstr ""
+
+#: app/services/gestor.py:150
+#, python-brace-format
+msgid "APK: {r}"
+msgstr ""
+
+#: app/services/gestor.py:153
+msgid "PROTEGIDA: es necesaria para que el teléfono funcione o siga siendo accesible; no se puede quitar ni desactivar desde aquí."
+msgstr ""
+
+#: app/services/gestor.py:194
+msgid "error desconocido"
+msgstr ""
+
+#: app/services/gestor.py:216
+#, python-brace-format
+msgid "El paquete contiene una ruta peligrosa: {r}"
+msgstr ""
+
+#: app/services/gestor.py:256
+#, python-brace-format
+msgid "Formato no admitido: {e}. Use .apk, .apks, .xapk o .apkm."
+msgstr ""
+
+#: app/services/gestor.py:283
+msgid "El paquete no contiene ningún APK."
+msgstr ""
+
+#: app/services/gestor.py:307
+msgid "Carpeta"
+msgstr ""
+
+#: app/services/gestor.py:307
+msgid "Archivo"
+msgstr ""
+
+#: app/services/gestor.py:307
+msgid "Enlace"
+msgstr ""
+
+#: app/services/gestor.py:307
+msgid "Otro"
+msgstr ""
+
+#: app/services/gestor.py:364
+#, python-brace-format
+msgid "Nombre no válido: {n}"
+msgstr ""
+
+#: app/services/gestor.py:430 app/ui/gestor_telefono.py:207
+#, python-brace-format
+msgid "{p} está protegida: el teléfono dejaría de funcionar bien o de ser accesible sin ella."
+msgstr ""
+
+#: app/services/gestor.py:436
+msgid "el teléfono no respondió"
+msgstr ""
+
+#: app/services/gestor.py:443
+msgid "Quitada para su usuario: el APK sigue en el sistema y se puede restaurar."
+msgstr ""
+
+#: app/services/gestor.py:445
+msgid "Desinstalada."
+msgstr ""
+
+#: app/services/gestor.py:449
+msgid "Restaurada."
+msgstr ""
+
+#: app/services/gestor.py:454
+msgid "Desactivada."
+msgstr ""
+
+#: app/services/gestor.py:458
+msgid "Activada."
+msgstr ""
+
+#: app/services/gestor.py:463
+msgid "Detenida."
+msgstr ""
+
+#: app/services/gestor.py:464
+msgid "no se pudo detener"
+msgstr ""
+
+#: app/services/gestor.py:468
+msgid "Datos borrados."
+msgstr ""
+
+#: app/services/gestor.py:472
+msgid "Borrar solo la caché necesita Android 13 o posterior."
+msgstr ""
+
+#: app/services/gestor.py:473
+msgid "Caché borrada."
+msgstr ""
+
+#: app/services/gestor.py:479
+msgid "Esta app no tiene pantalla de inicio que abrir."
+msgstr ""
+
+#: app/services/gestor.py:481
+msgid "Abierta en el teléfono."
+msgstr ""
+
+#: app/services/gestor.py:486
+#, python-brace-format
+msgid "No se encontró el APK de {p}."
+msgstr ""
+
+#: app/services/gestor.py:504
+#, python-brace-format
+msgid "Instalando {n} ({k} APK)..."
+msgstr ""
+
+#: app/services/gestor.py:512
+#, python-brace-format
+msgid "{n} instalada."
+msgstr ""
+
+#: app/services/gestor.py:524
+msgid "No se puede abrir la carpeta."
+msgstr ""
+
+#: app/services/gestor.py:531
+msgid "No se pudo crear la carpeta."
+msgstr ""
+
+#: app/services/gestor.py:537
+msgid "No se pudo renombrar."
+msgstr ""
+
+#: app/services/gestor.py:542
+msgid "Esa carpeta no se puede borrar desde aquí."
+msgstr ""
+
+#: app/services/gestor.py:545
+msgid "No se pudo borrar."
+msgstr ""
+
+#: app/services/gestor.py:550
+msgid "No se pudo copiar al teléfono."
+msgstr ""
+
+#: app/services/gestor.py:551 app/services/gestor.py:558
+msgid "Copiado."
+msgstr ""
+
+#: app/services/gestor.py:557
+msgid "No se pudo copiar al PC."
+msgstr ""
+
+#: app/services/gestor.py:567
+msgid "No se pudo leer el espacio libre."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:89
+msgid "Botón. Actívelo con la barra espaciadora o Intro."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:91 app/ui/accesibilidad/casillas.py:130
+msgid "Lista de casillas. Muévase con las flechas y marque o desmarque con la barra espaciadora."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:93
+msgid "Casilla de verificación. Márquela o desmárquela con la barra espaciadora."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:95
+msgid "Botón de opción. Elija entre las opciones del grupo con las flechas."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:97
+msgid "Campo numérico. Escriba un número o cámbielo con las flechas arriba y abajo."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:99
+msgid "Lista desplegable. Ábrala con Alt+flecha abajo y elija con las flechas."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:102
+msgid "Texto de solo lectura. Recórralo con las flechas y cópielo si lo necesita."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:103
+msgid "Campo de texto. Escriba aquí el valor."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:105 app/ui/accesibilidad/lista.py:104
+msgid "Lista. Arriba y abajo cambian de elemento; izquierda y derecha recorren las columnas; Control más un número lee esa columna; Intro abre el elemento."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:110
+msgid "Lista de opciones. Elija con las flechas."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:112
+msgid "Árbol. Muévase con las flechas; derecha despliega una rama e izquierda la pliega."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:114
+msgid "Selector de ruta. Escriba la ruta o use el botón Seleccionar."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:116
+msgid "Selector de fecha. Cambie día, mes y año con las flechas."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:118
+msgid "Selector de hora. Cambie horas y minutos con las flechas."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:120
+msgid "Control deslizante. Cambie el valor con las flechas; Re Pág y Av Pág dan saltos mayores."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:122
+msgid "Barra de progreso. Indica cuánto se ha completado."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:124
+msgid "Pestañas. Cambie de pestaña con Control+Tab o con las flechas."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:162
+msgid "No hay ningún control con el foco."
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:164
+msgid "Este control"
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:167
+#, python-brace-format
+msgid "{nombre}. {ayuda}"
+msgstr ""
+
+#: app/ui/accesibilidad/ayuda.py:169
+#, python-brace-format
+msgid "{nombre}. No hay ayuda para este control."
+msgstr ""
+
+#: app/ui/accesibilidad/casillas.py:132
+msgid "Control+A marca todas; Control+Mayúsculas+A las desmarca."
+msgstr ""
+
+#: app/ui/accesibilidad/casillas.py:165 app/ui/accesibilidad/lista.py:413
+msgid "Todas marcadas"
+msgstr ""
+
+#: app/ui/accesibilidad/casillas.py:165 app/ui/accesibilidad/lista.py:413
+msgid "Todas desmarcadas"
+msgstr ""
+
+#: app/ui/accesibilidad/composicion.py:85 app/ui/accesibilidad/lista.py:393
+#, python-brace-format
+msgid "Fila {numero}"
+msgstr ""
+
+#: app/ui/accesibilidad/composicion.py:91
+msgid "Contenido no disponible"
+msgstr ""
+
+#: app/ui/accesibilidad/composicion.py:93 app/ui/accesibilidad/composicion.py:94
+msgid "Sin datos"
+msgstr ""
+
+#: app/ui/accesibilidad/composicion.py:99
+msgid "marcada"
+msgstr ""
+
+#: app/ui/accesibilidad/composicion.py:99
+msgid "no marcada"
+msgstr ""
+
+#: app/ui/accesibilidad/composicion.py:100
+msgid "Elemento"
+msgstr ""
+
+#: app/ui/accesibilidad/controles.py:71
+#, python-brace-format
+msgid "{valor} de {maximo}"
+msgstr ""
+
+#: app/ui/accesibilidad/controles.py:73
+#, python-brace-format
+msgid "{valor} de {maximo} {unidad}"
+msgstr ""
+
+#: app/ui/accesibilidad/dialogos.py:151
+msgid "&Mensaje:"
+msgstr ""
+
+#: app/ui/accesibilidad/dialogos.py:156
+msgid "Texto del mensaje. Recórralo con las flechas; puede copiarlo."
+msgstr ""
+
+#: app/ui/accesibilidad/dialogos.py:169
+msgid "Cancelar"
+msgstr ""
+
+#: app/ui/accesibilidad/dialogos.py:169
+msgid "Cerrar"
+msgstr ""
+
+#: app/ui/accesibilidad/dialogos.py:189 app/ui/accesibilidad/dialogos.py:197
+msgid "Mensaje"
+msgstr ""
+
+#: app/ui/accesibilidad/dialogos.py:249
+msgid "Información"
+msgstr ""
+
+#: app/ui/accesibilidad/dialogos.py:254 app/ui/dialogo_texto.py:56 app/ui/ventana_principal.py:409
+msgid "Error"
+msgstr ""
+
+#: app/ui/accesibilidad/dialogos.py:267 app/ui/asistente.py:532
+msgid "Confirmación"
+msgstr ""
+
+#: app/ui/accesibilidad/dialogos.py:342 app/ui/accesibilidad/dialogos.py:344
+msgid "&Sí"
+msgstr ""
+
+#: app/ui/accesibilidad/dialogos.py:342 app/ui/accesibilidad/dialogos.py:344
+msgid "&No"
+msgstr ""
+
+#: app/ui/accesibilidad/dialogos.py:342 app/ui/accesibilidad/dialogos.py:346 app/ui/asistente.py:604 app/ui/dialogo_actualizacion.py:246 app/ui/dialogo_tarea.py:78 app/ui/visor_ayuda.py:229
+msgid "&Cancelar"
+msgstr ""
+
+#: app/ui/accesibilidad/dialogos.py:346 app/ui/accesibilidad/dialogos.py:348 app/ui/dialogo_actualizacion.py:64 app/ui/dialogo_error.py:69 app/ui/dialogo_texto.py:47 app/ui/visor_ayuda.py:204 app/ui/visor_ayuda.py:228 main.py:92
+msgid "&Aceptar"
+msgstr ""
+
+#: app/ui/accesibilidad/lista.py:321 app/ui/accesibilidad/lista.py:363
+msgid "Lista vacía"
+msgstr ""
+
+#: app/ui/accesibilidad/lista.py:363
+msgid "Ningún elemento seleccionado"
+msgstr ""
+
+#: app/ui/accesibilidad/lista.py:368
+#, python-brace-format
+msgid "No existe la columna {numero}"
+msgstr ""
+
+#: app/ui/accesibilidad/nombres.py:159
+msgid "&Seleccionar..."
+msgstr ""
+
+#: app/ui/accesibilidad/nombres.py:182
+msgid "E&xaminar..."
+msgstr ""
+
+#: app/ui/accesibilidad/nombres.py:183
+msgid "Abre un cuadro para elegir la carpeta."
+msgstr ""
+
+#: app/ui/accesibilidad/nombres.py:183
+msgid "Abre un cuadro para elegir el archivo."
+msgstr ""
+
+#: app/ui/accesibilidad/progreso.py:39 app/ui/dialogo_tarea.py:74
+msgid "Progreso"
+msgstr ""
+
+#: app/ui/accesibilidad/progreso.py:46
+msgid "E&stado:"
+msgstr ""
+
+#: app/ui/accesibilidad/progreso.py:47 app/ui/dialogo_actualizacion.py:166 app/ui/dialogo_instalacion.py:77 app/ui/dialogos_catalogo.py:92 app/ui/dialogos_catalogo.py:93 app/ui/gestor_telefono.py:90
+msgid "Estado"
+msgstr ""
+
+#: app/ui/accesibilidad/progreso.py:89
+#, python-brace-format
+msgid "{porcentaje} por ciento"
+msgstr ""
+
+#: app/ui/accesibilidad/progreso.py:96
+msgid "Terminado"
+msgstr ""
+
+#: app/ui/acerca_de.py:31
+#, python-brace-format
+msgid "Autor: {autor}"
+msgstr ""
+
+#: app/ui/acerca_de.py:32
+#, python-brace-format
+msgid "Copyright (C) {anio} {autor}"
+msgstr ""
+
+#: app/ui/acerca_de.py:33
+#, python-brace-format
+msgid "Licencia: {licencia}"
+msgstr ""
+
+#: app/ui/acerca_de.py:34
+#, python-brace-format
+msgid "Proyecto y actualizaciones: {url}"
+msgstr ""
+
+#: app/ui/acerca_de.py:36
+msgid "Instalador de ROMs Android pensado para personas ciegas: identifica el teléfono, busca en las fuentes oficiales las ROMs, recoveries y paquetes de Google compatibles, comprueba la integridad de cada archivo, le guía con instrucciones habladas en cada pulsación de botón, maneja el recovery desde el PC y deja Android hablando en español desde el primer arranque."
+msgstr ""
+
+#: app/ui/acerca_de.py:43
+msgid "Aviso: instalar una ROM borra el teléfono y puede dejarlo inservible si algo falla. La aplicación comprueba cada paso y se detiene ante cualquier duda, pero se usa bajo su responsabilidad y sin garantía."
+msgstr ""
+
+#: app/ui/acerca_de.py:48
+#, python-brace-format
+msgid "Versión de Python: {version} ({bits})"
+msgstr ""
+
+#: app/ui/acerca_de.py:49
+#, python-brace-format
+msgid "Versión de wxPython: {version}"
+msgstr ""
+
+#: app/ui/acerca_de.py:50
+#, python-brace-format
+msgid "Sistema: {sistema}"
+msgstr ""
+
+#: app/ui/acerca_de.py:51
+#, python-brace-format
+msgid "Versión compilada: {valor}"
+msgstr ""
+
+#: app/ui/acerca_de.py:52
+#, python-brace-format
+msgid "Carpeta de datos: {ruta}"
+msgstr ""
+
+#: app/ui/acerca_de.py:53
+#, python-brace-format
+msgid "Ejecutable: {ruta}"
+msgstr ""
+
+#: app/ui/acerca_de.py:62
+#, python-brace-format
+msgid "Acerca de {nombre}"
+msgstr ""
+
+#: app/ui/acerca_de.py:63
+msgid "&Información:"
+msgstr ""
+
+#: app/ui/asistente.py:46
+msgid "Español (España)"
+msgstr ""
+
+#: app/ui/asistente.py:47
+msgid "Español (Latinoamérica)"
+msgstr ""
+
+#: app/ui/asistente.py:48
+msgid "Catalán"
+msgstr ""
+
+#: app/ui/asistente.py:49
+msgid "Gallego"
+msgstr ""
+
+#: app/ui/asistente.py:50
+msgid "Euskera"
+msgstr ""
+
+#: app/ui/asistente.py:51
+msgid "Inglés (Estados Unidos)"
+msgstr ""
+
+#: app/ui/asistente.py:52
+msgid "Inglés (Reino Unido)"
+msgstr ""
+
+#: app/ui/asistente.py:53
+msgid "Portugués (Portugal)"
+msgstr ""
+
+#: app/ui/asistente.py:54
+msgid "Portugués (Brasil)"
+msgstr ""
+
+#: app/ui/asistente.py:55
+msgid "Francés"
+msgstr ""
+
+#: app/ui/asistente.py:56
+msgid "Italiano"
+msgstr ""
+
+#: app/ui/asistente.py:57
+msgid "Alemán"
+msgstr ""
+
+#: app/ui/asistente.py:64
+msgid "BORRAR"
+msgstr ""
+
+#: app/ui/asistente.py:94
+msgid "Su teléfono"
+msgstr ""
+
+#: app/ui/asistente.py:98
+msgid "&Teléfono y compatibilidad:"
+msgstr ""
+
+#: app/ui/asistente.py:99
+msgid "Teléfono y compatibilidad"
+msgstr ""
+
+#: app/ui/asistente.py:100
+msgid "Código de desbloqueo del &fabricante (solo si su marca lo exige):"
+msgstr ""
+
+#: app/ui/asistente.py:101
+msgid "Código de desbloqueo"
+msgstr ""
+
+#: app/ui/asistente.py:102
+msgid "Motorola, Sony, Lenovo o Fairphone dan un código en su web para desbloquear. Los demás teléfonos no lo necesitan: déjelo vacío."
+msgstr ""
+
+#: app/ui/asistente.py:103
+msgid "Leer los datos para la &web del fabricante (Motorola)"
+msgstr ""
+
+#: app/ui/asistente.py:104
+msgid "Con el teléfono en modo fastboot, lee «fastboot oem get_unlock_data» (solo lectura) y copia el texto, ya unido en una línea, al portapapeles para pegarlo en la web de desbloqueo de Motorola."
+msgstr ""
+
+#: app/ui/asistente.py:106
+msgid "Datos de desbloqueo (copiados al portapapeles):"
+msgstr ""
+
+#: app/ui/asistente.py:107 app/ui/asistente.py:125 app/ui/asistente.py:127
+msgid "Datos de desbloqueo"
+msgstr ""
+
+#: app/ui/asistente.py:127
+msgid "El teléfono no devolvió datos de desbloqueo."
+msgstr ""
+
+#: app/ui/asistente.py:136
+msgid "Datos de desbloqueo copiados al portapapeles. Péguelos en la web de Motorola y escriba aquí el código que le envíen."
+msgstr ""
+
+#: app/ui/asistente.py:154
+msgid "No hay ningún perfil para este teléfono: no se puede instalar. Si el teléfono está en fastboot o sin autorizar, arránquelo en Android con la depuración USB autorizada para identificarlo."
+msgstr ""
+
+#: app/ui/asistente.py:162
+msgid "Solo se instala con el teléfono conectado por cable USB."
+msgstr ""
+
+#: app/ui/asistente.py:170
+msgid "Elegir la ROM"
+msgstr ""
+
+#: app/ui/asistente.py:176
+msgid "&Volver a consultar las fuentes"
+msgstr ""
+
+#: app/ui/asistente.py:192
+msgid "&ROMs disponibles para este teléfono:"
+msgstr ""
+
+#: app/ui/asistente.py:208
+msgid "Elija una ROM de la lista."
+msgstr ""
+
+#: app/ui/asistente.py:224
+msgid "Ruta de instalación y recovery"
+msgstr ""
+
+#: app/ui/asistente.py:227
+msgid "Oficia&l: con el recovery de la propia ROM (recomendada). Unas 25 pulsaciones de botón, todas guiadas por voz y comprobadas por USB."
+msgstr ""
+
+#: app/ui/asistente.py:228
+msgid "A&utomatizada: con TWRP arrancado desde el PC. Casi sin botones, pero su compatibilidad con ROMs modernas no está garantizada."
+msgstr ""
+
+#: app/ui/asistente.py:233
+msgid "&Ruta de instalación"
+msgstr ""
+
+#: app/ui/asistente.py:279
+msgid "Rec&overy:"
+msgstr ""
+
+#: app/ui/asistente.py:287
+msgid "Esta ROM no publica su recovery. Elija la ruta automatizada con TWRP o otra ROM."
+msgstr ""
+
+#: app/ui/asistente.py:288
+msgid "Elija un recovery de la lista."
+msgstr ""
+
+#: app/ui/asistente.py:298
+msgid "Servicios de Google, lector de pantalla y voces"
+msgstr ""
+
+#: app/ui/asistente.py:302
+msgid "Marque con la barra espaciadora los paquetes que quiere instalar. Para que el primer arranque hable, hace falta un lector (TalkBack) y una voz."
+msgstr ""
+
+#: app/ui/asistente.py:303
+msgid "&Paquetes compatibles con la ROM elegida:"
+msgstr ""
+
+#: app/ui/asistente.py:304
+msgid "Paquetes compatibles con la ROM elegida"
+msgstr ""
+
+#: app/ui/asistente.py:305
+msgid "&Qué contiene el paquete:"
+msgstr ""
+
+#: app/ui/asistente.py:306
+msgid "Qué contiene el paquete"
+msgstr ""
+
+#: app/ui/asistente.py:307
+msgid "&Lector y voz con lo marcado:"
+msgstr ""
+
+#: app/ui/asistente.py:308
+msgid "Lector y voz con lo marcado"
+msgstr ""
+
+#: app/ui/asistente.py:326
+msgid " (recomendado)"
+msgstr ""
+
+#: app/ui/asistente.py:341
+#, python-brace-format
+msgid "No se han encontrado paquetes para Android {a}."
+msgstr ""
+
+#: app/ui/asistente.py:359
+#, python-brace-format
+msgid "Lector de pantalla: {v}."
+msgstr ""
+
+#: app/ui/asistente.py:359
+msgid "NO, el primer arranque no hablará"
+msgstr ""
+
+#: app/ui/asistente.py:360
+#, python-brace-format
+msgid "Voz: {v}."
+msgstr ""
+
+#: app/ui/asistente.py:362 app/ui/asistente.py:369
+msgid "Ha marcado más de un paquete de GApps: elija solo uno."
+msgstr ""
+
+#: app/ui/asistente.py:381
+msgid "Primer arranque accesible"
+msgstr ""
+
+#: app/ui/asistente.py:386
+msgid "Instalar el paquete «&Primer arranque accesible» generado por esta aplicación"
+msgstr ""
+
+#: app/ui/asistente.py:388
+msgid "Pone el idioma elegido como idioma del teléfono desde el primer arranque y, si lo marca abajo, autoriza la depuración USB solo para este PC."
+msgstr ""
+
+#: app/ui/asistente.py:389
+msgid "&Idioma del teléfono:"
+msgstr ""
+
+#: app/ui/asistente.py:390
+msgid "Idioma del teléfono"
+msgstr ""
+
+#: app/ui/asistente.py:393
+msgid "Autori&zar la depuración USB solo para este PC en el primer arranque"
+msgstr ""
+
+#: app/ui/asistente.py:396
+msgid "Permite que la aplicación active TalkBack y la voz en cuanto arranque Android, sin tocar la pantalla. Solo este PC queda autorizado; al terminar se le ofrece desactivar la depuración."
+msgstr ""
+
+#: app/ui/asistente.py:398
+msgid "Activar &TalkBack y la voz automáticamente al arrancar"
+msgstr ""
+
+#: app/ui/asistente.py:400
+msgid "Activar ADB dentro del &recovery para comprobar el formato y entrar sola en modo sideload (ruta oficial)"
+msgstr ""
+
+#: app/ui/asistente.py:402
+msgid "Son nueve pulsaciones guiadas al principio que permiten a la aplicación comprobar que el formato terminó bien y ahorrarle pulsaciones después."
+msgstr ""
+
+#: app/ui/asistente.py:435
+msgid "Instalación de GrapheneOS"
+msgstr ""
+
+#: app/ui/asistente.py:439
+msgid "&Explicación:"
+msgstr ""
+
+#: app/ui/asistente.py:443
+msgid ""
+"GrapheneOS se instala entero desde el PC con fastboot, siguiendo la secuencia del zip oficial firmado para este modelo. No usa recovery ni paquetes de Google, y su firma se comprueba con la clave oficial antes de tocar el teléfono.\n"
+"\n"
+"Lo que tendrá que hacer con los botones:\n"
+"- Si el bootloader está bloqueado: confirmar el desbloqueo (borra todo).\n"
+"- Si marca la casilla de abajo: confirmar el nuevo bloqueo al final (la aplicación le guía por voz).\n"
+"\n"
+"Accesibilidad: GrapheneOS trae TalkBack. En su asistente se activa manteniendo pulsadas las dos teclas de volumen unos segundos, pero la voz es solo en inglés. Para tener voz en español, al terminar active la depuración USB y use Herramientas, Gestor del teléfono, para instalar eSpeak NG o RHVoice."
+msgstr ""
+
+#: app/ui/asistente.py:453
+msgid "Explicación"
+msgstr ""
+
+#: app/ui/asistente.py:455
+msgid "Volver a &bloquear el bootloader al terminar (recomendado por GrapheneOS)"
+msgstr ""
+
+#: app/ui/asistente.py:458
+msgid "Con el bootloader bloqueado, el arranque verificado protege el sistema. Bloquear vuelve a borrar los datos, pero como el teléfono está recién instalado no se pierde nada."
+msgstr ""
+
+#: app/ui/asistente.py:478
+msgid "Copias de seguridad"
+msgstr ""
+
+#: app/ui/asistente.py:482
+msgid "&Lea esto antes de borrar:"
+msgstr ""
+
+#: app/ui/asistente.py:486
+msgid ""
+"La instalación BORRA TODO el teléfono: aplicaciones, fotos, mensajes, cuentas y ajustes.\n"
+"\n"
+"Antes de seguir:\n"
+"- Copie al PC sus fotos y documentos (botón de abajo).\n"
+"- Exporte desde cada aplicación lo que no se guarda en archivos: chats de WhatsApp, autenticadores de dos pasos, contactos y SMS.\n"
+"- Quite las cuentas de Google del teléfono para evitar la protección de restablecimiento (FRP).\n"
+"- Asegúrese de conocer las contraseñas de sus cuentas: las necesitará en el asistente de Android."
+msgstr ""
+
+#: app/ui/asistente.py:494
+msgid "Antes de borrar"
+msgstr ""
+
+#: app/ui/asistente.py:496
+msgid "Copiar &fotos y documentos al PC..."
+msgstr ""
+
+#: app/ui/asistente.py:498
+msgid "&He guardado todo lo que necesito, o acepto perder todos los datos del teléfono"
+msgstr ""
+
+#: app/ui/asistente.py:515
+msgid "Marque la casilla de confirmación de las copias para continuar."
+msgstr ""
+
+#: app/ui/asistente.py:523
+msgid "Plan y confirmación"
+msgstr ""
+
+#: app/ui/asistente.py:527
+msgid "&Plan completo (léalo entero antes de confirmar):"
+msgstr ""
+
+#: app/ui/asistente.py:528
+msgid "Plan completo"
+msgstr ""
+
+#: app/ui/asistente.py:529
+msgid "Acepto instalar opciones sin guía oficial revisada o sin hash publicado, bajo mi &responsabilidad"
+msgstr ""
+
+#: app/ui/asistente.py:531
+#, python-brace-format
+msgid "Para confirmar, escriba la palabra {p} en &mayúsculas:"
+msgstr ""
+
+#: app/ui/asistente.py:546
+#, python-brace-format
+msgid "Nivel de autonomía: {n}."
+msgstr ""
+
+#: app/ui/asistente.py:557
+msgid "El plan tiene bloqueos: léalos al principio del plan y vuelva atrás para cambiar la elección."
+msgstr ""
+
+#: app/ui/asistente.py:559
+#, python-brace-format
+msgid "Escriba {p} en el campo de confirmación."
+msgstr ""
+
+#: app/ui/asistente.py:570
+msgid "Asistente de instalación"
+msgstr ""
+
+#: app/ui/asistente.py:600
+msgid "Pá&gina actual:"
+msgstr ""
+
+#: app/ui/asistente.py:601
+msgid "Página actual"
+msgstr ""
+
+#: app/ui/asistente.py:602
+msgid "< &Anterior"
+msgstr ""
+
+#: app/ui/asistente.py:603 app/ui/asistente.py:648
+msgid "&Siguiente >"
+msgstr ""
+
+#: app/ui/asistente.py:644
+#, python-brace-format
+msgid "Paso {n} de {t}: {titulo}"
+msgstr ""
+
+#: app/ui/asistente.py:646
+#, python-brace-format
+msgid "Asistente de instalación — {t}"
+msgstr ""
+
+#: app/ui/asistente.py:648
+msgid "&Descargar, comprobar e instalar"
+msgstr ""
+
+#: app/ui/asistente.py:698
+msgid "Se descarga y comprueba TODO antes de tocar el teléfono."
+msgstr ""
+
+#: app/ui/asistente.py:703
+msgid "Preparando los archivos"
+msgstr ""
+
+#: app/ui/asistente.py:705
+msgid "Todo descargado y comprobado. Pulse «Cerrar y continuar con la instalación» para empezar los pasos en el teléfono."
+msgstr ""
+
+#: app/ui/asistente.py:706
+msgid "&Cerrar y continuar con la instalación"
+msgstr ""
+
+#: app/ui/asistente.py:710
+msgid "Preparación"
+msgstr ""
+
+#: app/ui/asistente.py:710
+#, python-brace-format
+msgid ""
+"No se puede instalar: {m}\n"
+"\n"
+"No se ha tocado el teléfono."
+msgstr ""
+
+#: app/ui/bandeja.py:56
+msgid "&Mostrar la ventana"
+msgstr ""
+
+#: app/ui/bandeja.py:58 app/ui/ventana_principal.py:67
+msgid "&Salir"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:123
+msgid "Actualización disponible"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:143
+#, python-format
+msgid ", publicada el %s"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:146
+#, python-format
+msgid ""
+"Hay una versión nueva de %(app)s.\n"
+"Versión instalada: %(actual)s.\n"
+"Versión nueva: %(nueva)s%(fecha)s."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:154
+msgid "&Novedades:"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:157
+msgid "El servidor no ha publicado novedades para esta versión."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:161 app/ui/visor_ayuda.py:471
+msgid "Novedades"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:164
+msgid "&Estado:"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:168
+msgid "Progreso de la actualización"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:174
+msgid "&Actualizar ahora"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:175
+msgid "Omitir esta &versión"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:176 app/ui/dialogo_actualizacion.py:326
+msgid "&Más tarde"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:194
+msgid "Esta copia se ejecuta desde el código fuente: actualícela con su sistema de control de versiones."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:222
+msgid "Cancelando la descarga..."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:249
+msgid "Iniciando la descarga..."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:274
+msgid "Se produjo un error inesperado al preparar la actualización. Los detalles están en el registro."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:300
+#, python-format
+msgid "%s..."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:313
+#, python-format
+msgid "Descargando: %(p)d %% (%(h).1f de %(t).1f MB)"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:323
+msgid "&Reintentar"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:339
+msgid "Actualización lista. La aplicación se cerrará y volverá a abrirse sola en unos segundos."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:346
+msgid "No se pudo iniciar la instalación de la actualización. Los detalles están en el registro."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:384
+msgid "Ya se están buscando actualizaciones."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:386
+msgid "Buscando actualizaciones..."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:396
+msgid "Error inesperado al buscar actualizaciones."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:408
+msgid "Buscar actualizaciones"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:412
+#, python-format
+msgid "Ya tiene la versión más reciente (%s)."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:422
+msgid "Buscar &actualizaciones..."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:422
+msgid "Comprueba si hay una versión nueva de la aplicación"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:500
+#, python-format
+msgid "Hay una versión nueva disponible: %s."
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:527
+msgid "Actualización"
+msgstr ""
+
+#: app/ui/dialogo_actualizacion.py:532
+#, python-format
+msgid "Aplicación actualizada a la versión %s."
+msgstr ""
+
+#: app/ui/dialogo_error.py:51 main.py:149
+msgid "Error inesperado"
+msgstr ""
+
+#: app/ui/dialogo_error.py:58
+msgid "&Qué ha pasado:"
+msgstr ""
+
+#: app/ui/dialogo_error.py:61
+msgid "Qué ha pasado"
+msgstr ""
+
+#: app/ui/dialogo_error.py:67
+msgid "&Copiar detalles"
+msgstr ""
+
+#: app/ui/dialogo_error.py:68 app/ui/ventana_principal.py:109
+msgid "Abrir la carpeta de &registros"
+msgstr ""
+
+#: app/ui/dialogo_error.py:70
+msgid "Copia al portapapeles el tipo de error y dónde se produjo, para enviarlo al desarrollador."
+msgstr ""
+
+#: app/ui/dialogo_error.py:71
+msgid "Abre en el Explorador la carpeta con los archivos de registro."
+msgstr ""
+
+#: app/ui/dialogo_error.py:101
+msgid "Detalles copiados al portapapeles."
+msgstr ""
+
+#: app/ui/dialogo_error.py:103
+msgid "No se pudo acceder al portapapeles."
+msgstr ""
+
+#: app/ui/dialogo_error.py:133
+#, python-brace-format
+msgid ""
+"{app} ha encontrado un error inesperado y lo ha guardado en el registro.\n"
+"Puede seguir trabajando; si el problema se repite, envíe al desarrollador el botón «Copiar detalles» o la carpeta de registros.\n"
+"\n"
+"Error: {tipo}: {mensaje}"
+msgstr ""
+
+#: app/ui/dialogo_error.py:159
+#, python-brace-format
+msgid "Se produjeron {n} errores más; están en el registro."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:59
+msgid "Instalación en curso"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:69
+msgid "Progreso del paso"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:70
+msgid "&Instrucciones para usted:"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:71
+msgid "Instrucciones para usted"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:72
+msgid "Aquí aparece lo que tiene que hacer con los botones del teléfono. Ctrl+R lo repite en voz alta."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:73
+msgid "&Ya lo he hecho"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:74
+msgid "&Repetir instrucciones (Ctrl+R)"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:75
+msgid "Ca&ncelar esta espera"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:76
+msgid "&Pasos del plan:"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:77
+msgid "Pasos del plan"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:77
+msgid "N.º"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:77
+msgid "Paso"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:77
+msgid "Evidencia"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:78 app/ui/dialogo_tarea.py:75
+msgid "&Historial:"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:79 app/ui/dialogo_tarea.py:76
+msgid "Historial"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:80
+msgid "&Detener después de este paso"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:81
+msgid "Ver el in&forme"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:82 app/ui/dialogo_tarea.py:139 app/ui/gestor_telefono.py:439
+msgid "&Cerrar"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:108
+msgid "Informe"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:108
+msgid "&Informe de la instalación:"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:122
+msgid "Empieza la instalación. Siga las instrucciones; la aplicación le avisará en cada paso."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:141
+msgid "Instalación completada. Revise el informe final."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:142
+msgid "Instalación detenida. Puede reanudarla desde el menú Instalación, Reanudar."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:143
+msgid "La instalación se ha detenido por un fallo. Lea el historial y el informe."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:144
+msgid "La instalación se ha detenido porque no se pudo confirmar un resultado. No se repite nada automáticamente: use el diagnóstico antes de decidir."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:145
+msgid "El plan tenía bloqueos y no se ha ejecutado nada."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:152
+msgid "¿Quiere desactivar ahora la depuración USB del teléfono? Es más seguro; podrá volver a activarla en las opciones para desarrolladores."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:153
+msgid "Depuración USB"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:157
+msgid "Depuración USB desactivada."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:167
+msgid "La instalación sigue en curso. Use «Detener después de este paso»: no se puede cortar una escritura en el teléfono."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:252
+#, python-brace-format
+msgid "Instalación — paso {n} de {t}: {titulo}"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:270
+msgid "Ahora no tiene que hacer nada en el teléfono. La aplicación trabaja y le avisará."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:278
+msgid "Comprobando en el teléfono..."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:292
+msgid "No hay instalaciones guardadas."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:292 app/ui/dialogo_instalacion.py:295
+msgid "Instalaciones"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:294
+#, python-brace-format
+msgid "{id}: {estado}, paso {n} de {t}"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:295
+msgid "Instalaciones guardadas (la más reciente primero):"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:299
+#, python-brace-format
+msgid "Instalación {id}"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:303
+#, python-brace-format
+msgid "Paso {n}: {titulo} — {estado}. {evidencia}"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:310
+msgid "Para reanudar, vuelva a abrir el asistente con el mismo teléfono: la aplicación descargará solo lo que falte, volverá a identificar el teléfono y empezará desde su estado actual. Los pasos de escritura con resultado desconocido no se repiten automáticamente."
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:317
+msgid "Instalación guardada"
+msgstr ""
+
+#: app/ui/dialogo_instalacion.py:317
+msgid "&Detalle:"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:29
+msgid "Anunciar el arranque por &voz"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:29
+msgid "Dice el nombre de la aplicación al abrirla."
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:30
+msgid "Avisos &hablados de cada paso"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:30
+msgid "Además del lector de pantalla y la barra de estado, la aplicación anuncia los hitos de cada operación."
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:31
+msgid "Anunciar los porcen&tajes cada 10 %"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:31
+msgid "Durante descargas e instalaciones."
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:32
+msgid "Buscar act&ualizaciones de la aplicación al iniciar"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:32
+msgid "Consulta las publicaciones de GitHub al abrir la aplicación."
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:33
+msgid "Proponer activar ADB en el &recovery en el asistente"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:33 app/ui/dialogo_opciones.py:34
+msgid "Valor inicial de esa casilla en el asistente."
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:34
+msgid "Proponer el paquete «Primer arranque accesi&ble»"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:42
+msgid "Opciones"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:47
+msgid "&Idioma de la aplicación (se aplica al reiniciar):"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:49
+msgid "Automático (el de Windows)"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:50
+msgid "Idioma de la aplicación"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:53
+msgid "El español es el idioma principal; el inglés viene incluido. Se aplica al volver a abrir la aplicación."
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:64
+msgid "Buscar teléfonos cada estos &segundos (0 = solo con F5):"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:65
+msgid "Segundos entre búsquedas"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:69
+msgid "&Puerto del servidor de adb (0 = el estándar, 5037):"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:70
+msgid "Puerto del servidor de adb"
+msgstr ""
+
+#: app/ui/dialogo_opciones.py:71
+msgid "Cámbielo solo si otro programa usa su propio adb y se pelean por el teléfono. Se aplica al reiniciar."
+msgstr ""
+
+#: app/ui/dialogo_tarea.py:66
+msgid "Terminado. Pulse «Cerrar y continuar» para seguir."
+msgstr ""
+
+#: app/ui/dialogo_tarea.py:67
+msgid "&Cerrar y continuar"
+msgstr ""
+
+#: app/ui/dialogo_tarea.py:120
+#, python-brace-format
+msgid "{p} por ciento"
+msgstr ""
+
+#: app/ui/dialogo_tarea.py:130
+#, python-brace-format
+msgid "No se pudo completar: {m}"
+msgstr ""
+
+#: app/ui/dialogo_tarea.py:132
+msgid "Cancelado."
+msgstr ""
+
+#: app/ui/dialogo_tarea.py:163 app/ui/dialogo_tarea.py:164
+msgid "Cancelando..."
+msgstr ""
+
+#: app/ui/dialogo_texto.py:76
+msgid "Texto de solo lectura. Muévase con las flechas; Control+A y Control+C para copiarlo."
+msgstr ""
+
+#: app/ui/dialogo_texto.py:80
+msgid "Co&piar al portapapeles"
+msgstr ""
+
+#: app/ui/dialogo_texto.py:83 app/ui/visor_ayuda.py:318
+msgid "C&errar"
+msgstr ""
+
+#: app/ui/dialogo_texto.py:103
+msgid "Copiado al portapapeles"
+msgstr ""
+
+#: app/ui/dialogo_texto.py:105
+msgid "No se pudo abrir el portapapeles. Inténtelo de nuevo."
+msgstr ""
+
+#: app/ui/dialogo_texto.py:105
+msgid "Copiar"
+msgstr ""
+
+#: app/ui/dialogo_texto.py:151
+#, python-brace-format
+msgid "No se encuentra el documento «{nombre}» en la carpeta {carpeta}."
+msgstr ""
+
+#: app/ui/dialogo_texto.py:166
+#, python-brace-format
+msgid "No se pudo leer {ruta}."
+msgstr ""
+
+#: app/ui/dialogo_texto.py:168 app/ui/visor_ayuda.py:305
+msgid "&Contenido:"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:27
+#, python-brace-format
+msgid "Encontradas {r} ROMs, {c} recoveries y {p} paquetes."
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:32
+msgid "Consultando las fuentes oficiales"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:47
+msgid "Descri&pción:"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:48
+msgid "Descripción"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:49
+msgid "Todo lo que se sabe de la opción seleccionada: contenido, archivos, hashes, estado y fuente."
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:80
+msgid "órdenes ADB"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:80
+msgid "botones guiados"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:92
+msgid "Proyecto"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:92 app/ui/dialogos_catalogo.py:93 app/ui/gestor_telefono.py:90
+msgid "Versión"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:92 app/ui/dialogos_catalogo.py:94
+msgid "Android"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:92 app/ui/gestor_telefono.py:276
+msgid "Fecha"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:93 app/ui/dialogos_telefono.py:98
+msgid "Recovery"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:93
+msgid "Control"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:94 app/ui/gestor_telefono.py:90
+msgid "Paquete"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:94
+msgid "Variante"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:94
+msgid "Lector"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:94
+msgid "Voz"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:101
+#, python-brace-format
+msgid "Catálogo para {c}"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:104
+msgid "Es&tado de la consulta:"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:108
+#, python-brace-format
+msgid "Consultado: {fecha}. Proveedores que no respondieron: {n}."
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:109
+msgid "Estado de la consulta"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:113
+msgid "ROMs"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:113
+msgid "&ROMs:"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:115
+msgid "Recoveries"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:115
+msgid "Re&coveries:"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:117
+msgid "GApps y voces"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:117
+msgid "Pa&quetes (GApps y voces):"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:120
+msgid "&Fuentes que no se pudieron comprobar:"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:121
+msgid "Fuentes no comprobadas"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:126
+msgid "Avisos"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:143 app/ui/visor_ayuda.py:467
+msgid "Teléfonos compatibles"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:151
+msgid "&Buscar (marca, modelo o nombre en clave):"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:152 app/ui/gestor_telefono.py:87
+msgid "Buscar"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:153
+msgid "&Teléfonos:"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:154
+msgid "Teléfonos"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:154 app/ui/ventana_principal.py:131
+msgid "Teléfono"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:154
+msgid "Nombre en clave"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:154
+msgid "Instalación"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:155
+msgid "&Ficha:"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:156
+msgid "Ficha"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:157
+msgid "&Consultar ROMs de este teléfono..."
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:195
+#, python-brace-format
+msgid "Estado del perfil: {e}"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:196
+#, python-brace-format
+msgid "Método de instalación: {m}"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:197
+#, python-brace-format
+msgid "Compatible con esta aplicación: {v}. {m}"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:198
+#, python-brace-format
+msgid "A/B: {v}"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:199
+#, python-brace-format
+msgid "Partición del recovery: {p}"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:200
+#, python-brace-format
+msgid "Particiones previas: {p}"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:200 app/ui/dialogos_telefono.py:123
+msgid "ninguna"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:201
+#, python-brace-format
+msgid "Bootloader: {t}"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:202
+#, python-brace-format
+msgid "Recovery: {t}"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:203
+#, python-brace-format
+msgid "Rama de LineageOS: {r}"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:206
+#, python-brace-format
+msgid "Firmware requerido: Android {v} del fabricante"
+msgstr ""
+
+#: app/ui/dialogos_catalogo.py:209
+#, python-brace-format
+msgid "Modelos: {m}"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:35
+msgid "Fotos y vídeos de la cámara (DCIM)"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:36
+msgid "Imágenes y capturas (Pictures)"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:37
+msgid "Documentos (Documents)"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:38
+msgid "Descargas (Download)"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:39
+msgid "Música (Music)"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:40
+msgid "Vídeos (Movies)"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:41
+msgid "Grabaciones de voz (Recordings)"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:42
+msgid "Archivos de WhatsApp (fotos, audios, documentos)"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:50
+msgid "Copiar fotos y documentos al PC"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:53
+msgid "&Lea esto primero:"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:58
+msgid "Esta copia trae al PC los archivos del almacenamiento del teléfono (fotos, documentos, descargas...). NO incluye los datos privados de las aplicaciones, los mensajes SMS, los chats de WhatsApp ni las cuentas: expórtelos antes desde cada aplicación o con su copia en la nube. Necesita Android en marcha y la depuración USB autorizada."
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:63
+msgid "Aviso"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:65
+msgid "Car&petas que copiar:"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:66
+msgid "Carpetas que copiar"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:70
+msgid "Copiar a&hora"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:83
+msgid "El teléfono tiene que estar en Android con la depuración USB autorizada."
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:90 app/ui/gestor_telefono.py:390
+msgid "Copiando al PC"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:92
+#, python-brace-format
+msgid ""
+"Copia guardada en:\n"
+"{ruta}\n"
+"\n"
+"Compruebe que puede abrir sus fotos y documentos antes de borrar el teléfono."
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:98
+msgid "Android (sistema)"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:100
+msgid "Recovery en modo sideload"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:101
+msgid "Reiniciar el teléfono"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:101
+#, python-brace-format
+msgid "¿En qué modo quiere reiniciar {n}?"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:107
+msgid "Desde fastboot no se puede ir directamente a sideload."
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:107 app/ui/dialogos_telefono.py:113 app/ui/dialogos_telefono.py:118
+msgid "Reiniciar"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:113
+#, python-brace-format
+msgid "En el modo actual ({m}) no se puede reiniciar desde el PC. Use los botones del teléfono."
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:118
+#, python-brace-format
+msgid "No se pudo reiniciar: {t}"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:126
+#, python-brace-format
+msgid "Herramientas actuales: {a}"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:127
+msgid "Consultando el repositorio oficial de Google..."
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:128
+msgid "Descargando Platform-Tools"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:130
+msgid "Descargar o actualizar adb y fastboot"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:132
+msgid "Herramientas"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:132
+#, python-brace-format
+msgid "Listo: {d}"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:140
+msgid ""
+"Windows 10 y 11 suelen reconocer solos el teléfono en Android y en el recovery (ADB). En el modo fastboot algunos teléfonos necesitan un controlador. El diagnóstico (Ctrl+D) le dice si Windows ve el teléfono «sin controlador funcional».\n"
+"\n"
+"El Google USB Driver es oficial de Google y está pensado para teléfonos Google; con otros fabricantes puede no servir. Primero pruebe otro cable y otro puerto USB, y Windows Update.\n"
+"\n"
+"¿Quiere descargar el Google USB Driver ahora? Después se le ofrecerá instalarlo, lo que pide permiso de administrador."
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:147 app/ui/dialogos_telefono.py:170
+msgid "Controlador USB de Google"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:152
+msgid "Descargando el controlador"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:167
+msgid "El paquete no contiene android_winusb.inf."
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:173
+#, python-brace-format
+msgid ""
+"Controlador descargado y comprobado en:\n"
+"{ruta}\n"
+"\n"
+"¿Instalarlo ahora con PnPUtil? Windows le pedirá permiso de administrador (Control de cuentas de usuario): acéptelo usted si está de acuerdo."
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:177
+msgid "Instalar el controlador"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:183 app/ui/dialogos_telefono.py:185
+msgid "Controlador"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:183
+#, python-brace-format
+msgid "No se pudo iniciar la instalación (código {c}). Puede instalarlo a mano: clic derecho en el archivo .inf y «Instalar»."
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:185
+msgid "Instalación lanzada. Cuando termine, desconecte y vuelva a conectar el teléfono y pulse F5."
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:193
+msgid "Todavía no hay registros."
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:193
+msgid "Registro"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:196
+msgid "&Registro (lo más reciente al final):"
+msgstr ""
+
+#: app/ui/dialogos_telefono.py:196
+#, python-brace-format
+msgid "Registro: {n}"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:46
+msgid "Todas"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:47
+msgid "Instaladas por usted"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:48
+msgid "Del sistema"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:49
+msgid "Desactivadas"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:50
+msgid "Quitadas (se pueden restaurar)"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:83
+msgid "&Mostrar:"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:84
+msgid "Mostrar"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:86
+msgid "&Buscar:"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:88
+msgid "Escriba parte del nombre del paquete para filtrar la lista."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:89
+msgid "&Aplicaciones:"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:90 app/ui/gestor_telefono.py:170 app/ui/gestor_telefono.py:437
+msgid "Aplicaciones"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:90 app/ui/gestor_telefono.py:276
+msgid "Tipo"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:91
+msgid "&Detalles:"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:92
+msgid "Detalles"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:94
+msgid "&Instalar desde el PC..."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:94
+msgid "Instala un .apk, .apks, .xapk o .apkm del PC. Los paquetes divididos se instalan con las partes de este teléfono."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:95
+msgid "D&esinstalar o quitar... (Supr)"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:95
+msgid "Una app suya se desinstala. Una del sistema se quita solo para su usuario y se puede restaurar."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:96
+msgid "Desac&tivar o activar"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:96
+msgid "Desactiva la app sin borrarla, o la vuelve a activar."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:97
+msgid "&Restaurar"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:97
+msgid "Vuelve a poner una app del sistema que se quitó."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:98
+msgid "&Forzar detención"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:98
+msgid "Cierra la app por completo."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:99
+msgid "Borrar dat&os..."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:99
+msgid "Borra todos los datos de la app, como recién instalada."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:100
+msgid "Borrar la cac&hé"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:100
+msgid "Borra solo los archivos temporales (Android 13 o posterior)."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:101
+msgid "E&xtraer el APK al PC..."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:101
+msgid "Copia al PC el APK de la app (y sus partes, si está dividida)."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:102
+msgid "Abrir la a&pp en el teléfono"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:102
+msgid "Abre la app en el teléfono."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:103 app/ui/gestor_telefono.py:294
+msgid "Act&ualizar (F5)"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:103
+msgid "Vuelve a leer la lista de aplicaciones."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:139
+msgid "Leyendo las aplicaciones"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:143
+#, python-brace-format
+msgid "{n} aplicaciones."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:156
+msgid ", protegida"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:170
+msgid "Elija primero una aplicación de la lista."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:185
+msgid "Elija las aplicaciones a instalar"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:185
+msgid "Aplicaciones Android (*.apk;*.apks;*.xapk;*.apkm)|*.apk;*.apks;*.xapk;*.apkm"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:196
+#, python-brace-format
+msgid "{a}: no se pudo instalar: {e}"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:200
+msgid "Instalando aplicaciones"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:207 app/ui/gestor_telefono.py:223
+msgid "Aplicación protegida"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:210
+#, python-brace-format
+msgid "¿Quitar {p} para su usuario? Es una app del sistema: el APK sigue en el teléfono y podrá restaurarla con el botón Restaurar."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:212
+#, python-brace-format
+msgid "¿Desinstalar {p}? Se borran también sus datos."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:213
+msgid "Desinstalar"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:214
+msgid "Desinstalando"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:221
+msgid "Activando"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:223
+#, python-brace-format
+msgid "{p} está protegida y no se puede desactivar."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:224
+msgid "Desactivar"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:224
+#, python-brace-format
+msgid "¿Desactivar {p}? No se borra; podrá activarla de nuevo."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:225
+msgid "Desactivando"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:230
+msgid "Restaurando"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:235
+msgid "Deteniendo"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:239
+msgid "Borrar datos"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:239
+#, python-brace-format
+msgid "¿Borrar TODOS los datos de {p}? No se puede deshacer."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:240
+msgid "Borrando datos"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:245
+msgid "Borrando la caché"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:251
+msgid "Carpeta del PC donde guardar el APK"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:255
+msgid "Extrayendo el APK"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:257
+msgid "Extraer el APK"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:257
+#, python-brace-format
+msgid "Guardado en {c}: {n} archivo(s)."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:262
+msgid "Abriendo"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:273
+msgid "Carpeta actua&l:"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:274
+msgid "Carpeta actual"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:275
+msgid "Archi&vos de la carpeta:"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:276
+msgid "Archivos de la carpeta"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:276
+msgid "Nombre"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:276
+msgid "Tamaño"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:278
+msgid "Intro abre la carpeta; Retroceso sube a la carpeta superior; F2 cambia el nombre; Supr borra; F5 actualiza. La tecla Aplicaciones (o Mayúsculas+F10) abre el menú con todas las acciones."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:281
+msgid "&Subir archivos del PC..."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:281
+msgid "Copia archivos del PC a esta carpeta del teléfono."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:282
+msgid "&Guardar en el PC..."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:282
+msgid "Copia el archivo o la carpeta elegida al PC."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:283
+msgid "&Nueva carpeta..."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:283
+msgid "Crea una carpeta aquí."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:287
+msgid "&Abrir (Intro)"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:288
+msgid "&Carpeta superior (Retroceso)"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:290
+msgid "Subir una carpe&ta del PC..."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:291
+msgid "Cambiar el no&mbre... (F2)"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:292
+msgid "&Borrar... (Supr)"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:293
+msgid "&Espacio libre"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:327
+msgid "Leyendo la carpeta"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:334
+#, python-brace-format
+msgid "{c} (libres {l} de {t})"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:343
+#, python-brace-format
+msgid "{c}: {n} elementos."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:363
+msgid "Archivos del PC que quiere copiar al teléfono"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:370
+msgid "Carpeta del PC que quiere copiar al teléfono"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:376
+msgid "Copiando al teléfono"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:378
+msgid "Copiado al teléfono."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:384
+msgid "Elija primero un archivo o carpeta."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:384 app/ui/gestor_telefono.py:438
+msgid "Archivos"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:386
+#, python-brace-format
+msgid "Carpeta del PC donde guardar «{n}»"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:392
+msgid "Guardar en el PC"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:392
+#, python-brace-format
+msgid "«{n}» guardado en {d}."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:395
+msgid "&Nombre de la carpeta nueva:"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:395
+msgid "Nueva carpeta"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:397
+msgid "Creando la carpeta"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:404
+msgid "&Nombre nuevo:"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:404
+msgid "Renombrar"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:406
+msgid "Renombrando"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:414
+#, python-brace-format
+msgid "¿Borrar la carpeta «{n}» con TODO su contenido? No se puede deshacer."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:414
+#, python-brace-format
+msgid "¿Borrar el archivo «{n}»? No se puede deshacer."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:416
+msgid "Borrar"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:417
+msgid "Borrando"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:418
+msgid "Borrado."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:422 app/ui/gestor_telefono.py:425
+msgid "Espacio libre"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:425
+#, python-brace-format
+msgid "Libres {l} de {t}."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:432
+#, python-brace-format
+msgid "Gestor del teléfono — {t}"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:434
+msgid "Secciones del gestor"
+msgstr ""
+
+#: app/ui/gestor_telefono.py:472
+#, python-brace-format
+msgid "El gestor necesita el teléfono encendido en Android con la depuración USB autorizada para este PC. Ahora está en: {m}."
+msgstr ""
+
+#: app/ui/gestor_telefono.py:473
+msgid "Gestor del teléfono"
+msgstr ""
+
+#: app/ui/panel_recovery.py:58
+msgid "Panel del recovery"
+msgstr ""
+
+#: app/ui/panel_recovery.py:64
+msgid "&Estado detectado:"
+msgstr ""
+
+#: app/ui/panel_recovery.py:65
+msgid "Estado detectado"
+msgstr ""
+
+#: app/ui/panel_recovery.py:66
+msgid "&Acciones disponibles:"
+msgstr ""
+
+#: app/ui/panel_recovery.py:67
+msgid "Acciones disponibles"
+msgstr ""
+
+#: app/ui/panel_recovery.py:68
+msgid "&Qué hace:"
+msgstr ""
+
+#: app/ui/panel_recovery.py:69
+msgid "Qué hace"
+msgstr ""
+
+#: app/ui/panel_recovery.py:70
+msgid "E&jecutar la acción"
+msgstr ""
+
+#: app/ui/panel_recovery.py:71
+msgid "&Volver a detectar"
+msgstr ""
+
+#: app/ui/panel_recovery.py:99
+msgid "Detectando el teléfono"
+msgstr ""
+
+#: app/ui/panel_recovery.py:111
+msgid "Recovery TWRP u OrangeFox con ADB: control completo por órdenes."
+msgstr ""
+
+#: app/ui/panel_recovery.py:114
+#, python-brace-format
+msgid "Recovery con ADB activo ({r})."
+msgstr ""
+
+#: app/ui/panel_recovery.py:114
+msgid "tipo desconocido"
+msgstr ""
+
+#: app/ui/panel_recovery.py:117
+msgid "El recovery espera un paquete (sideload)."
+msgstr ""
+
+#: app/ui/panel_recovery.py:120
+msgid "Se ve el teléfono sin autorización. Si está en Lineage Recovery, active ADB con la guía; si está en Android, acepte la depuración en el teléfono."
+msgstr ""
+
+#: app/ui/panel_recovery.py:123
+msgid "Bootloader: se puede arrancar un recovery temporal o reiniciar."
+msgstr ""
+
+#: app/ui/panel_recovery.py:126
+msgid "El teléfono está en Android. Reinícielo en recovery para usar este panel."
+msgstr ""
+
+#: app/ui/panel_recovery.py:127
+msgid "Reiniciar en recovery"
+msgstr ""
+
+#: app/ui/panel_recovery.py:127
+msgid "Reinicia el teléfono en su recovery."
+msgstr ""
+
+#: app/ui/panel_recovery.py:128
+msgid "Reiniciar en el bootloader"
+msgstr ""
+
+#: app/ui/panel_recovery.py:130
+msgid "No hay transporte utilizable en este modo."
+msgstr ""
+
+#: app/ui/panel_recovery.py:134
+msgid " (escribe)"
+msgstr ""
+
+#: app/ui/panel_recovery.py:134
+msgid " (BORRA)"
+msgstr ""
+
+#: app/ui/panel_recovery.py:160
+#, python-brace-format
+msgid "Ejecutando twrp {o}..."
+msgstr ""
+
+#: app/ui/panel_recovery.py:162
+msgid "correcto"
+msgstr ""
+
+#: app/ui/panel_recovery.py:162 app/ui/panel_recovery.py:281
+msgid "FALLIDO"
+msgstr ""
+
+#: app/ui/panel_recovery.py:162 app/ui/panel_recovery.py:281
+msgid "no se puede confirmar"
+msgstr ""
+
+#: app/ui/panel_recovery.py:163
+#, python-brace-format
+msgid ""
+"Resultado: {e}. {m}\n"
+"\n"
+"Registro nuevo:\n"
+"{r}"
+msgstr ""
+
+#: app/ui/panel_recovery.py:168
+msgid "Consultar el estado del recovery"
+msgstr ""
+
+#: app/ui/panel_recovery.py:168
+msgid "Versión de TWRP, cifrado, ranura activa, particiones montadas y espacio libre. Solo lectura."
+msgstr ""
+
+#: app/ui/panel_recovery.py:169 app/ui/panel_recovery.py:196
+msgid "Leer el registro del recovery"
+msgstr ""
+
+#: app/ui/panel_recovery.py:169
+msgid "Muestra /tmp/recovery.log. Solo lectura."
+msgstr ""
+
+#: app/ui/panel_recovery.py:170
+msgid "Instalar un ZIP por sideload..."
+msgstr ""
+
+#: app/ui/panel_recovery.py:170
+msgid "Elige un ZIP del PC, pone TWRP en modo sideload y lo envía. Úselo solo con paquetes para este teléfono."
+msgstr ""
+
+#: app/ui/panel_recovery.py:171
+msgid "Formatear datos (format data)"
+msgstr ""
+
+#: app/ui/panel_recovery.py:171
+msgid "Borra los datos y el almacenamiento interno y quita el cifrado anterior. Equivale a «Format Data» de la pantalla de TWRP."
+msgstr ""
+
+#: app/ui/panel_recovery.py:172
+msgid "Restablecimiento de fábrica (wipe data)"
+msgstr ""
+
+#: app/ui/panel_recovery.py:172
+msgid "Borra datos de aplicaciones y ajustes. Normalmente conserva el almacenamiento interno, pero depende del teléfono."
+msgstr ""
+
+#: app/ui/panel_recovery.py:173
+msgid "Borrar la caché Dalvik/ART"
+msgstr ""
+
+#: app/ui/panel_recovery.py:173
+msgid "Borra la caché de aplicaciones compiladas. No borra datos personales."
+msgstr ""
+
+#: app/ui/panel_recovery.py:174
+msgid "Borrar la partición cache"
+msgstr ""
+
+#: app/ui/panel_recovery.py:174
+msgid "Solo si el teléfono tiene partición cache; en los A/B modernos no existe."
+msgstr ""
+
+#: app/ui/panel_recovery.py:175
+msgid "Montar /data"
+msgstr ""
+
+#: app/ui/panel_recovery.py:175
+msgid "Monta la partición de datos (necesita estar descifrada)."
+msgstr ""
+
+#: app/ui/panel_recovery.py:176
+msgid "Desmontar /data"
+msgstr ""
+
+#: app/ui/panel_recovery.py:176
+msgid "Desmonta la partición de datos."
+msgstr ""
+
+#: app/ui/panel_recovery.py:177
+msgid "Descifrar los datos con el PIN..."
+msgstr ""
+
+#: app/ui/panel_recovery.py:177
+msgid "Pide el PIN o la contraseña (sin espacios). No se guarda en ningún registro."
+msgstr ""
+
+#: app/ui/panel_recovery.py:178
+msgid "Vibración de prueba"
+msgstr ""
+
+#: app/ui/panel_recovery.py:178
+msgid "Hace vibrar el teléfono tres veces: sirve para saber que el PC lo controla."
+msgstr ""
+
+#: app/ui/panel_recovery.py:178
+msgid "Vibración enviada."
+msgstr ""
+
+#: app/ui/panel_recovery.py:179 app/ui/panel_recovery.py:198 app/ui/panel_recovery.py:237
+msgid "Reiniciar al sistema"
+msgstr ""
+
+#: app/ui/panel_recovery.py:179 app/ui/panel_recovery.py:198 app/ui/panel_recovery.py:206 app/ui/panel_recovery.py:237
+msgid "Reinicia en Android."
+msgstr ""
+
+#: app/ui/panel_recovery.py:180 app/ui/panel_recovery.py:200 app/ui/panel_recovery.py:238
+msgid "Reiniciar al recovery"
+msgstr ""
+
+#: app/ui/panel_recovery.py:180
+msgid "Reinicia en el recovery instalado (no en el TWRP temporal)."
+msgstr ""
+
+#: app/ui/panel_recovery.py:181 app/ui/panel_recovery.py:199 app/ui/panel_recovery.py:208
+msgid "Reinicia en modo fastboot."
+msgstr ""
+
+#: app/ui/panel_recovery.py:182
+msgid "Apagar"
+msgstr ""
+
+#: app/ui/panel_recovery.py:182
+msgid "Apaga el teléfono."
+msgstr ""
+
+#: app/ui/panel_recovery.py:192
+msgid "No hay instalaciones en este registro."
+msgstr ""
+
+#: app/ui/panel_recovery.py:192
+#, python-brace-format
+msgid "Último estado de instalación: {e}"
+msgstr ""
+
+#: app/ui/panel_recovery.py:192
+msgid "ninguno"
+msgstr ""
+
+#: app/ui/panel_recovery.py:196
+msgid "Muestra /tmp/recovery.log y el estado de la última instalación."
+msgstr ""
+
+#: app/ui/panel_recovery.py:197
+msgid "Entrar en modo sideload (por orden)"
+msgstr ""
+
+#: app/ui/panel_recovery.py:197
+msgid "Reinicia el recovery directamente en «Apply from ADB», sin botones."
+msgstr ""
+
+#: app/ui/panel_recovery.py:200
+msgid "Reinicia el recovery (vuelve a pedir autorización ADB)."
+msgstr ""
+
+#: app/ui/panel_recovery.py:205
+msgid "Enviar un ZIP al recovery..."
+msgstr ""
+
+#: app/ui/panel_recovery.py:205
+msgid "Elige un ZIP del PC y lo envía. Si no es de la ROM, el recovery preguntará por la firma: elija Yes con Volumen abajo y Encendido."
+msgstr ""
+
+#: app/ui/panel_recovery.py:206
+msgid "Salir del sideload y reiniciar al sistema"
+msgstr ""
+
+#: app/ui/panel_recovery.py:207
+msgid "Salir del sideload y reiniciar al recovery"
+msgstr ""
+
+#: app/ui/panel_recovery.py:207
+msgid "Reinicia el recovery."
+msgstr ""
+
+#: app/ui/panel_recovery.py:208
+msgid "Salir del sideload y reiniciar al bootloader"
+msgstr ""
+
+#: app/ui/panel_recovery.py:213
+msgid "Guía: activar ADB en Lineage Recovery"
+msgstr ""
+
+#: app/ui/panel_recovery.py:213
+msgid "Instrucciones para activar ADB desde el menú Advanced."
+msgstr ""
+
+#: app/ui/panel_recovery.py:214
+msgid "Guía: Apply from ADB"
+msgstr ""
+
+#: app/ui/panel_recovery.py:214
+msgid "Instrucciones para poner el recovery a esperar un paquete."
+msgstr ""
+
+#: app/ui/panel_recovery.py:215
+msgid "Guía: formatear datos"
+msgstr ""
+
+#: app/ui/panel_recovery.py:215
+msgid "Instrucciones para Factory reset, Format data. BORRA TODO."
+msgstr ""
+
+#: app/ui/panel_recovery.py:216
+msgid "Guía: reiniciar al sistema"
+msgstr ""
+
+#: app/ui/panel_recovery.py:216
+msgid "Instrucciones para elegir Reboot system now."
+msgstr ""
+
+#: app/ui/panel_recovery.py:225
+msgid "no informa"
+msgstr ""
+
+#: app/ui/panel_recovery.py:230 app/ui/panel_recovery.py:257
+msgid "Orden enviada."
+msgstr ""
+
+#: app/ui/panel_recovery.py:230
+#, python-brace-format
+msgid "El bootloader no lo admite: {m}"
+msgstr ""
+
+#: app/ui/panel_recovery.py:235
+msgid "Leer las variables del bootloader"
+msgstr ""
+
+#: app/ui/panel_recovery.py:235
+msgid "Producto, desbloqueo, ranura activa y versiones. Solo lectura."
+msgstr ""
+
+#: app/ui/panel_recovery.py:236
+msgid "Arrancar un recovery temporal..."
+msgstr ""
+
+#: app/ui/panel_recovery.py:236
+msgid "Elige una imagen (por ejemplo TWRP) y la arranca sin escribirla. Necesita el bootloader desbloqueado."
+msgstr ""
+
+#: app/ui/panel_recovery.py:238
+msgid "No todos los teléfonos lo admiten desde fastboot."
+msgstr ""
+
+#: app/ui/panel_recovery.py:239
+msgid "Vuelve a cargar el bootloader."
+msgstr ""
+
+#: app/ui/panel_recovery.py:257
+#, python-brace-format
+msgid "No se pudo: {t}"
+msgstr ""
+
+#: app/ui/panel_recovery.py:272 app/ui/panel_recovery.py:285
+msgid "Enviando"
+msgstr ""
+
+#: app/ui/panel_recovery.py:281
+msgid "instalado"
+msgstr ""
+
+#: app/ui/panel_recovery.py:282
+#, python-brace-format
+msgid ""
+"Resultado: {e}. {m}\n"
+"\n"
+"{r}"
+msgstr ""
+
+#: app/ui/panel_recovery.py:287
+msgid "Transferencia completa. El resultado de la instalación lo muestra el teléfono; si activa ADB en el recovery, puede leerlo en su registro."
+msgstr ""
+
+#: app/ui/panel_recovery.py:288
+#, python-brace-format
+msgid ""
+"Transferencia terminada con avisos:\n"
+"{t}"
+msgstr ""
+
+#: app/ui/panel_recovery.py:292
+msgid "Imagen arrancada: espere a que aparezca el recovery y pulse «Volver a detectar»."
+msgstr ""
+
+#: app/ui/panel_recovery.py:292
+#, python-brace-format
+msgid "No se pudo arrancar: {m}"
+msgstr ""
+
+#: app/ui/panel_recovery.py:298
+msgid "Datos descifrados."
+msgstr ""
+
+#: app/ui/panel_recovery.py:298
+msgid "No se pudieron descifrar los datos."
+msgstr ""
+
+#: app/ui/panel_recovery.py:298
+msgid "No se puede confirmar el descifrado."
+msgstr ""
+
+#: app/ui/panel_recovery.py:313
+msgid "Elegir el ZIP"
+msgstr ""
+
+#: app/ui/panel_recovery.py:313
+msgid "Paquetes ZIP (*.zip)|*.zip"
+msgstr ""
+
+#: app/ui/panel_recovery.py:317
+msgid "Elegir la imagen"
+msgstr ""
+
+#: app/ui/panel_recovery.py:317
+msgid "Imágenes (*.img)|*.img"
+msgstr ""
+
+#: app/ui/panel_recovery.py:321
+msgid "PIN o contraseña del teléfono (sin espacios):"
+msgstr ""
+
+#: app/ui/panel_recovery.py:321
+msgid "Descifrar"
+msgstr ""
+
+#: app/ui/panel_recovery.py:326
+#, python-brace-format
+msgid ""
+"Esta acción escribe en el teléfono:\n"
+"\n"
+"{d}\n"
+"\n"
+"¿Continuar?"
+msgstr ""
+
+#: app/ui/panel_recovery.py:333
+#, python-brace-format
+msgid ""
+"{d}\n"
+"\n"
+"Esta acción BORRA datos y no se puede deshacer. Escriba {p} para confirmar:"
+msgstr ""
+
+#: app/ui/panel_recovery.py:337
+msgid "Cancelado: no se ha borrado nada."
+msgstr ""
+
+#: app/ui/panel_recovery.py:341
+msgid "&Resultado:"
+msgstr ""
+
+#: app/ui/ventana_principal.py:59
+msgid "&Archivo"
+msgstr ""
+
+#: app/ui/ventana_principal.py:61
+msgid "&Guardar el diagnóstico en un archivo..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:61
+msgid "Guarda un informe de solo lectura del PC y de los teléfonos, sin datos personales."
+msgstr ""
+
+#: app/ui/ventana_principal.py:63
+msgid "Abrir la carpeta de &datos"
+msgstr ""
+
+#: app/ui/ventana_principal.py:63
+msgid "Abre en el Explorador la carpeta data de la aplicación."
+msgstr ""
+
+#: app/ui/ventana_principal.py:64
+msgid "Abrir la carpeta de des&cargas"
+msgstr ""
+
+#: app/ui/ventana_principal.py:64
+msgid "Abre la carpeta donde se guardan las ROMs y paquetes descargados."
+msgstr ""
+
+#: app/ui/ventana_principal.py:65
+msgid "Abrir la carpeta de c&opias de seguridad"
+msgstr ""
+
+#: app/ui/ventana_principal.py:65
+msgid "Abre la carpeta con las copias sacadas del teléfono."
+msgstr ""
+
+#: app/ui/ventana_principal.py:67
+msgid "Cierra la aplicación."
+msgstr ""
+
+#: app/ui/ventana_principal.py:71
+msgid "&Teléfono"
+msgstr ""
+
+#: app/ui/ventana_principal.py:73
+msgid "&Detectar teléfonos\tF5"
+msgstr ""
+
+#: app/ui/ventana_principal.py:73
+msgid "Vuelve a buscar teléfonos conectados por USB."
+msgstr ""
+
+#: app/ui/ventana_principal.py:74
+msgid "Diagnós&tico completo...\tCtrl+D"
+msgstr ""
+
+#: app/ui/ventana_principal.py:74
+msgid "Informe de solo lectura: Windows, controladores, herramientas y teléfonos."
+msgstr ""
+
+#: app/ui/ventana_principal.py:75
+msgid "&Leer la ficha del teléfono\tCtrl+Shift+R"
+msgstr ""
+
+#: app/ui/ventana_principal.py:75
+msgid "Lee en voz alta la ficha del teléfono seleccionado."
+msgstr ""
+
+#: app/ui/ventana_principal.py:77
+msgid "&Copiar fotos y documentos al PC..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:77
+msgid "Copia carpetas del almacenamiento del teléfono al PC antes de borrar."
+msgstr ""
+
+#: app/ui/ventana_principal.py:78
+msgid "&Reiniciar el teléfono en otro modo..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:78
+msgid "Reinicia en Android, bootloader o recovery (solo lectura de datos)."
+msgstr ""
+
+#: app/ui/ventana_principal.py:82
+msgid "&Instalación"
+msgstr ""
+
+#: app/ui/ventana_principal.py:84
+msgid "&Instalar una ROM (asistente)...\tCtrl+I"
+msgstr ""
+
+#: app/ui/ventana_principal.py:84
+msgid "Asistente paso a paso: ROM, recovery, GApps, copias, plan y confirmación."
+msgstr ""
+
+#: app/ui/ventana_principal.py:85
+msgid "&Reanudar o revisar una instalación..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:85
+msgid "Muestra las instalaciones guardadas y permite reanudar una detenida."
+msgstr ""
+
+#: app/ui/ventana_principal.py:87
+msgid "Panel del r&ecovery...\tCtrl+E"
+msgstr ""
+
+#: app/ui/ventana_principal.py:87
+msgid "Maneja el recovery desde el PC: formatear, instalar, reiniciar, leer el registro."
+msgstr ""
+
+#: app/ui/ventana_principal.py:89
+msgid "&Modo simulación (sin teléfono real)"
+msgstr ""
+
+#: app/ui/ventana_principal.py:89
+msgid "Sustituye el teléfono por uno simulado para aprender el recorrido sin riesgo."
+msgstr ""
+
+#: app/ui/ventana_principal.py:93
+msgid "&Catálogo"
+msgstr ""
+
+#: app/ui/ventana_principal.py:95
+msgid "&ROMs, recoveries y GApps del teléfono seleccionado..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:95
+msgid "Consulta las fuentes oficiales para el teléfono seleccionado."
+msgstr ""
+
+#: app/ui/ventana_principal.py:96
+msgid "&Explorar los teléfonos compatibles..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:96
+msgid "Busca cualquier modelo del catálogo y consulta sus ROMs."
+msgstr ""
+
+#: app/ui/ventana_principal.py:97
+msgid "Actualizar la &ficha del teléfono desde la wiki de LineageOS"
+msgstr ""
+
+#: app/ui/ventana_principal.py:97
+msgid "Descarga la ficha vigente del teléfono seleccionado."
+msgstr ""
+
+#: app/ui/ventana_principal.py:101
+msgid "&Herramientas"
+msgstr ""
+
+#: app/ui/ventana_principal.py:103
+msgid "Gestor del &teléfono: aplicaciones y archivos...\tCtrl+G"
+msgstr ""
+
+#: app/ui/ventana_principal.py:103
+msgid "Instala, desinstala, desactiva y restaura aplicaciones (también del sistema) y explora, sube y baja archivos del teléfono."
+msgstr ""
+
+#: app/ui/ventana_principal.py:105
+msgid "&Descargar o actualizar adb y fastboot..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:105
+msgid "Descarga las Platform-Tools oficiales de Google y comprueba su suma."
+msgstr ""
+
+#: app/ui/ventana_principal.py:106
+msgid "Controlador &USB de Google..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:106
+msgid "Descarga el controlador USB de Google y explica cuándo instalarlo."
+msgstr ""
+
+#: app/ui/ventana_principal.py:108
+msgid "Ver el re&gistro de la aplicación\tCtrl+L"
+msgstr ""
+
+#: app/ui/ventana_principal.py:108
+msgid "Muestra el registro de esta sesión."
+msgstr ""
+
+#: app/ui/ventana_principal.py:109
+msgid "Abre en el Explorador la carpeta de registros."
+msgstr ""
+
+#: app/ui/ventana_principal.py:111
+msgid "&Opciones...\tCtrl+,"
+msgstr ""
+
+#: app/ui/ventana_principal.py:111
+msgid "Idioma, voz, detección automática y valores del asistente."
+msgstr ""
+
+#: app/ui/ventana_principal.py:115
+msgid "Ay&uda"
+msgstr ""
+
+#: app/ui/ventana_principal.py:117
+msgid "&Manual de usuario\tF1"
+msgstr ""
+
+#: app/ui/ventana_principal.py:117
+msgid "Abre el manual completo."
+msgstr ""
+
+#: app/ui/ventana_principal.py:118
+msgid "&Lista de teclas\tCtrl+F1"
+msgstr ""
+
+#: app/ui/ventana_principal.py:118
+msgid "Muestra todos los atajos de teclado."
+msgstr ""
+
+#: app/ui/ventana_principal.py:119
+msgid "&Teléfonos compatibles"
+msgstr ""
+
+#: app/ui/ventana_principal.py:119
+msgid "Lista de todos los modelos que la aplicación puede instalar, con sus sistemas y rutas."
+msgstr ""
+
+#: app/ui/ventana_principal.py:120
+msgid "&Novedades de la versión"
+msgstr ""
+
+#: app/ui/ventana_principal.py:120
+msgid "Muestra los cambios de cada versión."
+msgstr ""
+
+#: app/ui/ventana_principal.py:121
+msgid "Ayuda del control &enfocado\tCtrl+H"
+msgstr ""
+
+#: app/ui/ventana_principal.py:121
+msgid "Explica para qué sirve el control que tiene el foco."
+msgstr ""
+
+#: app/ui/ventana_principal.py:123
+msgid "&Buscar actualizaciones..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:123
+msgid "Comprueba si hay una versión nueva de la aplicación en GitHub."
+msgstr ""
+
+#: app/ui/ventana_principal.py:125
+msgid "&Invítame a un café si te gusta mi trabajo"
+msgstr ""
+
+#: app/ui/ventana_principal.py:125
+msgid "Abre la página de donaciones de PayPal en el navegador."
+msgstr ""
+
+#: app/ui/ventana_principal.py:126
+#, python-brace-format
+msgid "&Acerca de {nombre}..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:126
+msgid "Autor, versión, licencia y datos técnicos."
+msgstr ""
+
+#: app/ui/ventana_principal.py:131
+msgid "Modo"
+msgstr ""
+
+#: app/ui/ventana_principal.py:131
+msgid "Serial"
+msgstr ""
+
+#: app/ui/ventana_principal.py:131
+msgid "Compatibilidad"
+msgstr ""
+
+#: app/ui/ventana_principal.py:156
+msgid "Listo"
+msgstr ""
+
+#: app/ui/ventana_principal.py:191
+msgid "Teléfonos co&nectados:"
+msgstr ""
+
+#: app/ui/ventana_principal.py:192
+msgid "Teléfonos conectados"
+msgstr ""
+
+#: app/ui/ventana_principal.py:194
+msgid "Lista de teléfonos detectados por USB. Flechas arriba y abajo para elegir; izquierda y derecha leen cada columna. Intro abre el asistente de instalación; F5 vuelve a buscar."
+msgstr ""
+
+#: app/ui/ventana_principal.py:200
+msgid "&Ficha del teléfono:"
+msgstr ""
+
+#: app/ui/ventana_principal.py:201
+msgid "Ficha del teléfono"
+msgstr ""
+
+#: app/ui/ventana_principal.py:202
+msgid "Datos del teléfono seleccionado y si esta aplicación puede instalarle una ROM. Campo de solo lectura: léalo con las flechas."
+msgstr ""
+
+#: app/ui/ventana_principal.py:204
+msgid "&Detectar (F5)"
+msgstr ""
+
+#: app/ui/ventana_principal.py:205
+msgid "Instalar una &ROM..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:206 app/ui/ventana_principal.py:488
+msgid "Panel del r&ecovery..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:207
+msgid "Dia&gnóstico..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:209
+msgid "Busca teléfonos conectados ahora mismo."
+msgstr ""
+
+#: app/ui/ventana_principal.py:210
+msgid "Abre el asistente que instala una ROM desde cero en el teléfono seleccionado."
+msgstr ""
+
+#: app/ui/ventana_principal.py:211
+msgid "Maneja el recovery del teléfono desde el PC."
+msgstr ""
+
+#: app/ui/ventana_principal.py:212
+msgid "Informe completo de solo lectura."
+msgstr ""
+
+#: app/ui/ventana_principal.py:245
+msgid "No se encuentran adb y fastboot. ¿Quiere descargar ahora las Platform-Tools oficiales de Google (unos 8 MB)?"
+msgstr ""
+
+#: app/ui/ventana_principal.py:279
+msgid "Buscando teléfonos..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:292 app/ui/ventana_principal.py:401
+msgid "detectar teléfonos"
+msgstr ""
+
+#: app/ui/ventana_principal.py:297
+msgid "adb vuelve a funcionar."
+msgstr ""
+
+#: app/ui/ventana_principal.py:319
+#, python-brace-format
+msgid "Conectado: {n}, {m}."
+msgstr ""
+
+#: app/ui/ventana_principal.py:321
+#, python-brace-format
+msgid "{n} ahora está en: {m}."
+msgstr ""
+
+#: app/ui/ventana_principal.py:324
+#, python-brace-format
+msgid "Se ha desconectado un teléfono (serial {s})."
+msgstr ""
+
+#: app/ui/ventana_principal.py:325
+msgid "No hay ningún teléfono detectado. Conéctelo por USB con un cable de datos."
+msgstr ""
+
+#: app/ui/ventana_principal.py:327
+msgid "(modo simulación)"
+msgstr ""
+
+#: app/ui/ventana_principal.py:344
+msgid "No hay ningún teléfono seleccionado."
+msgstr ""
+
+#: app/ui/ventana_principal.py:358 app/ui/ventana_principal.py:408
+msgid "ficha"
+msgstr ""
+
+#: app/ui/ventana_principal.py:363
+msgid "Primero conecte y seleccione un teléfono en la lista (F5 para buscar)."
+msgstr ""
+
+#: app/ui/ventana_principal.py:400
+#, python-brace-format
+msgid "Error en «{tarea}»: {m}"
+msgstr ""
+
+#: app/ui/ventana_principal.py:405
+#, python-brace-format
+msgid ""
+"No se pueden detectar teléfonos:\n"
+"\n"
+"{m}"
+msgstr ""
+
+#: app/ui/ventana_principal.py:406
+#, python-brace-format
+msgid "No se pueden detectar teléfonos. {m}"
+msgstr ""
+
+#: app/ui/ventana_principal.py:409
+#, python-brace-format
+msgid ""
+"No se pudo completar «{tarea}»:\n"
+"\n"
+"{m}\n"
+"\n"
+"Los detalles están en el registro (Ctrl+L)."
+msgstr ""
+
+#: app/ui/ventana_principal.py:441
+msgid "Hay una instalación en curso. Ciérrela desde su propia ventana: no se interrumpe una escritura en el teléfono."
+msgstr ""
+
+#: app/ui/ventana_principal.py:487
+msgid "&Instalar una ROM..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:489
+msgid "&ROMs disponibles..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:490
+msgid "Rei&niciar en otro modo..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:491
+msgid "&Copiar la ficha"
+msgstr ""
+
+#: app/ui/ventana_principal.py:492
+msgid "&Detectar otra vez"
+msgstr ""
+
+#: app/ui/ventana_principal.py:533
+msgid "Preparando el diagnóstico..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:536
+msgid "Guardar el diagnóstico"
+msgstr ""
+
+#: app/ui/ventana_principal.py:536
+msgid "Texto (*.txt)|*.txt"
+msgstr ""
+
+#: app/ui/ventana_principal.py:539 app/ui/ventana_principal.py:540
+msgid "Diagnóstico guardado."
+msgstr ""
+
+#: app/ui/ventana_principal.py:542 app/ui/ventana_principal.py:557
+msgid "diagnóstico"
+msgstr ""
+
+#: app/ui/ventana_principal.py:550
+msgid "Preparando el diagnóstico (solo lectura)..."
+msgstr ""
+
+#: app/ui/ventana_principal.py:551
+msgid "Preparando el diagnóstico."
+msgstr ""
+
+#: app/ui/ventana_principal.py:554
+msgid "Diagnóstico listo."
+msgstr ""
+
+#: app/ui/ventana_principal.py:555
+msgid "Diagnóstico"
+msgstr ""
+
+#: app/ui/ventana_principal.py:555
+msgid "&Informe (solo lectura, sin datos personales):"
+msgstr ""
+
+#: app/ui/ventana_principal.py:560
+msgid "No hay ficha."
+msgstr ""
+
+#: app/ui/ventana_principal.py:564
+msgid "Ficha copiada al portapapeles."
+msgstr ""
+
+#: app/ui/ventana_principal.py:625
+msgid "Modo simulación activado: el teléfono de la lista es simulado y nada se envía a un móvil real."
+msgstr ""
+
+#: app/ui/ventana_principal.py:625
+msgid "Modo simulación desactivado."
+msgstr ""
+
+#: app/ui/ventana_principal.py:637
+msgid "No se ha podido leer el nombre en clave de este teléfono. Arranque Android con la depuración USB autorizada."
+msgstr ""
+
+#: app/ui/ventana_principal.py:657
+#, python-brace-format
+msgid "Ficha de {c} actualizada desde la wiki de LineageOS."
+msgstr ""
+
+#: app/ui/ventana_principal.py:662
+msgid "actualizar la ficha"
+msgstr ""
+
+#: app/ui/ventana_principal.py:732
+msgid "Gracias. Se ha abierto la página de donaciones en el navegador."
+msgstr ""
+
+#: app/ui/visor_ayuda.py:250
+msgid "Ayuda"
+msgstr ""
+
+#: app/ui/visor_ayuda.py:299
+msgid "&Secciones:"
+msgstr ""
+
+#: app/ui/visor_ayuda.py:316
+msgid "&Buscar... (Ctrl+F)"
+msgstr ""
+
+#: app/ui/visor_ayuda.py:317
+msgid "Buscar s&iguiente (F3)"
+msgstr ""
+
+#: app/ui/visor_ayuda.py:356 app/ui/visor_ayuda.py:370
+#, python-brace-format
+msgid "No se encontró «{texto}»."
+msgstr ""
+
+#: app/ui/visor_ayuda.py:378
+msgid "&Texto que se busca:"
+msgstr ""
+
+#: app/ui/visor_ayuda.py:378
+#, python-brace-format
+msgid "Buscar en «{titulo}»"
+msgstr ""
+
+#: app/ui/visor_ayuda.py:452
+#, python-brace-format
+msgid "No se encontró el documento «{nombre}». Reinstale la aplicación o consulte la página del proyecto."
+msgstr ""
+
+#: app/ui/visor_ayuda.py:459
+msgid "Manual de uso"
+msgstr ""
+
+#: app/ui/visor_ayuda.py:463
+msgid "Teclas de la aplicación"
+msgstr ""
+
+#: app/ui/visor_ayuda.py:490
+#, python-brace-format
+msgid "Novedades de la versión {version}"
+msgstr ""
+
+#: app/ui/visor_ayuda.py:502
+msgid "&Manual de uso\tF1"
+msgstr ""
+
+#: app/ui/visor_ayuda.py:503
+msgid "&Teclas de la aplicación"
+msgstr ""
+
+#: app/ui/visor_ayuda.py:504
+msgid "&Novedades de cada versión"
+msgstr ""
+
+#: main.py:84
+msgid "Error al iniciar"
+msgstr ""
+
+#: main.py:144
+#, python-brace-format
+msgid ""
+"Se ha producido un error inesperado:\n"
+"\n"
+"{resumen}\n"
+"\n"
+"La aplicación intentará seguir funcionando. Los detalles están en Herramientas, Abrir la carpeta de registros."
+msgstr ""
+
+#: main.py:205
+#, python-brace-format
+msgid "{nombre} ya está en ejecución."
+msgstr ""
+
+#: main.py:215
+#, python-brace-format
+msgid "Iniciando {nombre}"
+msgstr ""
+
+#: main.py:267
+#, python-brace-format
+msgid "Los detalles están en {ruta}."
+msgstr ""
+
+#: main.py:269
+msgid "Compruebe que la carpeta «data» existe y no es de solo lectura."
+msgstr ""
+
+#: main.py:271
+msgid "No se pudo iniciar la aplicación."
+msgstr ""

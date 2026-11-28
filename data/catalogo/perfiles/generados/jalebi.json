@@ -1,0 +1,75 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "jalebi",
+	"fabricante": "YU",
+	"nombre": "YU Yunique",
+	"alias_codename": [
+		"jalebi"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8916 Snapdragon 410",
+	"lanzamiento": "2015-09",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/jalebi.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/yu/yuyunique.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "14.1",
+			"versiones": [
+				"13.0",
+				"14.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/jalebi"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido. (Texto original de la wiki, en inglés: «Then select \"reboot to bootloader\".»)",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido.",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Yu Yunique",
+		"oem": "Yu",
+		"downloadfolder": "jalebi",
+		"supportstatus": "Current",
+		"maintainer": "Harsh Shandilya",
+		"pagina": "https://twrp.me/yu/yuyunique.html"
+	}
+}

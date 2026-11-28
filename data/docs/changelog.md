@@ -1,0 +1,42 @@
+# Novedades de Instalador Android Accesible
+
+Cada versión tiene su apartado, de la más reciente a la más antigua.
+
+## Versión 1.0.0 - 2026-11-28
+
+### Novedades de la segunda prueba
+
+- Instalación completa y autónoma comprobada en un OnePlus 6 real con la ruta TWRP: LineageOS 22.2, MindTheGapps, eSpeak NG, idioma español, TalkBack y voz activos.
+- Un perfil para cada uno de los 487 teléfonos compatibles, con todos sus sistemas y rutas, y la lista en Ayuda, Teléfonos compatibles.
+- GrapheneOS en los Google Pixel del 6 al 10: instalación por fastboot desde el zip oficial firmado, con la firma comprobada y la opción de volver a bloquear.
+- Samsung (experimental, sin probar): modo Download y samloader-rs, avisando por voz del momento de cambiar de botón.
+- Motorola: lectura de los datos de desbloqueo para la web del fabricante.
+- Gestor del teléfono (Ctrl+G): instalar, desinstalar, quitar y restaurar apps del sistema, desactivar, extraer el APK y explorar, subir y bajar archivos.
+
+### Correcciones (tras la primera prueba con un OnePlus 6 real)
+
+- Si el servidor de adb lo arrancó otro programa sin la clave de la aplicación, el teléfono quedaba «sin autorizar» tras el primer arranque. Ahora se reinicia el servidor con la clave.
+- TWRP volvía al modo sideload tras reiniciarse solo; ahora se reinicia por adb y se comprueba el modo al que llega.
+- El paquete accesible ya escribe la clave del PC en la ruta real de adb_keys dentro del sistema.
+- Ya no se ofrece el TWRP de otro teléfono con el mismo nombre en clave.
+
+- La versión compilada no detectaba ningún teléfono: el servidor de adb no arrancaba por la ruta de su registro. Ahora arranca y, si algún día no puede, la aplicación lo dice.
+- La ruta automatizada con TWRP daba por fallida una instalación correcta: TWRP escribe errores del servidor MTP que no afectan a nada. Ahora se juzga por el resultado real de la instalación.
+- La ventana «Preparando los archivos» se cierra sola cuando todo está descargado y comprobado, lo anuncia y empieza la instalación.
+- El diagnóstico ya no cuenta como teléfonos los periféricos de marcas que también hacen móviles.
+- Nueva opción `--diagnostico <archivo>` para obtener el diagnóstico sin abrir ventanas.
+
+### Novedades
+
+- Primera versión.
+- Detección de teléfonos por adb, fastboot y Windows, con su modo, batería, desbloqueo y compatibilidad, sin mover el foco al actualizarse.
+- Catálogo con las fuentes oficiales: LineageOS, LineageOS for microG, /e/OS, crDroid, DerpFest 17, TWRP, OrangeFox, MindTheGapps, NikGApps, LiteGApps y voces de F-Droid, con la descripción completa de cada opción.
+- Perfil revisado a mano para el OnePlus 6 y recetas generadas para más de 700 teléfonos de la wiki de LineageOS.
+- Asistente de instalación en siete pasos con plan detallado y confirmación escrita.
+- Descarga y comprobación de todos los archivos antes de tocar el teléfono.
+- Dos rutas: oficial con el recovery de la ROM (botones guiados y comprobados por USB) y automatizada con TWRP temporal.
+- Paquete «Primer arranque accesible»: Android en español desde el primer arranque y TalkBack y voz activados por el PC.
+- Panel del recovery para manejarlo desde el PC.
+- Copias de fotos y documentos al PC.
+- Modo simulación para practicar sin teléfono.
+- Interfaz en español e inglés, manual completo, actualizaciones firmadas desde GitHub.

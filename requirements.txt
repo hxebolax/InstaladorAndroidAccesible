@@ -1,0 +1,13 @@
+# Dependencias de la aplicación. Versión mínima con ">=" para recibir
+# correcciones; las exactas probadas se guardan con "entorno.bat congelar".
+wxPython>=4.2.2
+# Opcional: voz directa (NVDA, JAWS o SAPI). Sin él, la aplicación funciona igual.
+accessible_output2>=0.17
+
+# Peticiones HTTP robustas (descargas, catálogos, actualizaciones).
+requests>=2.32
+certifi>=2024.0
+# Lectura de las fichas de dispositivos de la wiki de LineageOS (YAML).
+PyYAML>=6.0
+# Verificación de la firma Ed25519 de las actualizaciones de la aplicación.
+cryptography>=43

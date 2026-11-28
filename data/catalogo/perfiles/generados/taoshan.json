@@ -1,0 +1,75 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "taoshan",
+	"fabricante": "Sony",
+	"nombre": "Sony Xperia L",
+	"alias_codename": [
+		"taoshan"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8230 Snapdragon 400",
+	"lanzamiento": "2013-05",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/taoshan.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/sony/sonyxperial.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "14.1",
+			"versiones": [
+				"14.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/taoshan"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "codigo",
+		"explicacion": "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web",
+		"requiere_ajuste_oem": false,
+		"borra_datos": true,
+		"nota": "Sony: pida el código en la web de desbloqueo de Sony con el IMEI del teléfono; la aplicación lo envía como «oem unlock 0xCÓDIGO»."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsado Volumen arriba y conecte el cable USB. La luz de notificaciones debería ponerse azul.",
+		"recovery": "(Texto original de la wiki, en inglés: «On boot, press Volumen abajo when the LEDs start lighting up. <b>Second Recovery:</b> To boot the FOTA Recovery, press Volumen arriba instead.»)",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "boot",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Sony Xperia L",
+		"oem": "Sony",
+		"downloadfolder": "taoshan",
+		"supportstatus": "Current",
+		"maintainer": "STRYDER-007",
+		"pagina": "https://twrp.me/sony/sonyxperial.html"
+	}
+}

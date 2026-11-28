@@ -1,0 +1,75 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "libra",
+	"fabricante": "Xiaomi",
+	"nombre": "Xiaomi Mi 4c",
+	"alias_codename": [
+		"libra"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8992 Snapdragon 808",
+	"lanzamiento": "2015-09",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/libra.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/xiaomi/xiaomimi4c.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "14.1",
+			"versiones": [
+				"14.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/libra"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "externo",
+		"explicacion": "con la herramienta del fabricante, antes de usar esta aplicación",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Desbloquee el bootloader antes con la herramienta oficial del fabricante; la aplicación sigue desde un bootloader desbloqueado."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Siga pulsando los dos botones hasta que aparezca en pantalla «FASTBOOT» (el teléfono suele vibrar antes); después suéltelos.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido. Siga pulsando los dos botones hasta que aparezca el logotipo «MI»; después suéltelos.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Xiaomi Mi 4c",
+		"oem": "Xiaomi",
+		"downloadfolder": "libra",
+		"supportstatus": "Current",
+		"maintainer": "AndropaX",
+		"pagina": "https://twrp.me/xiaomi/xiaomimi4c.html"
+	}
+}

@@ -1,0 +1,121 @@
+{
+ "esquema": 1,
+ "origen": "https://grapheneos.org/faq#supported-devices",
+ "consultado": "2026-11-28",
+ "nota": "Pixel 5a y anteriores no tienen soporte. El Pixel 11 no figuraba el 28-11-2026.",
+ "fastboot_minimo": "35.0.1",
+ "clave_firma": "AAAAC3NzaC1lZDI1NTE5AAAAIIUg/m5CoP83b0rfSCzYSVA4cw4ir49io5GPoxbgxdJE",
+ "dispositivos": {
+  "stallion": {
+   "nombre": "Google Pixel 10a",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "rango": {
+   "nombre": "Google Pixel 10 Pro Fold",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "mustang": {
+   "nombre": "Google Pixel 10 Pro XL",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "blazer": {
+   "nombre": "Google Pixel 10 Pro",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "frankel": {
+   "nombre": "Google Pixel 10",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "tegu": {
+   "nombre": "Google Pixel 9a",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "comet": {
+   "nombre": "Google Pixel 9 Pro Fold",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "komodo": {
+   "nombre": "Google Pixel 9 Pro XL",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "caiman": {
+   "nombre": "Google Pixel 9 Pro",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "tokay": {
+   "nombre": "Google Pixel 9",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "akita": {
+   "nombre": "Google Pixel 8a",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "husky": {
+   "nombre": "Google Pixel 8 Pro",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "shiba": {
+   "nombre": "Google Pixel 8",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "felix": {
+   "nombre": "Google Pixel Fold",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "tangorpro": {
+   "nombre": "Google Pixel Tablet",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "lynx": {
+   "nombre": "Google Pixel 7a",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "cheetah": {
+   "nombre": "Google Pixel 7 Pro",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "panther": {
+   "nombre": "Google Pixel 7",
+   "soporte": "completo",
+   "avisos": []
+  },
+  "bluejay": {
+   "nombre": "Google Pixel 6a",
+   "soporte": "completo",
+   "avisos": [
+    "El Pixel 6a necesita el sistema de Google de junio de 2022 o posterior y un restablecimiento de fábrica antes de instalar GrapheneOS."
+   ]
+  },
+  "raven": {
+   "nombre": "Google Pixel 6 Pro",
+   "soporte": "extendido",
+   "avisos": [
+    "Soporte extendido temporal de GrapheneOS: no recibe todos los parches de seguridad."
+   ]
+  },
+  "oriole": {
+   "nombre": "Google Pixel 6",
+   "soporte": "extendido",
+   "avisos": [
+    "Soporte extendido temporal de GrapheneOS: no recibe todos los parches de seguridad."
+   ]
+  }
+ }
+}

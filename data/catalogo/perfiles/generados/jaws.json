@@ -1,0 +1,63 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "jaws",
+	"fabricante": "Xiaomi",
+	"nombre": "Xiaomi Xiaomi TV Box S (2nd gen)",
+	"alias_codename": [
+		"jaws"
+	],
+	"modelos": [],
+	"tipo": "Set top box",
+	"soc": "Amlogic S905X4",
+	"lanzamiento": "2023-04",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/jaws.yml",
+		"fuentes_adicionales": [],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "24.0",
+			"versiones": [
+				"24.0"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/jaws"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz",
+	"desbloqueo": {
+		"orden": "flashing unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot flashing unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "(Texto original de la wiki, en inglés: «With the device plugged in, run \"adb reboot bootloader\" on your host machine.»)",
+		"recovery": "",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "vendor_boot",
+		"previas": [
+			"boot",
+			"dtbo"
+		],
+		"entrada": "fastboot_reboot"
+	},
+	"avisos": []
+}

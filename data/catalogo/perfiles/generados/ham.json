@@ -1,0 +1,76 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "ham",
+	"fabricante": "ZUK",
+	"nombre": "ZUK Z1",
+	"alias_codename": [
+		"ham"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8974AC Snapdragon 801",
+	"lanzamiento": "2015-10-14",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/ham.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/zuk/zukz1.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "16.0",
+			"versiones": [
+				"14.1",
+				"15.1",
+				"16.0"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/ham"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsado Volumen abajo y Volumen arriba y conecte el cable USB.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo, Volumen arriba y encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Zuk Z1",
+		"oem": "Zuk",
+		"downloadfolder": "Z1",
+		"supportstatus": "Current",
+		"maintainer": "juliusssssmiui",
+		"pagina": "https://twrp.me/zuk/zukz1.html"
+	}
+}

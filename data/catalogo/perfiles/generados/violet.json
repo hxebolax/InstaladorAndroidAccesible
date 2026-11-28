@@ -1,0 +1,82 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "violet",
+	"fabricante": "Xiaomi",
+	"nombre": "Xiaomi Redmi Note 7 Pro",
+	"alias_codename": [
+		"violet"
+	],
+	"modelos": [
+		"M1901F7S",
+		"M1901F7BE"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm SM6150 Snapdragon 675",
+	"lanzamiento": "2019-03-13",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/violet.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/xiaomi/xiaomiredminote7pro.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "23.2",
+			"versiones": [
+				"16.0",
+				"20",
+				"22.2",
+				"23.0",
+				"23.2"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/violet"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "externo",
+		"explicacion": "con la herramienta del fabricante, antes de usar esta aplicación",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Desbloquee el bootloader antes con la herramienta oficial del fabricante; la aplicación sigue desde un bootloader desbloqueado."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Siga pulsando los dos botones hasta que aparezca en pantalla «FASTBOOT» (el teléfono suele vibrar antes); después suéltelos.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido. Siga pulsando los dos botones hasta que aparezca el logotipo «Redmi»; después suéltelos.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "fastboot_boot"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Xiaomi Redmi Note 7 Pro",
+		"oem": "Xiaomi",
+		"downloadfolder": "violet",
+		"supportstatus": "Current",
+		"maintainer": "Aftab Ashrafi (Aftab-111)",
+		"pagina": "https://twrp.me/xiaomi/xiaomiredminote7pro.html"
+	}
+}

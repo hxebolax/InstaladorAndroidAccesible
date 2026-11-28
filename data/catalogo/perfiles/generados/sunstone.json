@@ -1,0 +1,66 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "sunstone",
+	"fabricante": "Amazon",
+	"nombre": "Amazon Fire Max 11",
+	"alias_codename": [
+		"sunstone"
+	],
+	"modelos": [
+		"KFSNWI"
+	],
+	"tipo": "tablet",
+	"soc": "MediaTek MT8188J",
+	"lanzamiento": "2023-06",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/sunstone.yml",
+		"fuentes_adicionales": [],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "24.0",
+			"versiones": [
+				"24.0"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/sunstone"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "externo",
+		"explicacion": "con la herramienta del fabricante, antes de usar esta aplicación",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Desbloquee el bootloader antes con la herramienta oficial del fabricante; la aplicación sigue desde un bootloader desbloqueado."
+	},
+	"teclas_arranque": {
+		"bootloader": "(Texto original de la wiki, en inglés: «Con el teléfono apagado, mantenga pulsados Volumen arriba y encendido to boot into recovery») (Texto original de la wiki, en inglés: «then select \"Reboot to bootloader\".»)",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido.",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [
+			"dtbo",
+			"vendor_boot"
+		],
+		"entrada": "teclas"
+	},
+	"avisos": []
+}

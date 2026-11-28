@@ -1,0 +1,81 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "peregrine",
+	"fabricante": "Motorola",
+	"nombre": "Motorola moto g 4G",
+	"alias_codename": [
+		"peregrine"
+	],
+	"modelos": [
+		"XT1039",
+		"XT1040",
+		"XT1042",
+		"XT1045"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8926 Snapdragon 400",
+	"lanzamiento": "2014-06",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/peregrine.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/motorola/motorolamotog2013lte.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "14.1",
+			"versiones": [
+				"14.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/peregrine"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "codigo",
+		"explicacion": "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Motorola: la aplicación lee los datos de desbloqueo (fastboot oem get_unlock_data); péguelos en la web de Motorola, que le enviará el código por correo, y escríbalo en la primera página del asistente."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. En la pantalla siguiente use Volumen abajo para moverse hasta recovery y pulse Volumen arriba para elegirlo.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. En la pantalla siguiente use Volumen abajo para moverse hasta recovery y pulse Volumen arriba para elegirlo.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "fastboot_menu"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP.",
+		"Si el bootloader no acepta «fastboot reboot recovery», se entra al recovery con el menú del bootloader (unas 3 pulsaciones)."
+	],
+	"twrp": {
+		"nombre": "Motorola Moto G 2013 LTE",
+		"oem": "Motorola",
+		"downloadfolder": "peregrine",
+		"supportstatus": "Current",
+		"maintainer": "luca020400",
+		"pagina": "https://twrp.me/motorola/motorolamotog2013lte.html"
+	}
+}

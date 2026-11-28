@@ -1,0 +1,47 @@
+{
+	"esquema": 1,
+	"nota": "ROMs sin API oficial de descarga, añadidas a mano con su procedencia. Se muestran con su estado real y no se instalan automáticamente mientras falten datos críticos.",
+	"roms": [
+		{
+			"id": "derpfest-enchilada-v17-20261015",
+			"proyecto": "DerpFest",
+			"codename": "enchilada",
+			"version": "v17 Official Stable",
+			"android": "17",
+			"fecha": "2026-10-15",
+			"parche": "2026-10",
+			"canal": "Stable OFFICIAL (según el anuncio del proyecto)",
+			"receta": "lineage_recovery",
+			"cualificacion": "descubierta",
+			"recovery_propio": "boot",
+			"incluye_gapps": true,
+			"incluye_lector": null,
+			"firmware_requerido": null,
+			"artefactos": [
+				{
+					"nombre": "DerpFest-v17-20261015-00-50-enchilada-Official-Stable.zip",
+					"url": "https://drive.google.com/uc?export=download&id=1Z2q8X56R5lN-vn2HjZ96l4ZEU9Rvhy6U",
+					"tipo": "rom",
+					"sha256": "76e74c6f0c2676b0b90e3a7321b2d3a7397abfcbcdceb5ac4c3138257069d750",
+					"origen": "Google Drive del mantenedor (enlazado desde t.me/derpfestupdates/5379)",
+					"fecha": "2026-10-15"
+				},
+				{
+					"nombre": "boot-enchilada-20261015-00-50.img",
+					"url": "https://drive.google.com/uc?export=download&id=11BOL8j-ufFMw-wEC-qGClQePnWlJh8JC",
+					"tipo": "boot",
+					"origen": "Google Drive del mantenedor",
+					"fecha": "2026-10-15"
+				}
+			],
+			"notas": [
+				"Única ROM con Android 17 localizada para el OnePlus 6 (mantenedor P.A.N.Z.).",
+				"El archivo de suma publicado nombra «DerpFest-v17-20261015-enchilada-Official-Stable.zip», sin el segmento 00-50: se conserva la discrepancia y la descarga debe coincidir con esa suma.",
+				"El boot.img no tiene hash publicado; no se sabe si su recovery permite órdenes ADB ni si descifra datos de Android 17.",
+				"No mezclar con las imágenes boot o dtbo de LineageOS. No se instalan por defecto los paquetes ROOT/UNROOT de su carpeta."
+			],
+			"incidencias": ["Fallo conocido con el desbloqueo por patrón; no se ha comprobado que se haya corregido."],
+			"fuente": "https://t.me/s/derpfestupdates?q=%23baklava"
+		}
+	]
+}

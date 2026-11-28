@@ -1,0 +1,74 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "roth",
+	"fabricante": "NVIDIA",
+	"nombre": "NVIDIA Shield Portable",
+	"alias_codename": [
+		"roth"
+	],
+	"modelos": [],
+	"tipo": "Handheld game console",
+	"soc": "NVIDIA Tegra 4 (T114)",
+	"lanzamiento": "2013-07-31",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/roth.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/nvidia/nvidiahshieldportable.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "13.0",
+			"versiones": [
+				"13.0"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/roth"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": false,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "(Texto original de la wiki, en inglés: «Con el teléfono apagado, mantenga pulsados Back y Inicio and tap encendido, then release once menu is displayed.»)",
+		"recovery": "(Texto original de la wiki, en inglés: «Con el teléfono apagado, mantenga pulsados Back y Inicio and tap encendido, then release once menu is displayed.») (Texto original de la wiki, en inglés: «Tap Inicio until recovery is selected.») Pulse encendido para elegirlo.",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "NVidia Shield Portable",
+		"oem": "NVidia",
+		"downloadfolder": "roth",
+		"supportstatus": "Current",
+		"maintainer": "webgeek1234",
+		"pagina": "https://twrp.me/nvidia/nvidiahshieldportable.html"
+	}
+}

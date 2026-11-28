@@ -1,0 +1,83 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "ghost",
+	"fabricante": "Motorola",
+	"nombre": "Motorola moto x",
+	"alias_codename": [
+		"ghost"
+	],
+	"modelos": [
+		"xt1052",
+		"xt1053",
+		"xt1055",
+		"xt1056",
+		"xt1058",
+		"xt1060"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8960DT Snapdragon S4 Pro",
+	"lanzamiento": "2013-08-23",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/ghost.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/motorola/motorolamotox2013.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "13.0",
+			"versiones": [
+				"13.0"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/ghost"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "codigo",
+		"explicacion": "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Motorola: la aplicación lee los datos de desbloqueo (fastboot oem get_unlock_data); péguelos en la web de Motorola, que le enviará el código por correo, y escríbalo en la primera página del asistente."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"recovery": "(Texto original de la wiki, en inglés: «Con el teléfono apagado, mantenga pulsados Volumen abajo y encendido and select recovery.»)",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "fastboot_menu"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP.",
+		"Si el bootloader no acepta «fastboot reboot recovery», se entra al recovery con el menú del bootloader (unas 3 pulsaciones)."
+	],
+	"twrp": {
+		"nombre": "Motorola Moto X 2013",
+		"oem": "Motorola",
+		"downloadfolder": "ghost",
+		"supportstatus": "Current",
+		"maintainer": "None",
+		"pagina": "https://twrp.me/motorola/motorolamotox2013.html"
+	}
+}

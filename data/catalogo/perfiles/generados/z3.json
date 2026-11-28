@@ -1,0 +1,65 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "z3",
+	"fabricante": "Sony",
+	"nombre": "Sony Xperia Z3",
+	"alias_codename": [
+		"z3"
+	],
+	"modelos": [
+		"D6603"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8974AC Snapdragon 801",
+	"lanzamiento": "2014-09-04",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/z3.yml",
+		"fuentes_adicionales": [],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "18.1",
+			"versiones": [
+				"16.0",
+				"17.1",
+				"18.1"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/z3"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "codigo",
+		"explicacion": "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web",
+		"requiere_ajuste_oem": false,
+		"borra_datos": true,
+		"nota": "Sony: pida el código en la web de desbloqueo de Sony con el IMEI del teléfono; la aplicación lo envía como «oem unlock 0xCÓDIGO»."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsado Volumen arriba y conecte el cable USB. La luz de notificaciones debería ponerse azul.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Siga pulsando los dos botones hasta que el teléfono vibre; después suéltelos.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": []
+}

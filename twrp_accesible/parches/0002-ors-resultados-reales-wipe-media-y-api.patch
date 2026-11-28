@@ -1,0 +1,161 @@
+--- a/openrecoveryscript.cpp
++++ b/openrecoveryscript.cpp
+@@ -135,8 +135,8 @@
+ 				val_start += cindex + 1;
+ 				if ((int) *val_start == 32)
+ 					val_start++; //get rid of space
+-				if ((int) *val_start == 51)
+-					val_start++; //get rid of = at the beginning
++				if (*val_start == '=')
++					val_start++; //get rid of = at the beginning (TWRP accesible: antes comparaba con 51, el carácter '3')
+ 				if ((int) *val_start == 32)
+ 					val_start++; //get rid of space
+ 				strncpy(value, val_start, line_len - cindex - remove_nl);
+@@ -153,14 +153,17 @@
+ 			} else if (strcmp(command, "wipe") == 0) {
+ 				// Wipe
+ 				if (strcmp(value, "cache") == 0 || strcmp(value, "/cache") == 0) {
+-					PartitionManager.Wipe_By_Path("/cache");
++					ret_val = PartitionManager.Wipe_By_Path("/cache") ? 0 : 1;  // TWRP accesible
+ 				} else if (strcmp(value, "system") == 0 || strcmp(value, "/system") == 0 || strcmp(value, PartitionManager.Get_Android_Root_Path().c_str()) == 0) {
+-					PartitionManager.Wipe_By_Path("/system");
++					ret_val = PartitionManager.Wipe_By_Path("/system") ? 0 : 1;  // TWRP accesible
+ 					PartitionManager.Update_System_Details();
+ 				} else if (strcmp(value, "dalvik") == 0 || strcmp(value, "dalvick") == 0 || strcmp(value, "dalvikcache") == 0 || strcmp(value, "dalvickcache") == 0) {
+-					PartitionManager.Wipe_Dalvik_Cache();
++					ret_val = PartitionManager.Wipe_Dalvik_Cache() ? 0 : 1;  // TWRP accesible
+ 				} else if (strcmp(value, "data") == 0 || strcmp(value, "/data") == 0 || strcmp(value, "factory") == 0 || strcmp(value, "factoryreset") == 0) {
+-					PartitionManager.Factory_Reset();
++					ret_val = PartitionManager.Factory_Reset() ? 0 : 1;  // TWRP accesible
++				} else if (strcmp(value, "media") == 0 || strcmp(value, "internal") == 0) {
++					// TWRP accesible: «Internal Storage» de la pantalla, que la CLI no ofrecía.
++					ret_val = PartitionManager.Wipe_Media_From_Data() ? 0 : 1;
+ 				} else {
+ 					LOGERR("Error with wipe command value: '%s'\n", value);
+ 					ret_val = 1;
+@@ -168,7 +171,7 @@
+ 			} else if (strcmp(command, "format") == 0) {
+ 				// Format
+ 				if (strcmp(value, "data") == 0 || strcmp(value, "/data") == 0 || strcmp(value, "factory") == 0 || strcmp(value, "factoryreset") == 0) {
+-					PartitionManager.Format_Data();
++					ret_val = PartitionManager.Format_Data() ? 0 : 1;  // TWRP accesible
+ 				} else {
+ 					LOGERR("Error with format command value: '%s'\n", value);
+ 					ret_val = 1;
+@@ -320,6 +323,8 @@
+ 					strcpy(mount, PartitionManager.Get_Android_Root_Path().c_str());
+ 				if (PartitionManager.Mount_By_Path(mount, true))
+ 					gui_msg(Msg("mounted=Mounted '{1}'")(mount));
++				else
++					ret_val = 1;  // TWRP accesible
+ 			} else if (strcmp(command, "unmount") == 0 || strcmp(command, "umount") == 0) {
+ 				// Unmount
+ 				DataManager::SetValue("tw_action_text2", gui_parse_text("{@unmounting}"));
+@@ -332,6 +337,8 @@
+ 					strcpy(mount, PartitionManager.Get_Android_Root_Path().c_str());
+ 				if (PartitionManager.UnMount_By_Path(mount, true))
+ 					gui_msg(Msg("unmounted=Unounted '{1}'")(mount));
++				else
++					ret_val = 1;  // TWRP accesible
+ 			} else if (strcmp(command, "set") == 0) {
+ 				// Set value
+ 				size_t len = strlen(value);
+@@ -369,7 +376,7 @@
+ 			} else if (strcmp(command, "cmd") == 0) {
+ 				DataManager::SetValue("tw_action_text2", gui_parse_text("{@running_command}"));
+ 				if (cindex != 0) {
+-					TWFunc::Exec_Cmd(value);
++					ret_val = TWFunc::Exec_Cmd(value) == 0 ? 0 : 1;  // TWRP accesible
+ 				} else {
+ 					LOGERR("No value given for cmd\n");
+ 				}
+@@ -677,7 +684,8 @@
+ }
+ 
+ // this is called by the "twcmd" GUI action when a command is received via FIFO from the "twrp" command line tool
+-void OpenRecoveryScript::Run_CLI_Command(const char* command) {
++int OpenRecoveryScript::Run_CLI_Command(const char* command) {
++	int rc = 0;  // TWRP accesible: resultado real que se devuelve al cliente
+ 	string tmp = command;
+ 	std::vector<string> parts =
+ 		TWFunc::Split_String(tmp, " ");  // pats[0] is cmd, parts[1...] is args
+@@ -688,8 +696,9 @@
+ 			string filename = parts[1];
+ 			if (OpenRecoveryScript::copy_script_file(filename) == 0) {
+ 				LOGINFO("Unable to copy script file\n");
++				rc = 2;
+ 			} else {
+-				OpenRecoveryScript::run_script_file();
++				rc = OpenRecoveryScript::run_script_file();
+ 			}
+ 		} else {
+ 			LOGINFO("Missing parameter: script file name\n");
+@@ -714,7 +723,8 @@
+ 				userid = parts[2];
+ 
+ 			gui_msg("decrypt_cmd=Attempting to decrypt data partition or user data via command line.");
+-			if (PartitionManager.Decrypt_Device(pass, atoi(userid.c_str())) == 0) {
++			rc = PartitionManager.Decrypt_Device(pass, atoi(userid.c_str())) == 0 ? 0 : 1;  // TWRP accesible
++			if (rc == 0) {
+ 				// set_page_done = 1;  // done by singleaction_page anyway
+ 				std::string orsFile = TWFunc::get_log_dir() + "/openrecoveryscript";
+ 				if (TWFunc::Path_Exists(orsFile)) {
+@@ -722,13 +732,26 @@
+ 				}
+ 			}
+ 		}
++	} else if (cmd_str == "api") {
++		// TWRP accesible: estado en una línea JSON para el instalador del PC.
++		string version, cifrado, descifrado;
++		DataManager::GetValue(TW_VERSION_VAR, version);
++		DataManager::GetValue(TW_IS_ENCRYPTED, cifrado);
++		DataManager::GetValue(TW_IS_DECRYPTED, descifrado);
++		gui_print("{\"api\":1,\"version\":\"%s\",\"ranura\":\"%s\",\"cifrado\":\"%s\",\"descifrado\":\"%s\"}\n",
++			version.c_str(), PartitionManager.Get_Active_Slot_Display().c_str(), cifrado.c_str(), descifrado.c_str());
+ 	} else if (OpenRecoveryScript::Insert_ORS_Command(command)) {
+-		OpenRecoveryScript::run_script_file();
+-	}
+-
++		rc = OpenRecoveryScript::run_script_file();
++	} else {
++		rc = 2;
++	}
++
++	// TWRP accesible: el cliente «twrp» devuelve este número como código de salida.
++	gui_print("__TWRC__=%d\n", rc);
+ 	// let the GUI close the output fd and restart the command listener
+ 	call_after_cli_command();
+ 	LOGINFO("Done reading ORS command from command line\n");
++	return rc;
+ }
+ 
+ int OpenRecoveryScript::remountrw(void)
+--- a/openrecoveryscript.hpp
++++ b/openrecoveryscript.hpp
+@@ -39,7 +39,7 @@
+ 	static void Run_OpenRecoveryScript();                                          // Starts the GUI Page for running OpenRecoveryScript
+ 	static int Run_OpenRecoveryScript_Action();                                    // Actually runs the ORS scripts for the GUI action
+ 	static void Call_After_CLI_Command(VoidFunction fn) { call_after_cli_command = fn; }
+-	static void Run_CLI_Command(const char* command);                              // Runs a command for orscmd (twrp binary)
++	static int Run_CLI_Command(const char* command);  // TWRP accesible: devuelve el resultado real                              // Runs a command for orscmd (twrp binary)
+ 	static int remountrw();                                                        // Remount system and vendor rw
+ };
+ 
+--- a/gui/action.cpp
++++ b/gui/action.cpp
+@@ -1832,12 +1832,13 @@
+ 
+ int GUIAction::twcmd(std::string arg)
+ {
++	int op_status = 0;  // TWRP accesible
+ 	operation_start("TWRP CLI Command");
+ 	if (simulate)
+ 		simulate_progress_bar();
+ 	else
+-		OpenRecoveryScript::Run_CLI_Command(arg.c_str());
+-	operation_end(0);
++		op_status = OpenRecoveryScript::Run_CLI_Command(arg.c_str());  // TWRP accesible
++	operation_end(op_status);
+ 	return 0;
+ }
+ 

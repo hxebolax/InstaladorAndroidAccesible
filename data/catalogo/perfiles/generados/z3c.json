@@ -1,0 +1,80 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "z3c",
+	"fabricante": "Sony",
+	"nombre": "Sony Xperia Z3 Compact",
+	"alias_codename": [
+		"z3c"
+	],
+	"modelos": [
+		"D5803",
+		"D5833"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8974AC Snapdragon 801",
+	"lanzamiento": "2014-09-04",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/z3c.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/sony/sonyxperiaz3compact.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "18.1",
+			"versiones": [
+				"16.0",
+				"17.1",
+				"18.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/z3c"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "codigo",
+		"explicacion": "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web",
+		"requiere_ajuste_oem": false,
+		"borra_datos": true,
+		"nota": "Sony: pida el código en la web de desbloqueo de Sony con el IMEI del teléfono; la aplicación lo envía como «oem unlock 0xCÓDIGO»."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsado Volumen arriba y conecte el cable USB. La luz de notificaciones debería ponerse azul.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Siga pulsando los dos botones hasta que el teléfono vibre; después suéltelos.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Sony Xperia Z3 Compact",
+		"oem": "Sony",
+		"downloadfolder": "z3c",
+		"supportstatus": "Current",
+		"maintainer": "someone755",
+		"pagina": "https://twrp.me/sony/sonyxperiaz3compact.html"
+	}
+}

@@ -1,0 +1,63 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "land",
+	"fabricante": "Xiaomi",
+	"nombre": "Xiaomi Redmi 3S / 3X",
+	"alias_codename": [
+		"land"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8937 Snapdragon 430",
+	"lanzamiento": "2016-06",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/land.yml",
+		"fuentes_adicionales": [],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "16.0",
+			"versiones": [
+				"14.1",
+				"15.1",
+				"16.0"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/land"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "externo",
+		"explicacion": "con la herramienta del fabricante, antes de usar esta aplicación",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Desbloquee el bootloader antes con la herramienta oficial del fabricante; la aplicación sigue desde un bootloader desbloqueado."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Siga pulsando los dos botones hasta que aparezca en pantalla «FASTBOOT» (el teléfono suele vibrar antes); después suéltelos.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba, Volumen abajo y encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": []
+}

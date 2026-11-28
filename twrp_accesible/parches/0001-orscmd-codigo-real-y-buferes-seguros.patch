@@ -1,0 +1,67 @@
+--- a/orscmd/orscmd.cpp
++++ b/orscmd/orscmd.cpp
+@@ -129,17 +129,30 @@
+ 		return do_getcap(argv[2]);
+ 	}
+ 
+-	sprintf(command, "%s", argv[1]);
+-	for (index = 2; index < argc; index++) {
+-		sprintf(command, "%s %s", command, argv[index]);
++	// TWRP accesible: la orden se compone sin solapar origen y destino
++	// (el sprintf original usaba el mismo búfer: comportamiento indefinido).
++	memset(command, 0, sizeof(command));
++	size_t usado = (size_t) snprintf(command, sizeof(command), "%s", argv[1]);
++	for (index = 2; index < argc && usado < sizeof(command) - 1; index++) {
++		usado += (size_t) snprintf(command + usado, sizeof(command) - usado, " %s", argv[index]);
+ 	}
+ 
+ 	write_fd = open(ORS_INPUT_FILE, O_WRONLY);
+ 	if (write_fd < 0) {
+ 		printf("TWRP does not appear to be running. Waiting for TWRP to start . . .\n");
+ 		printf("Press CTRL + C to quit.\n");
+-		while (write_fd < 0)
++		// TWRP accesible: espera con pausa y tiempo máximo (60 s) en vez de un
++		// bucle activo infinito, para que el PC detecte que TWRP no responde.
++		int intentos = 0;
++		while (write_fd < 0 && intentos < 600) {
++			usleep(100000);
+ 			write_fd = open(ORS_INPUT_FILE, O_WRONLY);
++			intentos++;
++		}
++		if (write_fd < 0) {
++			printf("__TWRC__=124\n");
++			return 124;
++		}
+ 	}
+ 	if (write(write_fd, command, sizeof(command)) != sizeof(command)) {
+ 		printf("Error sending command.\n");
+@@ -151,14 +164,25 @@
+ 		printf("Unable to open %s for read.\n", ORS_OUTPUT_FILE);
+ 		return -1;
+ 	}
++	// TWRP accesible: se lee sin pisar los dos últimos bytes de cada bloque y
++	// se devuelve como código de salida el resultado real (__TWRC__=n).
++	int codigo = 0;
++	char cola[64] = {0};
++	ssize_t leidos;
+ 	memset(&result, 0, sizeof(result));
+-	while (read(read_fd, &result, sizeof(result)) > 0) {
+-		result[510] = '\n';
+-		result[511] = '\0';
++	while ((leidos = read(read_fd, &result, sizeof(result) - 1)) > 0) {
++		result[leidos] = '\0';
+ 		printf("%s", result);
++		char unido[sizeof(cola) + sizeof(result)];
++		snprintf(unido, sizeof(unido), "%s%s", cola, result);
++		const char *marca = strstr(unido, "__TWRC__=");
++		if (marca != NULL)
++			codigo = atoi(marca + 9);
++		size_t largo = strlen(unido);
++		snprintf(cola, sizeof(cola), "%s", largo > sizeof(cola) - 1 ? unido + largo - (sizeof(cola) - 1) : unido);
+ 		memset(&result, 0, sizeof(result));
+ 	}
+ 	close(write_fd);
+ 	close(read_fd);
+-	return 0;
++	return codigo;
+ }

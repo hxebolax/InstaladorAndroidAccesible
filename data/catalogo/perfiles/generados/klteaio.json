@@ -1,0 +1,67 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "klteaio",
+	"fabricante": "Samsung",
+	"nombre": "Samsung Galaxy S5 LTE (G900AZ/S902L)",
+	"alias_codename": [
+		"klteaio"
+	],
+	"modelos": [
+		"SM-G900AZ",
+		"SM-S902L"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8974AC Snapdragon 801",
+	"lanzamiento": "2014-04-11",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/klteaio.yml",
+		"fuentes_adicionales": [],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "18.1",
+			"versiones": [
+				"18.1"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/klteaio"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "samsung",
+		"explicacion": "solo hay que activar «Desbloqueo OEM» en Opciones para desarrolladores (Samsung no tiene orden de desbloqueo)",
+		"requiere_ajuste_oem": false,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo, Inicio y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba, Inicio y encendido. Cuando aparezca el texto azul, suelte los botones.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"EXPERIMENTAL: no se ha probado todavía con ningún Samsung real; hay que aceptarlo expresamente en el asistente.",
+		"Necesita el controlador USB de Samsung en Windows.",
+		"Tras escribir el recovery hay que forzar el reinicio con los botones; la aplicación avisa por voz del momento exacto."
+	]
+}

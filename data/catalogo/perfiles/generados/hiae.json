@@ -1,0 +1,78 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "hiae",
+	"fabricante": "HTC",
+	"nombre": "HTC One A9",
+	"alias_codename": [
+		"hiae"
+	],
+	"modelos": [
+		"2PQ9120",
+		"2PQ9100"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8952 Snapdragon 617",
+	"lanzamiento": "2015-10-20",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/hiae.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/htc/htconea9.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "15.1",
+			"versiones": [
+				"15.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/hiae"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "externo",
+		"explicacion": "con la herramienta del fabricante, antes de usar esta aplicación",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Desbloquee el bootloader antes con la herramienta oficial del fabricante; la aplicación sigue desde un bootloader desbloqueado."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo, Inicio y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido hasta que aparezca el bootloader; después suéltelos. Con las teclas de volumen vaya hasta «RECOVERY» y pulse encendido para elegirlo.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "HTC One A9",
+		"oem": "HTC",
+		"downloadfolder": "hiae",
+		"supportstatus": "Current",
+		"maintainer": "Captain_Throwback",
+		"pagina": "https://twrp.me/htc/htconea9.html"
+	}
+}

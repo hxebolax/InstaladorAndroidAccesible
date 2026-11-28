@@ -1,0 +1,82 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "polaris",
+	"fabricante": "Xiaomi",
+	"nombre": "Xiaomi Mi MIX 2S",
+	"alias_codename": [
+		"polaris"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "Qualcomm SDM845 Snapdragon 845",
+	"lanzamiento": "2018-04",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/polaris.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/xiaomi/xiaomimimix2s.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "22.2",
+			"versiones": [
+				"16.0",
+				"17.1",
+				"18.1",
+				"19.1",
+				"20",
+				"21",
+				"22.1",
+				"22.2"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/polaris"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "externo",
+		"explicacion": "con la herramienta del fabricante, antes de usar esta aplicación",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Desbloquee el bootloader antes con la herramienta oficial del fabricante; la aplicación sigue desde un bootloader desbloqueado."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Siga pulsando los dos botones hasta que aparezca en pantalla «FASTBOOT» (el teléfono suele vibrar antes); después suéltelos.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido. Siga pulsando los dos botones hasta que aparezca el logotipo «MI»; después suéltelos.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Xiaomi Mi Mix 2S",
+		"oem": "Xiaomi",
+		"downloadfolder": "polaris",
+		"supportstatus": "Current",
+		"maintainer": "notsyncing, simonsmh",
+		"pagina": "https://twrp.me/xiaomi/xiaomimimix2s.html"
+	}
+}

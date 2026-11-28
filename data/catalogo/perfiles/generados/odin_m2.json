@@ -1,0 +1,66 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "odin_m2",
+	"fabricante": "AYN",
+	"nombre": "AYN Odin (M2)",
+	"alias_codename": [
+		"odin_m2"
+	],
+	"modelos": [
+		"odin_m2"
+	],
+	"tipo": "Handheld game console",
+	"soc": "Qualcomm SDM845 Snapdragon 845",
+	"lanzamiento": "2022",
+	"arquitectura": "arm64",
+	"ab": true,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/odin_m2.yml",
+		"fuentes_adicionales": [],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "22.2",
+			"versiones": [
+				"22.2"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/odin_m2"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "ninguno",
+		"explicacion": "el bootloader viene desbloqueado",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Después, en el menú, elija «Recovery Mode» (la aplicación prueba antes a entrar sola por USB).",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "boot",
+		"previas": [
+			"dtbo"
+		],
+		"entrada": "fastboot_menu"
+	},
+	"avisos": [
+		"Si el bootloader no acepta «fastboot reboot recovery», se entra al recovery con el menú del bootloader (unas 3 pulsaciones)."
+	]
+}

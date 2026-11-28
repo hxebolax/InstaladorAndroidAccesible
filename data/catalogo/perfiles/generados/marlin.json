@@ -1,0 +1,97 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "marlin",
+	"fabricante": "Google",
+	"nombre": "Google Pixel XL",
+	"alias_codename": [
+		"marlin"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8996 Pro Snapdragon 821",
+	"lanzamiento": "2016-10",
+	"arquitectura": "arm64",
+	"ab": true,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/marlin.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/google/googlepixelxl.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "22.2",
+			"versiones": [
+				"15.1",
+				"16.0",
+				"17.1",
+				"18.1",
+				"20",
+				"21",
+				"22.1",
+				"22.2"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/marlin"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "flashing unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot flashing unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"guia": "desbloqueo_pixel"
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Después, en el menú, elija «Recovery Mode» (la aplicación prueba antes a entrar sola por USB).",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "boot",
+		"previas": [],
+		"entrada": "fastboot_menu"
+	},
+	"guias": {
+		"desbloqueo_pixel": {
+			"titulo": "Confirmar el desbloqueo del bootloader en el Pixel",
+			"estado": "pendiente_validar",
+			"origen": "Pantalla de desbloqueo de los Pixel (documentación de Google y de GrapheneOS): dos opciones; al empezar está elegida la de no desbloquear. No confirmado en cada modelo.",
+			"pasos": [
+				"El teléfono muestra ahora un aviso de desbloqueo con dos opciones: no desbloquear (elegida al principio) y desbloquear.",
+				"Pulse una vez Volumen abajo para pasar a «Unlock the bootloader» (desbloquear).",
+				"Pulse una vez el botón de encendido para confirmar. El teléfono se borra y vuelve al modo fastboot.",
+				"Si se equivoca y confirma no desbloquear, no pasa nada: la aplicación lo detectará y podrá repetirlo."
+			],
+			"si_falla": "Si en un minuto no cambia nada, pulse Volumen arriba una vez y después encendido."
+		}
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP.",
+		"Si el bootloader no acepta «fastboot reboot recovery», se entra al recovery con el menú del bootloader (unas 3 pulsaciones)."
+	],
+	"twrp": {
+		"nombre": "Google Pixel XL",
+		"oem": "Google",
+		"downloadfolder": "marlin",
+		"supportstatus": "Current",
+		"maintainer": "bigbiff, Dees_Troy",
+		"pagina": "https://twrp.me/google/googlepixelxl.html"
+	}
+}

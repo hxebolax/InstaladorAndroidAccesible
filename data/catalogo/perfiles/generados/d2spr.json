@@ -1,0 +1,76 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "d2spr",
+	"fabricante": "Samsung",
+	"nombre": "Samsung Galaxy S III (Sprint)",
+	"alias_codename": [
+		"d2spr"
+	],
+	"modelos": [
+		"SPH-L710"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8960 Snapdragon S4 Plus",
+	"lanzamiento": "2012-06-28",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/d2spr.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/samsung/samsunggalaxys3sprint.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "14.1",
+			"versiones": [
+				"14.1"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/d2spr"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "samsung",
+		"explicacion": "solo hay que activar «Desbloqueo OEM» en Opciones para desarrolladores (Samsung no tiene orden de desbloqueo)",
+		"requiere_ajuste_oem": false,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Inicio, Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba, Inicio y encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"EXPERIMENTAL: no se ha probado todavía con ningún Samsung real; hay que aceptarlo expresamente en el asistente.",
+		"Necesita el controlador USB de Samsung en Windows.",
+		"Tras escribir el recovery hay que forzar el reinicio con los botones; la aplicación avisa por voz del momento exacto."
+	],
+	"twrp": {
+		"nombre": "Samsung Galaxy S3 Sprint",
+		"oem": "Samsung",
+		"downloadfolder": "d2spr",
+		"supportstatus": "Current",
+		"maintainer": "None",
+		"pagina": "https://twrp.me/samsung/samsunggalaxys3sprint.html"
+	}
+}

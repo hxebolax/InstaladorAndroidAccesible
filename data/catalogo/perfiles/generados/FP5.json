@@ -1,0 +1,92 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "FP5",
+	"fabricante": "Fairphone",
+	"nombre": "Fairphone 5",
+	"alias_codename": [
+		"FP5"
+	],
+	"modelos": [
+		"FP5"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm Dragonwing™ QCM6490 (QCM6490)",
+	"lanzamiento": "2023-08",
+	"arquitectura": "arm64",
+	"ab": true,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/FP5.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/fairphone/fairphone5.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "24.0",
+			"versiones": [
+				"21",
+				"22.1",
+				"22.2",
+				"23.0",
+				"23.2",
+				"24.0"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/FP5"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "codigo",
+		"explicacion": "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Fairphone: pida el código de desbloqueo en la web de Fairphone."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. después elija «Recovery mode» con las teclas de volumen y confirme con encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "vendor_boot",
+		"previas": [
+			"boot",
+			"dtbo"
+		],
+		"entrada": "fastboot_menu"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP.",
+		"Si el bootloader no acepta «fastboot reboot recovery», se entra al recovery con el menú del bootloader (unas 3 pulsaciones)."
+	],
+	"firmware": {
+		"android_requerido": "14/15",
+		"incluido_en_rom": true,
+		"descripcion": "LineageOS para este teléfono necesita el firmware del fabricante de Android 14/15 instalado antes (no se aplica a GrapheneOS, que trae el suyo).",
+		"aviso_si_desconocido": "No se puede confirmar el firmware. Si el teléfono tiene el sistema original del fabricante con Android 14/15, es el correcto."
+	},
+	"twrp": {
+		"nombre": "Fairphone 5",
+		"oem": "Fairphone",
+		"downloadfolder": "FP5",
+		"supportstatus": "Current",
+		"maintainer": "z3ntu",
+		"pagina": "https://twrp.me/fairphone/fairphone5.html"
+	}
+}

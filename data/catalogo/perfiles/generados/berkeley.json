@@ -1,0 +1,82 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "berkeley",
+	"fabricante": "Huawei",
+	"nombre": "Huawei Honor View 10",
+	"alias_codename": [
+		"berkeley"
+	],
+	"modelos": [
+		"BKL-AL00",
+		"BKL-AL10",
+		"BKL-AL20",
+		"BKL-L09",
+		"BKL-TL10",
+		"BKL-TL20"
+	],
+	"tipo": "phone",
+	"soc": "HiSilicon Kirin 970",
+	"lanzamiento": "2018-01",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/berkeley.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/huawei/huaweihonorview10.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "16.0",
+			"versiones": [
+				"16.0"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/berkeley"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "externo",
+		"explicacion": "con la herramienta del fabricante, antes de usar esta aplicación",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Desbloquee el bootloader antes con la herramienta oficial del fabricante; la aplicación sigue desde un bootloader desbloqueado."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Huawei Honor View 10",
+		"oem": "Huawei",
+		"downloadfolder": "berkeley",
+		"supportstatus": "Current",
+		"maintainer": "Dees_Troy",
+		"pagina": "https://twrp.me/huawei/huaweihonorview10.html"
+	}
+}

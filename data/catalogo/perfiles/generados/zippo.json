@@ -1,0 +1,91 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "zippo",
+	"fabricante": "Lenovo",
+	"nombre": "Lenovo Z6 Pro",
+	"alias_codename": [
+		"zippo"
+	],
+	"modelos": [
+		"L78051"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm SM8150 Snapdragon 855",
+	"lanzamiento": "2019-09-11",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/zippo.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/lenovo/lenovozippo.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "24.0",
+			"versiones": [
+				"18.1",
+				"19.1",
+				"20",
+				"21",
+				"22.1",
+				"22.2",
+				"23.0",
+				"23.2",
+				"24.0"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/zippo"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo",
+	"desbloqueo": {
+		"orden": "oem unlock-go",
+		"tipo": "codigo",
+		"explicacion": "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Lenovo: pida el archivo o código de desbloqueo en la web de Lenovo."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Siga pulsando los dos botones hasta que aparezca en pantalla «FASTBOOT» (el teléfono suele vibrar antes); después suéltelos.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Siga pulsando los dos botones hasta que aparezca en pantalla «FASTBOOT». (Texto original de la wiki, en inglés: «then select recovery mode by pressing volume button, press the power button to reboot to recovery.»)",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"firmware": {
+		"android_requerido": "11",
+		"incluido_en_rom": false,
+		"descripcion": "LineageOS para este teléfono necesita el firmware del fabricante de Android 11 instalado antes (no se aplica a GrapheneOS, que trae el suyo).",
+		"aviso_si_desconocido": "No se puede confirmar el firmware. Si el teléfono tiene el sistema original del fabricante con Android 11, es el correcto."
+	},
+	"twrp": {
+		"nombre": "Lenovo Z6 Pro",
+		"oem": "Lenovo",
+		"downloadfolder": "zippo",
+		"supportstatus": "Current",
+		"maintainer": "ThEMarD",
+		"pagina": "https://twrp.me/lenovo/lenovozippo.html"
+	}
+}

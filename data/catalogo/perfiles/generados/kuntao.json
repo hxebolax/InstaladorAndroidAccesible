@@ -1,0 +1,81 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "kuntao",
+	"fabricante": "Lenovo",
+	"nombre": "Lenovo P2",
+	"alias_codename": [
+		"kuntao"
+	],
+	"modelos": [
+		"P2a42"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8953 Snapdragon 625",
+	"lanzamiento": "2016-11",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/kuntao.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/lenovo/lenovop2a42.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "18.1",
+			"versiones": [
+				"14.1",
+				"15.1",
+				"16.0",
+				"17.1",
+				"18.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/kuntao"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "codigo",
+		"explicacion": "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Lenovo: pida el archivo o código de desbloqueo en la web de Lenovo."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba, Volumen abajo y encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Lenovo P2a42",
+		"oem": "Lenovo",
+		"downloadfolder": "kuntao",
+		"supportstatus": "Current",
+		"maintainer": "Darshan M. (darshan1205)",
+		"pagina": "https://twrp.me/lenovo/lenovop2a42.html"
+	}
+}

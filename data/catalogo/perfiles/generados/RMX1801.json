@@ -1,0 +1,78 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "RMX1801",
+	"fabricante": "Realme",
+	"nombre": "Realme 2 Pro",
+	"alias_codename": [
+		"RMX1801"
+	],
+	"modelos": [
+		"RMX1801"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm SDM660 Snapdragon 660",
+	"lanzamiento": "2018-10-11",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/RMX1801.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/oppo/realme2pro.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "17.1",
+			"versiones": [
+				"16.0",
+				"17.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/RMX1801"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "externo",
+		"explicacion": "con la herramienta del fabricante, antes de usar esta aplicación",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Desbloquee el bootloader antes con la herramienta oficial del fabricante; la aplicación sigue desde un bootloader desbloqueado."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba, Volumen abajo y encendido. Muévase entre los modos con las teclas de volumen y elija con el botón de encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba, Volumen abajo y encendido. Muévase entre los modos con las teclas de volumen y elija con el botón de encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Realme 2 Pro",
+		"oem": "Oppo",
+		"downloadfolder": "RMX1801",
+		"supportstatus": "Not supported",
+		"maintainer": "None",
+		"pagina": "https://twrp.me/oppo/realme2pro.html"
+	}
+}

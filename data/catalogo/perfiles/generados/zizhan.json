@@ -1,0 +1,76 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "zizhan",
+	"fabricante": "Xiaomi",
+	"nombre": "Xiaomi MIX Fold 2",
+	"alias_codename": [
+		"zizhan"
+	],
+	"modelos": [
+		"22061218C"
+	],
+	"tipo": "foldable",
+	"soc": "Qualcomm SM8475 Snapdragon 8+ Gen1",
+	"lanzamiento": "2022-08-11",
+	"arquitectura": "arm64",
+	"ab": true,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/zizhan.yml",
+		"fuentes_adicionales": [],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "24.0",
+			"versiones": [
+				"22.2",
+				"23.0",
+				"23.2",
+				"24.0"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/zizhan"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "externo",
+		"explicacion": "con la herramienta del fabricante, antes de usar esta aplicación",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Desbloquee el bootloader antes con la herramienta oficial del fabricante; la aplicación sigue desde un bootloader desbloqueado."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. Siga pulsando los dos botones hasta que aparezca en pantalla «FASTBOOT» (el teléfono suele vibrar antes); después suéltelos.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido. Siga pulsando los dos botones hasta que aparezca el logotipo «MI»; después suéltelos.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [
+			"boot",
+			"dtbo",
+			"vendor_boot"
+		],
+		"entrada": "fastboot_reboot"
+	},
+	"avisos": [],
+	"firmware": {
+		"android_requerido": "15",
+		"incluido_en_rom": true,
+		"descripcion": "LineageOS para este teléfono necesita el firmware del fabricante de Android 15 instalado antes (no se aplica a GrapheneOS, que trae el suyo).",
+		"aviso_si_desconocido": "No se puede confirmar el firmware. Si el teléfono tiene el sistema original del fabricante con Android 15, es el correcto."
+	}
+}

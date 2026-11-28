@@ -1,0 +1,77 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "nx609j",
+	"fabricante": "Nubia",
+	"nombre": "Nubia Red Magic",
+	"alias_codename": [
+		"nx609j"
+	],
+	"modelos": [
+		"NX609J"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8998 Snapdragon 835",
+	"lanzamiento": "2018-04",
+	"arquitectura": "arm64",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/nx609j.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/nubia/nubianx609j.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "21",
+			"versiones": [
+				"20",
+				"21"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/nx609j"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem nubia_unlock NUBIA_NX609J",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem nubia_unlock NUBIA_NX609J» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Nubia ZTE 红魔电竞游戏手机 (Red Magic)",
+		"oem": "Nubia",
+		"downloadfolder": "nx609j",
+		"supportstatus": "Current",
+		"maintainer": "youyim, Captain_Throwback",
+		"pagina": "https://twrp.me/nubia/nubianx609j.html"
+	}
+}

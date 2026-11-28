@@ -1,0 +1,81 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "cheryl",
+	"fabricante": "Razer",
+	"nombre": "Razer Phone",
+	"alias_codename": [
+		"cheryl"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "Qualcomm MSM8998 Snapdragon 835",
+	"lanzamiento": "2017-11",
+	"arquitectura": "arm64",
+	"ab": true,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/cheryl.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/razer/razerphone.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "22.2",
+			"versiones": [
+				"16.0",
+				"17.1",
+				"18.1",
+				"19.1",
+				"20",
+				"21",
+				"22.1",
+				"22.2"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/cheryl"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsado Volumen abajo y conecte el cable USB. (Texto original de la wiki, en inglés: «Keep holding until the word \"Download\" appears on the screen, then release.»)",
+		"recovery": "Con el teléfono apagado, mantenga pulsado Volumen arriba y conecte el cable USB. (Texto original de la wiki, en inglés: «Keep holding until the \"Razer\" logo appears on the screen, then release.»)",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "boot",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Razer Phone (cheryl)",
+		"oem": "Razer",
+		"downloadfolder": "cheryl",
+		"supportstatus": "Current",
+		"maintainer": "baolong24",
+		"pagina": "https://twrp.me/razer/razerphone.html"
+	}
+}

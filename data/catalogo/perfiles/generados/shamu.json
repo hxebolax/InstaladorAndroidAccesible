@@ -1,0 +1,93 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "shamu",
+	"fabricante": "Google",
+	"nombre": "Google Nexus 6",
+	"alias_codename": [
+		"shamu"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "Qualcomm APQ8084 Snapdragon 805",
+	"lanzamiento": "2014-10-29",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/shamu.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/motorola/motorolanexus6.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "18.1",
+			"versiones": [
+				"14.1",
+				"15.1",
+				"16.0",
+				"17.1",
+				"18.1"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/shamu"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"guia": "desbloqueo_pixel"
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsado Volumen abajo mientras arranca.",
+		"recovery": "Con el teléfono apagado, mantenga pulsado Volumen abajo mientras arranca. (Texto original de la wiki, en inglés: «Then use the menu to select Recovery.»)",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"guias": {
+		"desbloqueo_pixel": {
+			"titulo": "Confirmar el desbloqueo del bootloader en el Pixel",
+			"estado": "pendiente_validar",
+			"origen": "Pantalla de desbloqueo de los Pixel (documentación de Google y de GrapheneOS): dos opciones; al empezar está elegida la de no desbloquear. No confirmado en cada modelo.",
+			"pasos": [
+				"El teléfono muestra ahora un aviso de desbloqueo con dos opciones: no desbloquear (elegida al principio) y desbloquear.",
+				"Pulse una vez Volumen abajo para pasar a «Unlock the bootloader» (desbloquear).",
+				"Pulse una vez el botón de encendido para confirmar. El teléfono se borra y vuelve al modo fastboot.",
+				"Si se equivoca y confirma no desbloquear, no pasa nada: la aplicación lo detectará y podrá repetirlo."
+			],
+			"si_falla": "Si en un minuto no cambia nada, pulse Volumen arriba una vez y después encendido."
+		}
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Motorola Nexus 6",
+		"oem": "Motorola",
+		"downloadfolder": "shamu",
+		"supportstatus": "Current",
+		"maintainer": "Dees_Troy",
+		"pagina": "https://twrp.me/motorola/motorolanexus6.html"
+	}
+}

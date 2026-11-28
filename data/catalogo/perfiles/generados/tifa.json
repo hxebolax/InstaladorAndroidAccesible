@@ -1,0 +1,63 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "tifa",
+	"fabricante": "SDMC",
+	"nombre": "SDMC DV9135",
+	"alias_codename": [
+		"tifa"
+	],
+	"modelos": [],
+	"tipo": "Set top box",
+	"soc": "Amlogic S905Y4",
+	"lanzamiento": "2022",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/tifa.yml",
+		"fuentes_adicionales": [],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "24.0",
+			"versiones": [
+				"24.0"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/tifa"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "(Texto original de la wiki, en inglés: «With USB Debugging turned on in Developer Options, connect the device to your host machine and run `adb reboot fastboot`.»)",
+		"recovery": "(Texto original de la wiki, en inglés: «With the device powered off and unplugged, power on the device while holding the USB Boot Button (the hole between two USB ports) until the device boots to LineageOS recovery.»)",
+		"traduccion_completa": false
+	},
+	"recovery": {
+		"particion": "vendor_boot",
+		"previas": [
+			"boot",
+			"dtbo"
+		],
+		"entrada": "teclas"
+	},
+	"avisos": []
+}

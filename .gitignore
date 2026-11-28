@@ -1,0 +1,41 @@
+# Material de trabajo del autor (investigación, clones de referencia, claves): NUNCA se sube.
+adjuntos/
+
+# Entorno virtual y artefactos de Python.
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Compilación y empaquetado.
+build/
+dist/
+
+# Claves de firma de las actualizaciones (la privada NUNCA se versiona).
+tools/claves/
+*.key
+
+# Datos generados en data/ al usar la aplicación: personales, nunca se versionan.
+# Lo que SÍ se versiona de data/: catalogo/, docs/, locales/ (los .po), icons/, sounds/, plugins/.
+data/config/
+data/logs/
+data/db/
+data/cache/
+data/temp/
+data/sessions/
+data/backups/
+data/downloads/
+data/adb/
+data/tools/
+
+# Binarios de terceros: se descargan al compilar con tools/preparar_binarios.py.
+data/bin/platform-tools/
+data/bin/samloader/
+
+# Catálogos compilados de traducción: se generan con tools/compilar_traducciones.py.
+data/locales/**/*.mo
+# Datos personales de la versión compilada apartados mientras se recompila
+conservado_de_build/

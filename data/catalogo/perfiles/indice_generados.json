@@ -1,0 +1,4411 @@
+{
+	"esquema": 1,
+	"generado": "2026-11-28",
+	"nota": "Índice de los perfiles generados (tools/generar_perfiles.py).",
+	"dispositivos": [
+		{
+			"codename": "G",
+			"fabricante": "10.or",
+			"nombre": "10.or G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "tungsten",
+			"fabricante": "Amazon",
+			"nombre": "Amazon Fire HD 10 (2023)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "sunstone",
+			"fabricante": "Amazon",
+			"nombre": "Amazon Fire Max 11",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "peach",
+			"fabricante": "ARK",
+			"nombre": "ARK Benefit A3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "I001D",
+			"fabricante": "ASUS",
+			"nombre": "ASUS ROG Phone 2 (ZS660KL)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "obiwan",
+			"fabricante": "ASUS",
+			"nombre": "ASUS ROG Phone 3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "Z00A",
+			"fabricante": "ASUS",
+			"nombre": "ASUS Zenfone 2 (1080p)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "Z008",
+			"fabricante": "ASUS",
+			"nombre": "ASUS Zenfone 2 (720p)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "Z00D",
+			"fabricante": "ASUS",
+			"nombre": "ASUS Zenfone 2 (ZE500CL)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "Z00L",
+			"fabricante": "ASUS",
+			"nombre": "ASUS Zenfone 2 Laser (720p)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "zenfone3",
+			"fabricante": "ASUS",
+			"nombre": "ASUS Zenfone 3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "Z01R",
+			"fabricante": "ASUS",
+			"nombre": "ASUS Zenfone 5Z (ZS620KL)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "I01WD",
+			"fabricante": "ASUS",
+			"nombre": "ASUS Zenfone 6 (ZS630KL)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "sake",
+			"fabricante": "ASUS",
+			"nombre": "ASUS ZenFone 8",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "X00P",
+			"fabricante": "ASUS",
+			"nombre": "ASUS Zenfone Max M1",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "X01AD",
+			"fabricante": "ASUS",
+			"nombre": "ASUS Zenfone Max M2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "X00TD",
+			"fabricante": "ASUS",
+			"nombre": "ASUS Zenfone Max Pro M1",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "X01BD",
+			"fabricante": "ASUS",
+			"nombre": "ASUS Zenfone Max Pro M2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "P024",
+			"fabricante": "ASUS",
+			"nombre": "ASUS ZenPad 8.0 (Z380KL)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "odin_m0",
+			"fabricante": "AYN",
+			"nombre": "AYN Odin (M0)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "odin_m2",
+			"fabricante": "AYN",
+			"nombre": "AYN Odin (M2)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "odin2",
+			"fabricante": "AYN",
+			"nombre": "AYN Odin 2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "odin3",
+			"fabricante": "AYN",
+			"nombre": "AYN Odin 3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "odin2mini",
+			"fabricante": "AYN",
+			"nombre": "AYN Odin2 Mini",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "odin2portal",
+			"fabricante": "AYN",
+			"nombre": "AYN Odin2 Portal",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "odin2thor",
+			"fabricante": "AYN",
+			"nombre": "AYN Thor",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "piccolo",
+			"fabricante": "BQ",
+			"nombre": "BQ Aquaris M5",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "chaozu",
+			"fabricante": "BQ",
+			"nombre": "BQ Aquaris U",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "tenshi",
+			"fabricante": "BQ",
+			"nombre": "BQ Aquaris U Plus",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "bardock",
+			"fabricante": "BQ",
+			"nombre": "BQ Aquaris X",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "bardockpro",
+			"fabricante": "BQ",
+			"nombre": "BQ Aquaris X Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "zangya",
+			"fabricante": "BQ",
+			"nombre": "BQ Aquaris X2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "zangyapro",
+			"fabricante": "BQ",
+			"nombre": "BQ Aquaris X2 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "paella",
+			"fabricante": "BQ",
+			"nombre": "BQ Aquaris X5",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "gohan",
+			"fabricante": "BQ",
+			"nombre": "BQ Aquaris X5 Plus",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "jagar",
+			"fabricante": "Daylight",
+			"nombre": "Daylight DC-1",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "wade",
+			"fabricante": "Dynalink",
+			"nombre": "Dynalink TV Box 4K (2021)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "mata",
+			"fabricante": "Essential",
+			"nombre": "Essential PH-1",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "pro1",
+			"fabricante": "F(x)tec",
+			"nombre": "F(x)tec Pro¹",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "pro1x",
+			"fabricante": "F(x)tec",
+			"nombre": "F(x)tec Pro¹ X",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "FP2",
+			"fabricante": "Fairphone",
+			"nombre": "Fairphone 2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "FP4",
+			"fabricante": "Fairphone",
+			"nombre": "Fairphone 4",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "FP5",
+			"fabricante": "Fairphone",
+			"nombre": "Fairphone 5",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "FP6",
+			"fabricante": "Fairphone",
+			"nombre": "Fairphone The Fairphone (Gen. 6)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "nicepool",
+			"fabricante": "Freebox",
+			"nombre": "Freebox Pop / TV (Broadcom Wi-Fi/Bluetooth)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "nicepool_rtk",
+			"fabricante": "Freebox",
+			"nombre": "Freebox Pop / TV (Realtek Wi-Fi/Bluetooth)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "beast",
+			"fabricante": "Google",
+			"nombre": "Google ADT-2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "deadpool",
+			"fabricante": "Google",
+			"nombre": "Google ADT-3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "seed",
+			"fabricante": "Google",
+			"nombre": "Google Android One 2nd Gen",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "sabrina",
+			"fabricante": "Google",
+			"nombre": "Google Chromecast with Google TV (4K)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "maguro",
+			"fabricante": "Google",
+			"nombre": "Google Galaxy Nexus GSM",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "toroplus",
+			"fabricante": "Google",
+			"nombre": "Google Galaxy Nexus LTE (Sprint)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "toro",
+			"fabricante": "Google",
+			"nombre": "Google Galaxy Nexus LTE (Verizon)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "baracus",
+			"fabricante": "Google",
+			"nombre": "Google Jamboard [Android TV]",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "baracus_tab",
+			"fabricante": "Google",
+			"nombre": "Google Jamboard [Tablet]",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "manta",
+			"fabricante": "Google",
+			"nombre": "Google Nexus 10",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "mako",
+			"fabricante": "Google",
+			"nombre": "Google Nexus 4",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "hammerhead",
+			"fabricante": "Google",
+			"nombre": "Google Nexus 5",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "bullhead",
+			"fabricante": "Google",
+			"nombre": "Google Nexus 5X",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "shamu",
+			"fabricante": "Google",
+			"nombre": "Google Nexus 6",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "angler",
+			"fabricante": "Google",
+			"nombre": "Google Nexus 6P",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "flo",
+			"fabricante": "Google",
+			"nombre": "Google Nexus 7 (Wi-Fi, 2013 version)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "deb",
+			"fabricante": "Google",
+			"nombre": "Google Nexus 7 2013 (LTE)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "debx",
+			"fabricante": "Google",
+			"nombre": "Google Nexus 7 2013 (LTE, Repartitioned)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "flox",
+			"fabricante": "Google",
+			"nombre": "Google Nexus 7 2013 (Wi-Fi, Repartitioned)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "flounder_lte",
+			"fabricante": "Google",
+			"nombre": "Google Nexus 9 (LTE)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "flounder",
+			"fabricante": "Google",
+			"nombre": "Google Nexus 9 (Wi-Fi)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "fugu",
+			"fabricante": "Google",
+			"nombre": "Google Nexus Player",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "sailfish",
+			"fabricante": "Google",
+			"nombre": "Google Pixel",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "frankel",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 10",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "blazer",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 10 Pro",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "rango",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 10 Pro Fold",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "mustang",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 10 Pro XL",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "stallion",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 10a",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "walleye",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "taimen",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 2 XL",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "blueline",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "crosshatch",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 3 XL",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "sargo",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 3a",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "bonito",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 3a XL",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "flame",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 4",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "coral",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 4 XL",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "sunfish",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 4a",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "bramble",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 4a 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "redfin",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 5",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "barbet",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 5a",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "oriole",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 6",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "raven",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 6 Pro",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "bluejay",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 6a",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "panther",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 7",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "cheetah",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 7 Pro",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "lynx",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 7a",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "shiba",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 8",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "husky",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 8 Pro",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "akita",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 8a",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "tokay",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 9",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "caiman",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 9 Pro",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "comet",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 9 Pro Fold",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "komodo",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 9 Pro XL",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "tegu",
+			"fabricante": "Google",
+			"nombre": "Google Pixel 9a",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "dragon",
+			"fabricante": "Google",
+			"nombre": "Google Pixel C",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "felix",
+			"fabricante": "Google",
+			"nombre": "Google Pixel Fold",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "tangorpro",
+			"fabricante": "Google",
+			"nombre": "Google Pixel Tablet",
+			"sistemas": [
+				"LineageOS",
+				"GrapheneOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "marlin",
+			"fabricante": "Google",
+			"nombre": "Google Pixel XL",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "pme",
+			"fabricante": "HTC",
+			"nombre": "HTC 10",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "m7",
+			"fabricante": "HTC",
+			"nombre": "HTC One (GSM)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "m8",
+			"fabricante": "HTC",
+			"nombre": "HTC One (M8)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "m8d",
+			"fabricante": "HTC",
+			"nombre": "HTC One (M8) Dual SIM",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "m7vzw",
+			"fabricante": "HTC",
+			"nombre": "HTC One (Verizon)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "hiae",
+			"fabricante": "HTC",
+			"nombre": "HTC One A9",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "himaul",
+			"fabricante": "HTC",
+			"nombre": "HTC One M9 (GSM)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "himawl",
+			"fabricante": "HTC",
+			"nombre": "HTC One M9 (Verizon)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "t6",
+			"fabricante": "HTC",
+			"nombre": "HTC One Max (GSM)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "t6vzw",
+			"fabricante": "HTC",
+			"nombre": "HTC One Max (Verizon)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "mt2",
+			"fabricante": "Huawei",
+			"nombre": "Huawei Ascend Mate 2 4G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "che10",
+			"fabricante": "Huawei",
+			"nombre": "Huawei Honor 4x (China Telecom)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "kiwi",
+			"fabricante": "Huawei",
+			"nombre": "Huawei Honor 5X",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "berkeley",
+			"fabricante": "Huawei",
+			"nombre": "Huawei Honor View 10",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "figo",
+			"fabricante": "Huawei",
+			"nombre": "Huawei P Smart",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "anne",
+			"fabricante": "Huawei",
+			"nombre": "Huawei P20 Lite",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "charlotte",
+			"fabricante": "Huawei",
+			"nombre": "Huawei P20 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "s2",
+			"fabricante": "LeEco",
+			"nombre": "LeEco Le 2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "x2",
+			"fabricante": "LeEco",
+			"nombre": "LeEco Le Max2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "kuntao",
+			"fabricante": "Lenovo",
+			"nombre": "Lenovo P2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "kingdom",
+			"fabricante": "Lenovo",
+			"nombre": "Lenovo Vibe Z2 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "YTX703L",
+			"fabricante": "Lenovo",
+			"nombre": "Lenovo Yoga Tab 3 Plus LTE",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "YTX703F",
+			"fabricante": "Lenovo",
+			"nombre": "Lenovo Yoga Tab 3 Plus Wi-Fi",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "heart",
+			"fabricante": "Lenovo",
+			"nombre": "Lenovo Z5 Pro GT",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "zippo",
+			"fabricante": "Lenovo",
+			"nombre": "Lenovo Z6 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "v521",
+			"fabricante": "LG",
+			"nombre": "LG G Pad X (T-Mobile)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "h815",
+			"fabricante": "LG",
+			"nombre": "LG G4 (International)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "h811",
+			"fabricante": "LG",
+			"nombre": "LG G4 (T-Mobile)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "h850",
+			"fabricante": "LG",
+			"nombre": "LG G5 (International)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "h830",
+			"fabricante": "LG",
+			"nombre": "LG G5 (T-Mobile)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "rs988",
+			"fabricante": "LG",
+			"nombre": "LG G5 (US Unlocked)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "h873",
+			"fabricante": "LG",
+			"nombre": "LG G6 (Canada - ENG BL)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "h870d",
+			"fabricante": "LG",
+			"nombre": "LG G6 (EU Unlocked - ENG BL)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "h870",
+			"fabricante": "LG",
+			"nombre": "LG G6 (EU Unlocked)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "h872",
+			"fabricante": "LG",
+			"nombre": "LG G6 (T-Mobile)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "us997",
+			"fabricante": "LG",
+			"nombre": "LG G6 (US Unlocked)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "betalm",
+			"fabricante": "LG",
+			"nombre": "LG G8s ThinQ",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "style3lm",
+			"fabricante": "LG",
+			"nombre": "LG Style3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "h910",
+			"fabricante": "LG",
+			"nombre": "LG V20 (AT&T)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "h990",
+			"fabricante": "LG",
+			"nombre": "LG V20 (Global)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "us996d",
+			"fabricante": "LG",
+			"nombre": "LG V20 (GSM Unlocked - DirtySanta)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "us996",
+			"fabricante": "LG",
+			"nombre": "LG V20 (GSM Unlocked)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "ls997",
+			"fabricante": "LG",
+			"nombre": "LG V20 (Sprint)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "h918",
+			"fabricante": "LG",
+			"nombre": "LG V20 (T-Mobile)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "vs995",
+			"fabricante": "LG",
+			"nombre": "LG V20 (Verizon)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "caymanslm",
+			"fabricante": "LG",
+			"nombre": "LG Velvet 4G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "bathena",
+			"fabricante": "Motorola",
+			"nombre": "Motorola defy 2021",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "maserati",
+			"fabricante": "Motorola",
+			"nombre": "Motorola DROID 4",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "targa",
+			"fabricante": "Motorola",
+			"nombre": "Motorola DROID BIONIC",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "racer",
+			"fabricante": "Motorola",
+			"nombre": "Motorola edge",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "berlin",
+			"fabricante": "Motorola",
+			"nombre": "Motorola edge 20",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pstar",
+			"fabricante": "Motorola",
+			"nombre": "Motorola edge 20 pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "berlna",
+			"fabricante": "Motorola",
+			"nombre": "Motorola edge 2021",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "avatrn",
+			"fabricante": "Motorola",
+			"nombre": "Motorola edge 2024",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "dubai",
+			"fabricante": "Motorola",
+			"nombre": "Motorola edge 30",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "miami",
+			"fabricante": "Motorola",
+			"nombre": "Motorola edge 30 neo",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "eqs",
+			"fabricante": "Motorola",
+			"nombre": "Motorola edge 30 ultra",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "lyriq",
+			"fabricante": "Motorola",
+			"nombre": "Motorola edge 40",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "manaus",
+			"fabricante": "Motorola",
+			"nombre": "Motorola edge 40 neo",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "condor",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto e",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "otus",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto e (2015)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "surnia",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto e LTE (2015)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "rhannah",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto e5 plus (XT1924-1/2/4/5)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "ahannah",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto e5 plus (XT1924-3/9)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "hannah",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto e5 plus (XT1924-6/7/8)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "falcon",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "titan",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g (2014)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "osprey",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g (2015)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "peregrine",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g 4G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "fogo",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g 5G - 2024",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "thea",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g LTE (2014)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "guamna",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g play (2021)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "borneo",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g power 2021",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "ellis",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g pure",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "denver",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g stylus 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "milanf",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g stylus 5G (2022)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "genevn",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g stylus 5G (2023)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "merlin",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g3 turbo",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "devon",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g32",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "athene",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g4",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "harpia",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g4 play",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "hawao",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g42",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "cedric",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g5",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "ibiza",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g50",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "rhode",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g52",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "montana",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g5s",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "evert",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g6 plus",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "river",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g7",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "channel",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g7 play",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "lake",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g7 plus",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "ocean",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g7 power",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "bangkk",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto g84 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "ghost",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto x",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "victara",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto x (2014)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "lux",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto x play",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "payton",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto x4",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "griffin",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto z",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "addison",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto z play",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "albus",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto z2 play",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "messi",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto z3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "beckham",
+			"fabricante": "Motorola",
+			"nombre": "Motorola moto z3 play",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "troika",
+			"fabricante": "Motorola",
+			"nombre": "Motorola one action",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "chef",
+			"fabricante": "Motorola",
+			"nombre": "Motorola one power",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "parker",
+			"fabricante": "Motorola",
+			"nombre": "Motorola one zoom",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "xt897",
+			"fabricante": "Motorola",
+			"nombre": "Motorola PHOTON Q 4G LTE",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "bronco",
+			"fabricante": "Motorola",
+			"nombre": "Motorola ThinkPhone by motorola",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "ether",
+			"fabricante": "Nextbit",
+			"nombre": "Nextbit Robin",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "PL2",
+			"fabricante": "Nokia",
+			"nombre": "Nokia 6.1 (2018)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "DRG",
+			"fabricante": "Nokia",
+			"nombre": "Nokia 6.1 Plus",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "B2N",
+			"fabricante": "Nokia",
+			"nombre": "Nokia 7 plus",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "NB1",
+			"fabricante": "Nokia",
+			"nombre": "Nokia 8",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "Spacewar",
+			"fabricante": "Nothing",
+			"nombre": "Nothing Phone (1)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "Pong",
+			"fabricante": "Nothing",
+			"nombre": "Nothing Phone (2)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "TP1803",
+			"fabricante": "Nubia",
+			"nombre": "Nubia Mini 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "nx609j",
+			"fabricante": "Nubia",
+			"nombre": "Nubia Red Magic",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "nx619j",
+			"fabricante": "Nubia",
+			"nombre": "Nubia Red Magic Mars",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "nx616j",
+			"fabricante": "Nubia",
+			"nombre": "Nubia X",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "nx563j",
+			"fabricante": "Nubia",
+			"nombre": "Nubia Z17",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "nx606j",
+			"fabricante": "Nubia",
+			"nombre": "Nubia Z18",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "nx611j",
+			"fabricante": "Nubia",
+			"nombre": "Nubia Z18 Mini",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "nx512j",
+			"fabricante": "Nubia",
+			"nombre": "Nubia Z9 Max",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "roth",
+			"fabricante": "NVIDIA",
+			"nombre": "NVIDIA Shield Portable",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "shieldtablet",
+			"fabricante": "NVIDIA",
+			"nombre": "NVIDIA Shield Tablet",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "mdarcy",
+			"fabricante": "NVIDIA",
+			"nombre": "NVIDIA Shield TV 2019 Pro [Android TV]",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "mdarcy_tab",
+			"fabricante": "NVIDIA",
+			"nombre": "NVIDIA Shield TV 2019 Pro [Tablet]",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "salami",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 11 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "waffle",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 12",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "aston",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 12R",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "dodge",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 13",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "giulia",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 13R",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "infiniti",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 15",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "fairlady",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 15T",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "oneplus2",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "cheeseburger",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 5",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "dumpling",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 5T",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "enchilada",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 6",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "guacamoleb",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 7",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "hotdog",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 7T Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "instantnoodlep",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 8 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "lemonades",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 9R",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "martini",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus 9RT",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "astonc",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Ace 3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "corvette",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Ace 3 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "audi",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Ace 3V",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "giuliac",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Ace 5",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "hummer",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Ace 5 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "ktm",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Ace 6",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "avicii",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Nord",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "avalon",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Nord 4",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "lexus",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Nord 5",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "oscaro",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Nord CE 2 Lite 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "ebba",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Nord CE 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "benz",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Nord CE4",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "billie",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Nord N10",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "gunnar",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Nord N20",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "dre",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Nord N200",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "bacon",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus One",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "xueying",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus Open",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "onyx",
+			"fabricante": "OnePlus",
+			"nombre": "OnePlus X",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "f1f",
+			"fabricante": "OPPO",
+			"nombre": "OPPO F1 (International)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "n3",
+			"fabricante": "OPPO",
+			"nombre": "OPPO N3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "r7plus",
+			"fabricante": "OPPO",
+			"nombre": "OPPO R7 Plus (International)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "r7sf",
+			"fabricante": "OPPO",
+			"nombre": "OPPO R7s (International)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "pyrite",
+			"fabricante": "OSOM",
+			"nombre": "OSOM OV1",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "cheryl",
+			"fabricante": "Razer",
+			"nombre": "Razer Phone",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "aura",
+			"fabricante": "Razer",
+			"nombre": "Razer Phone 2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "luigi",
+			"fabricante": "Realme",
+			"nombre": "Realme 10 Pro 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "RMX1801",
+			"fabricante": "Realme",
+			"nombre": "Realme 2 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "RMX1851",
+			"fabricante": "Realme",
+			"nombre": "Realme 3 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "oscarru",
+			"fabricante": "Realme",
+			"nombre": "Realme 9 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "oscar",
+			"fabricante": "Realme",
+			"nombre": "Realme 9 Pro 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "oscarc",
+			"fabricante": "Realme",
+			"nombre": "Realme Q5",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "RP6",
+			"fabricante": "Retroid Pocket",
+			"nombre": "Retroid Pocket 6",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "RPN",
+			"fabricante": "Retroid Pocket",
+			"nombre": "Retroid Pocket Retroid Pocket Nova",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "a3xelte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy A3 (2016)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "a5xelte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy A5 (2016)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "a5y17lte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy A5 (2017)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "a53x",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy A53 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "a55x",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy A55 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "a7xelte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy A7 (2016)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "a7y17lte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy A7 (2017)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "ms013g",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Grand 2 Duos",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "j7elte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy J7 (2015)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "lt03lte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note 10.1 2014 (LTE)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "n1awifi",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note 10.1 Wi-Fi (2014)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "t0lte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note 2 (LTE)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "ha3g",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note 3 (International 3G)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "hlte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note 3 LTE (N9005/P)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "hltechn",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note 3 LTE (N9008V)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "hltekor",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note 3 LTE (N900K/L/S)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "hltetmo",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note 3 LTE (N900T/V/W8)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "n5100",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note 8.0 (GSM)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "n5120",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note 8.0 (LTE)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "n5110",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note 8.0 (Wi-Fi)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "crownlte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note 9",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "v1awifi",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note Pro 12.2 Wi-Fi",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "d1",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note10",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "d1x",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note10 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "d2s",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note10+",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "d2x",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note10+ 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "c1s",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note20 (4G/5G)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "c2s",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Note20 Ultra (4G/5G)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "i9100",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S II",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "d2att",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S III (AT&T)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "i9300",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S III (International)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "i9305",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S III (LTE / International)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "d2spr",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S III (Sprint)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "d2tmo",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S III (T-Mobile)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "d2vzw",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S III (Verizon)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "s3ve3gds",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S III Neo (Dual SIM)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "s3ve3gjv",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S III Neo (Samsung Camera)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "s3ve3gxx",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S III Neo (Sony Camera)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "beyond1lte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S10",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "beyondx",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S10 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "beyond2lte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S10+",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "beyond0lte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S10e",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "x1s",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S20 (4G/5G)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "r8s",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S20 FE (Exynos)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "z3s",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S20 Ultra (5G)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "y2s",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S20+ (4G/5G)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "r0s",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S22",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "b0s",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S22 Ultra",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "g0s",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S22+",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "jfltexx",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S4 (GT-I9505, SGH-I337M, SGH-M919/V)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "jfltespr",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S4 (SCH-R970, SPH-L720)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "jactivelte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S4 Active",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "ks01lte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S4 LTE-A (GT-I9506)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "serrano3gxx",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S4 Mini (International 3G)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "serranodsdd",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S4 Mini (International Dual SIM)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "serranoltexx",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S4 Mini (International LTE)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "jfvelte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S4 Value Edition (GT-I9515/L)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "k3gxx",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 (International 3G)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "klteactivexx",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 Active (G870F)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "kltechn",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 LTE (G9006V/8V)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "klteaio",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 LTE (G900AZ/S902L)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "klte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 LTE (G900F/M/R4/R7/T/T3/V/W8)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "kltedv",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 LTE (G900I/P)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "kltekor",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 LTE (G900K/L/S)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "kltekdi",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 LTE (SC-04F/SCL23)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "kltechnduo",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 LTE Duos (G9006W/8W)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "klteduos",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 LTE Duos (G900FD/MD)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "lentislte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 LTE-A",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "s5neolte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 Neo",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "kccat6",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 Plus",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "kltesprsports",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S5 Sport",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "zerofltexx",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S6",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "zeroltexx",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S6 Edge",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "herolte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S7",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "hero2lte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S7 Edge",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "starlte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S9",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "star2lte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy S9+",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "lt02ltespr",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab 3 7.0 LTE",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "gtesqltespr",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab E 8.0 LTE (Sprint)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "gtelwifiue",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab E 9.6 (WiFi)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "n2awifi",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab PRO 10.1",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "mondrianwifi",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab Pro 8.4",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "chagalllte",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab S 10.5 LTE",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "chagallwifi",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab S 10.5 Wi-Fi",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "klimtwifi",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab S 8.4 Wi-Fi",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "gts28vewifi",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab S2 8.0 Wi-Fi (2016)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "gts210ltexx",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab S2 9.7 (LTE)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "gts210wifi",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab S2 9.7 (Wi-Fi)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "gts210vewifi",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab S2 9.7 Wi-Fi (2016)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "gta4xl",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab S6 Lite (LTE)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "gta4xlwifi",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab S6 Lite (Wi-Fi)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "gta4xlswifi",
+			"fabricante": "Samsung",
+			"nombre": "Samsung Galaxy Tab S6 Lite 2024 (Wi-Fi)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "tifa",
+			"fabricante": "SDMC",
+			"nombre": "SDMC DV9135",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "axolotl",
+			"fabricante": "SHIFT",
+			"nombre": "SHIFT SHIFT6mq",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "trident",
+			"fabricante": "Smartisan",
+			"nombre": "Smartisan R1",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "ingot",
+			"fabricante": "Solana",
+			"nombre": "Solana Saga",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "pdx203",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 1 II",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pdx215",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 1 III",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pdx223",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 1 IV",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pdx234",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 1 V",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pdx245",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 1 VI",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "kirin",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 10",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pdx225",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 10 IV",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "mermaid",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 10 Plus",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pdx235",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 10 V",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pdx257",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 10 VII",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pdx268",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 10 VIII",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pdx206",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 5 II",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pdx214",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 5 III",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pdx224",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 5 IV",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pdx237",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia 5 V",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "taoshan",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia L",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "nicki",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia M",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "huashan",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia SP",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "mint",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia T",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pollux",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Tablet Z LTE",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pollux_windy",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Tablet Z Wi-Fi",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "castor",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Tablet Z2 LTE",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "castor_windy",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Tablet Z2 Wi-Fi",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "hayabusa",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia TX",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "tsubasa",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia V",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "suzu",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia X",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "kugo",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia X Compact",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "pioneer",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia XA2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "voyager",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia XA2 Plus",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "discovery",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia XA2 Ultra",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "akari",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia XZ2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "xz2c",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia XZ2 Compact",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "aurora",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia XZ2 Premium",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "akatsuki",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia XZ3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "yuga",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Z",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "sirius",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Z2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "z3",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Z3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "z3c",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Z3 Compact",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "ivy",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Z3+",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "karin",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Z4 Tablet LTE",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "karin_windy",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Z4 Tablet WiFi",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "sumire",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Z5",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "suzuran",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia Z5 Compact",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "odin",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia ZL",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "dogo",
+			"fabricante": "Sony",
+			"nombre": "Sony Xperia ZR",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo"
+		},
+		{
+			"codename": "dopinder",
+			"fabricante": "Walmart",
+			"nombre": "Walmart onn. TV Box 4K (2021)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "kipper",
+			"fabricante": "Wileyfox",
+			"nombre": "Wileyfox Storm",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "crackling",
+			"fabricante": "Wileyfox",
+			"nombre": "Wileyfox Swift",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "wt88047",
+			"fabricante": "Wingtech",
+			"nombre": "Wingtech Redmi 2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "cupid",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi 12",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "zeus",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi 12 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "mayfly",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi 12S",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "unicorn",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi 12S Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "thor",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi 12S Ultra",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "fuxi",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi 13",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "nuwa",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi 13 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "shark",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Black Shark",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "umi",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 10",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "monet",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 10 Lite 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "cmi",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 10 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "cas",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 10 Ultra",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "thyme",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 10S",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "venus",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 11",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "renoir",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 11 Lite 5G",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "mars",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 11 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "libra",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 4c",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "gemini",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 5",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "capricorn",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 5s",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "natrium",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 5s Plus",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "sagit",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 6",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "wayne",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 6X",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "dipper",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 8",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "ursa",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 8 Explorer Edition",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "platina",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 8 Lite",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "equuleus",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 8 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "xmsirius",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 8 SE",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "grus",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi 9 SE",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "tissot",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi A1",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "jasmine_sprout",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi A2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "laurel_sprout",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi A3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "vela",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi CC9 Meitu Edition",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "hydrogen",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi Max",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "lithium",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi MIX",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "chiron",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi MIX 2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "polaris",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi MIX 2S",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "perseus",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi MIX 3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "scorpio",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi Note 2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "jason",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Mi Note 3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "zizhan",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi MIX Fold 2",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "beryllium",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi POCO F1",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "surya",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi POCO X3 NFC",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "vayu",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi POCO X3 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "armani",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Redmi 1S",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "land",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Redmi 3S / 3X",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "santoni",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Redmi 4(X)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "lancelot",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Redmi 9",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "socrates",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Redmi K60 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "kenzo",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Redmi Note 3",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "mido",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Redmi Note 4",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "whyred",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Redmi Note 5 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "twolip",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Redmi Note 6 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "lavender",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Redmi Note 7",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "violet",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Redmi Note 7 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "merlinx",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Redmi Note 9",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "jaws",
+			"fabricante": "Xiaomi",
+			"nombre": "Xiaomi Xiaomi TV Box S (2nd gen)",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "Amber",
+			"fabricante": "Yandex",
+			"nombre": "Yandex Phone",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "jalebi",
+			"fabricante": "YU",
+			"nombre": "YU Yunique",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "lettuce",
+			"fabricante": "YU",
+			"nombre": "YU Yuphoria",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "P26",
+			"fabricante": "Zinwa",
+			"nombre": "Zinwa P26",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "Q25",
+			"fabricante": "Zinwa",
+			"nombre": "Zinwa Q25 Pro",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz"
+		},
+		{
+			"codename": "axon7",
+			"fabricante": "ZTE",
+			"nombre": "ZTE Axon 7",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Guiada: unas 26 pulsaciones de botón explicadas por voz; el desbloqueo se hace antes con la herramienta del fabricante"
+		},
+		{
+			"codename": "ham",
+			"fabricante": "ZUK",
+			"nombre": "ZUK Z1",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		},
+		{
+			"codename": "z2_plus",
+			"fabricante": "ZUK",
+			"nombre": "ZUK Z2 Plus",
+			"sistemas": [
+				"LineageOS"
+			],
+			"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones"
+		}
+	]
+}

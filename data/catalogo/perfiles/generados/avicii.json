@@ -1,0 +1,88 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "avicii",
+	"fabricante": "OnePlus",
+	"nombre": "OnePlus Nord",
+	"alias_codename": [
+		"avicii"
+	],
+	"modelos": [
+		"AC2001",
+		"AC2003"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm SM7250 Snapdragon 765G",
+	"lanzamiento": "2020-07-21",
+	"arquitectura": "arm64",
+	"ab": true,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/avicii.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/oneplus/oneplusnord.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "21",
+			"versiones": [
+				"17.1",
+				"20",
+				"21"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/avicii"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba, Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [
+			"dtbo",
+			"vbmeta"
+		],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"firmware": {
+		"android_requerido": "12",
+		"incluido_en_rom": true,
+		"descripcion": "LineageOS para este teléfono necesita el firmware del fabricante de Android 12 instalado antes (no se aplica a GrapheneOS, que trae el suyo).",
+		"aviso_si_desconocido": "No se puede confirmar el firmware. Si el teléfono tiene el sistema original del fabricante con Android 12, es el correcto."
+	},
+	"twrp": {
+		"nombre": "OnePlus Nord (avicii)",
+		"oem": "OnePlus",
+		"downloadfolder": "avicii",
+		"supportstatus": "Current",
+		"maintainer": "rany2",
+		"pagina": "https://twrp.me/oneplus/oneplusnord.html"
+	}
+}

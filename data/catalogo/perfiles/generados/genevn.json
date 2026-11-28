@@ -1,0 +1,92 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "genevn",
+	"fabricante": "Motorola",
+	"nombre": "Motorola moto g stylus 5G (2023)",
+	"alias_codename": [
+		"genevn"
+	],
+	"modelos": [
+		"XT2315-1",
+		"XT2315-4",
+		"XT2315-5"
+	],
+	"tipo": "phone",
+	"soc": "Qualcomm SM6450 Snapdragon 6 Gen 1",
+	"lanzamiento": "2023-05",
+	"arquitectura": "arm64",
+	"ab": true,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/genevn.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/motorola/motorolamotogstylus5g2023.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "24.0",
+			"versiones": [
+				"23.2",
+				"24.0"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/genevn"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones; el fabricante exige un código de desbloqueo",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "codigo",
+		"explicacion": "con el código que da la web del fabricante; la aplicación lee los datos que hay que pegar en esa web",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"nota": "Motorola: la aplicación lee los datos de desbloqueo (fastboot oem get_unlock_data); péguelos en la web de Motorola, que le enviará el código por correo, y escríbalo en la primera página del asistente."
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido. después elija «Recovery mode» con las teclas de volumen y confirme con encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [
+			"boot",
+			"dtbo",
+			"vbmeta",
+			"vendor_boot"
+		],
+		"entrada": "fastboot_menu"
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP.",
+		"Si el bootloader no acepta «fastboot reboot recovery», se entra al recovery con el menú del bootloader (unas 3 pulsaciones)."
+	],
+	"firmware": {
+		"android_requerido": "13/14",
+		"incluido_en_rom": true,
+		"descripcion": "LineageOS para este teléfono necesita el firmware del fabricante de Android 13/14 instalado antes (no se aplica a GrapheneOS, que trae el suyo).",
+		"aviso_si_desconocido": "No se puede confirmar el firmware. Si el teléfono tiene el sistema original del fabricante con Android 13/14, es el correcto."
+	},
+	"twrp": {
+		"nombre": "Motorola Moto G Stylus 5G (2023)",
+		"oem": "Motorola",
+		"downloadfolder": "genevn",
+		"supportstatus": "Current",
+		"maintainer": "lexingtontezz",
+		"pagina": "https://twrp.me/motorola/motorolamotogstylus5g2023.html"
+	}
+}

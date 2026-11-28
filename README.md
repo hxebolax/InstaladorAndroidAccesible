@@ -1,0 +1,163 @@
+# Instalador Android Accesible
+
+Programa para Windows que permite a una persona ciega instalar desde cero una ROM Android (LineageOS y otras) en su teléfono, sin ayuda de nadie que vea la pantalla. Interfaz en español (y en inglés), pensada para NVDA, JAWS y Narrador, manejable por completo con el teclado.
+
+Autor: Héctor J. Benítez Corredera. Licencia GPL v3.
+
+Si te gusta este trabajo, puedes [invitarme a un café](https://www.paypal.com/paypalme/hjbcdonaciones?country.x=ES&locale.x=es_ES).
+
+## Para quien lo usa
+
+### Qué hace
+
+- **Identifica el teléfono** por USB (Android, bootloader, recovery o sideload) y comprueba de verdad su modelo: el OnePlus 6 no se confunde con el 6T.
+- **Busca en las fuentes oficiales** las ROMs, los recoveries y los paquetes de Google disponibles para ese modelo, con su fecha, su parche de seguridad y su suma de comprobación:
+  - ROMs: LineageOS, LineageOS for microG, /e/OS, crDroid y DerpFest 17 (Android 17).
+  - Recoveries: Lineage Recovery (el de la propia ROM), TWRP y OrangeFox.
+  - Paquetes: MindTheGapps (con TalkBack y voz de Google), NikGApps (todas sus variantes y los complementos TalkBack y Google TTS), LiteGApps y las voces libres eSpeak NG y RHVoice de F-Droid.
+- **Describe cada opción**: qué contiene cada paquete, si trae lector de pantalla y voz, sus archivos y sumas, problemas conocidos y de dónde sale.
+- **Descarga y comprueba todo antes de tocar el teléfono**: suma publicada por la fuente, tamaño y que la ROM declare ser para su modelo.
+- **Le guía en cada pulsación de botón** con instrucciones habladas y comprueba por USB que el teléfono llega al estado esperado.
+- **Dos rutas de instalación**: la oficial de LineageOS (recovery de la ROM, botones guiados) y una automatizada con TWRP arrancado desde el PC (casi sin botones).
+- **Maneja el recovery desde el PC** (panel del recovery): formatear, instalar, montar, descifrar, reiniciar y leer el registro, con TWRP por órdenes ADB y con Lineage Recovery por órdenes o guías habladas.
+- **Primer arranque accesible**: un paquete generado por el propio programa deja Android en español desde el primer arranque y autoriza solo a este PC para que active TalkBack y la voz sin tocar la pantalla.
+- **Copias de seguridad** de fotos y documentos al PC antes de borrar.
+- **Modo simulación** para practicar la instalación completa sin teléfono.
+- **Diagnóstico** de solo lectura (Windows, controladores, herramientas, teléfonos) sin datos personales.
+- **Portable**: no se instala; todo lo que guarda va en su carpeta `data`.
+- **Actualizaciones firmadas** desde las publicaciones de este repositorio.
+
+### Teléfonos compatibles
+
+- **OnePlus 6 (enchilada)**: perfil revisado a mano. La instalación autónoma con TWRP se ha probado entera en un teléfono real (28-11-2026).
+- **487 modelos con perfil propio**, generado a partir de la wiki oficial de LineageOS, la lista oficial de TWRP y la de GrapheneOS. Cada perfil trae los sistemas que admite, sus rutas (autónoma con TWRP o guiada con Lineage Recovery), el desbloqueo, los botones en español y las particiones. La lista completa está en [data/docs/compatibles.md](data/docs/compatibles.md) y en Ayuda, Teléfonos compatibles.
+- **GrapheneOS** en los Google Pixel del 6 al 10 (21 modelos): instalación autónoma por fastboot desde el zip oficial, con la firma comprobada.
+- **Samsung** (92 modelos, experimental y sin probar todavía en ninguno): modo Download con samloader-rs, como indica la guía oficial de LineageOS.
+- Los que se desbloquean con una herramienta del fabricante (Xiaomi, OPPO, realme, Huawei, Amazon) se pueden instalar una vez desbloqueados con esa herramienta.
+- **Gestor del teléfono** (Herramientas): instalar, desinstalar, quitar y restaurar apps del sistema, desactivar, extraer el APK y explorar, subir y bajar archivos.
+
+### Lo que hay que saber antes
+
+- Instalar una ROM **borra todo el teléfono**. Haga copias antes.
+- El programa comprueba cada paso, se detiene ante cualquier duda y nunca repite por su cuenta una escritura cuyo resultado no conoce. Aun así, se usa bajo su responsabilidad y sin garantía.
+- Las secuencias de botones del bootloader y del recovery se han deducido del código fuente oficial y se indican como «pendientes de validar» hasta probarlas en cada teléfono.
+- Ninguna combinación está todavía «probada en hardware» con este programa: es la primera versión.
+
+### Empezar
+
+1. Descargue el ZIP de la última versión en [Publicaciones](https://github.com/hxebolax/InstaladorAndroidAccesible/releases).
+2. Descomprímalo en una carpeta con permiso de escritura (por ejemplo, Documentos).
+3. Abra `InstaladorAndroidAccesible.exe`.
+4. Pulse F1 para leer el manual completo. Ctrl+F1 muestra la lista de teclas.
+
+## Para quien programa
+
+### Requisitos
+
+- Windows 10 u 11 de 64 bits.
+- Python 3.15 (el proyecto declara `requires-python = ">=3.15"`; wxPython 4.3.2 y cx_Freeze 8.7 tienen ruedas para 3.15).
+- Git.
+
+### Preparar el entorno
+
+```
+git clone https://github.com/hxebolax/InstaladorAndroidAccesible.git
+cd InstaladorAndroidAccesible
+entorno.bat crear
+```
+
+`entorno.bat` sin argumentos abre un menú accesible. Órdenes: `crear`, `instalar`, `ejecutar`, `depurar`, `pruebas`, `compilar`, `comprobar`, `limpiar`, `datos`.
+
+### Ejecutar desde el código
+
+```
+entorno.bat ejecutar
+```
+
+La primera vez, el programa ofrece descargar las Platform-Tools; también puede prepararlas con `python tools\preparar_binarios.py`.
+
+### Pruebas
+
+```
+entorno.bat pruebas
+```
+
+Unas 400 pruebas con pytest. Ninguna usa la red ni un teléfono real: el motor de instalación se prueba de punta a punta contra un teléfono simulado (`app/motor/simulador.py`) y los proveedores con respuestas reales guardadas.
+
+### Compilar
+
+```
+entorno.bat compilar
+```
+
+Hace, en este orden:
+
+1. `tools/preparar_binarios.py`: descarga las Platform-Tools oficiales de Google en `data/bin/platform-tools` y comprueba el SHA-1 publicado en su repositorio XML. Los binarios no se guardan en Git.
+2. `tools/compilar_traducciones.py`: convierte los `.po` en `.mo` comprobando marcadores y aceleradores.
+3. `setup_cx.py build`: compilación con cx_Freeze en `build/InstaladorAndroidAccesible`, con los runtimes de Visual C++ y una carpeta `data` limpia (solo `bin`, `catalogo`, `docs`, `locales`, `icons`, `sounds`, `plugins`).
+4. Arranque de prueba del ejecutable (`--comprobar-arranque`).
+5. `tools/empaquetar.py`: ZIP de la versión y `version.json` con su SHA-256, firmado con Ed25519 si existe la clave privada en `tools/claves/`.
+
+### Publicar una versión
+
+1. Suba `APP_VERSION` en `app/core/version.py` y `version` en `pyproject.toml`, y añada la entrada en `data/docs/changelog.md` (y en `data/docs/en/changelog.md`).
+2. `entorno.bat compilar` con la clave privada de firma en `tools/claves/firma_ed25519.key`.
+3. Cree una publicación en GitHub con la etiqueta `vX.Y.Z` y adjunte el ZIP y `version.json`. El actualizador consulta `releases/latest/download/version.json` y rechaza cualquier manifiesto sin firma válida.
+
+Sin la clave privada no se pueden publicar versiones que acepten las instalaciones existentes. Para crear una propia: `python tools\firmar_version.py generar` y sustituya la clave pública en `app/services/actualizador.py`.
+
+### Traducir
+
+```
+python tools\extraer_cadenas.py
+python tools\actualizar_po.py
+python tools\compilar_traducciones.py
+```
+
+El español es el idioma del código. El inglés está en `data/locales/en/LC_MESSAGES/instalador_android.po` y los documentos en `data/docs/en/`. Para otro idioma: `python tools\actualizar_po.py --nuevo fr`.
+
+### Actualizar el catálogo de teléfonos
+
+```
+python tools\generar_catalogo_lineage.py
+```
+
+Clona la wiki de LineageOS (o use `--wiki <carpeta>`) y regenera `data/catalogo/dispositivos_lineage.json`. Los perfiles revisados a mano están en `data/catalogo/perfiles/` y tienen prioridad. Los generados están en `data/catalogo/perfiles/generados/` y se rehacen, junto con la lista de compatibles, con:
+
+```
+python tools\generar_perfiles.py
+```
+
+Las ROMs sin API oficial están en `data/catalogo/roms_manuales.json`. `tools\preparar_binarios.py` descarga también samloader-rs (Samsung) en `data/bin/samloader`, con su SHA-256 fijado en `app/transportes/samloader.py`.
+
+### Estructura
+
+- `main.py`: arranque (registro, configuración, idioma, wx, instancia única, ventana).
+- `app/core`: rutas portables, configuración, registro, idioma, red, descargas, tareas, herramientas, clave ADB.
+- `app/transportes`: ejecutor de procesos seguro, `adb` y `fastboot` (con análisis de su salida real).
+- `app/dispositivos`: modelo del teléfono, inventario (adb, fastboot y PnP de Windows) y correlación tras reinicios.
+- `app/catalogo`: modelos, perfiles, proveedores oficiales (`proveedores/`), descarga y verificación de artefactos.
+- `app/recovery`: Lineage Recovery (menús, guías y registro) y TWRP (órdenes, sondeo, juicio por registro).
+- `app/motor`: pasos tipados, planificador, ejecutor persistente y teléfono simulado.
+- `app/primer_arranque`: paquete «Primer arranque accesible» y configuración de TalkBack y voz por ADB.
+- `app/services`: controlador de la aplicación y actualizador firmado.
+- `app/ui`: ventanas y diálogos accesibles (`accesibilidad/` con listas, casillas, diálogos, voz y revisión de teclado).
+- `data/catalogo`, `data/docs`, `data/locales`: recursos que viajan con el programa.
+- `twrp_accesible/`: estudio y parches para un TWRP más automatizable y accesible en el OnePlus 6.
+- `docs/desarrollo/`: arquitectura, proveedores y decisiones de seguridad.
+- `tools/`: compilación, empaquetado, firma, traducciones, catálogo y comprobación de teclas.
+- `tests/`: pruebas con pytest.
+
+### Principios
+
+- Ningún texto descargado se convierte en una orden: los proveedores solo aportan metadatos y las recetas son código revisado.
+- Desconocido no es falso: una propiedad o un resultado que no se puede leer se trata como desconocido, y una escritura con resultado desconocido nunca se repite sola.
+- Cada operación lleva `-s SERIAL`; los transportes de red y emuladores no se aceptan para flashear.
+- Las particiones con datos únicos del teléfono (persist, modemst, EFS) no se pueden escribir desde el programa.
+- Todo lo generado vive en `data/`; nada en `%APPDATA%` ni en el registro de Windows.
+
+## Licencias de terceros
+
+- Platform-Tools (adb y fastboot): Google, «Android Software Development Kit License»; se descargan del canal oficial al compilar.
+- wxPython (wxWindows Library Licence), cx_Freeze (PSF), requests, certifi, urllib3, PyYAML, cryptography, accessible_output2: sus licencias respectivas.
+- Datos de dispositivos: wiki de LineageOS (CC BY-SA 3.0).

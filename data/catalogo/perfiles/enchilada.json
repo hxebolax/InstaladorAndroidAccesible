@@ -1,0 +1,131 @@
+{
+	"esquema": 1,
+	"codename": "enchilada",
+	"fabricante": "OnePlus",
+	"nombre": "OnePlus 6",
+	"alias_codename": [
+		"enchilada",
+		"OnePlus6",
+		"OnePlus 6"
+	],
+	"modelos": [
+		"ONEPLUS A6000",
+		"ONEPLUS A6003",
+		"A6000",
+		"A6003"
+	],
+	"excluir_codename": [
+		"fajita",
+		"OnePlus6T",
+		"OnePlus6TSingle"
+	],
+	"excluir_modelos": [
+		"ONEPLUS A6010",
+		"ONEPLUS A6013",
+		"A6010",
+		"A6013"
+	],
+	"nombres_plataforma_fastboot": [
+		"enchilada",
+		"sdm845"
+	],
+	"arquitectura": "arm64",
+	"ab": true,
+	"particiones_dinamicas": false,
+	"cualificacion": "revisada",
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/enchilada.yml",
+		"fuentes_adicionales": [
+			"https://github.com/LineageOS/android_bootable_recovery/tree/lineage-22.2 (menús de Lineage Recovery)",
+			"https://twrp.me/oneplus/oneplus6.html (arranque temporal de TWRP)",
+			"Informe INSTALADOR_ANDROID_ACCESIBLE del 28-11-2026"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Receta escrita a mano a partir de las fuentes oficiales. La ruta «twrp_temporal» se probó entera en un OnePlus 6 (A6003) real el 28-11-2026 (ver pruebas_hardware). La ruta oficial con Lineage Recovery todavía no se ha ejecutado en un teléfono real; por eso el perfil sigue como «revisado».",
+		"caduca": "2027-05-28"
+	},
+	"bateria_minima": 60,
+	"firmware": {
+		"android_requerido": "11",
+		"descripcion": "LineageOS para este teléfono necesita el firmware de OxygenOS 11 (Android 11) instalado antes. Estar en otra ROM personalizada no garantiza que el firmware sea el correcto.",
+		"aviso_si_desconocido": "No se puede confirmar el firmware. Si viene de OxygenOS 11 sin cambios, es el correcto. Si tiene otra ROM, lo seguro es volver antes a OxygenOS 11."
+	},
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true,
+		"guia": "desbloqueo_oneplus"
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba y el botón de encendido hasta que vibre.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y el botón de encendido hasta que vibre."
+	},
+	"recovery": {
+		"particion": "boot",
+		"previas": [
+			"dtbo"
+		],
+		"entrada": "fastboot_menu",
+		"probar_fastboot_reboot_recovery": true
+	},
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"twrp_temporal",
+		"eos_recovery"
+	],
+	"botones": {
+		"descripcion": "El OnePlus 6 tiene en el lado derecho el botón de encendido (y encima el selector de alertas de tres posiciones) y en el lado izquierdo los dos botones de volumen: Volumen arriba es el de arriba y Volumen abajo el de abajo."
+	},
+	"guias": {
+		"bootloader_a_recovery": {
+			"titulo": "Entrar en el recovery desde el menú del bootloader",
+			"estado": "pendiente_validar",
+			"origen": "Menú ABL de Qualcomm (START, RESTART BOOTLOADER, RECOVERY MODE, POWER OFF). Número de pulsaciones no confirmado en un OnePlus 6.",
+			"pasos": [
+				"El teléfono está en el bootloader. En pantalla aparece un menú cuya primera opción es START.",
+				"Pulse Volumen abajo una vez y espere un segundo. Vuelva a pulsar Volumen abajo una vez. Ahora debería estar seleccionada la opción RECOVERY MODE.",
+				"Pulse una vez el botón de encendido para elegirla.",
+				"El teléfono se reiniciará. La aplicación le avisará cuando detecte el recovery por USB."
+			],
+			"si_falla": "Si la aplicación no detecta el recovery en dos minutos, mantenga pulsado el botón de encendido unos 15 segundos hasta que el teléfono se apague, y después mantenga Volumen abajo y encendido a la vez hasta que vibre."
+		},
+		"desbloqueo_oneplus": {
+			"titulo": "Confirmar el desbloqueo del bootloader en el teléfono",
+			"estado": "pendiente_validar",
+			"origen": "Menú de desbloqueo ABL de Qualcomm: al empezar no hay opción seleccionada; Volumen arriba selecciona UNLOCK THE BOOTLOADER. No confirmado en un OnePlus 6.",
+			"pasos": [
+				"El teléfono muestra ahora una pregunta de desbloqueo con dos opciones: no desbloquear o desbloquear.",
+				"Pulse Volumen arriba una sola vez para seleccionar «UNLOCK THE BOOTLOADER» (desbloquear).",
+				"Pulse una vez el botón de encendido para confirmar.",
+				"Si se equivoca y elige no desbloquear, no pasa nada: el teléfono se reinicia sin cambios y la aplicación lo detectará."
+			],
+			"si_falla": "Si en un minuto el teléfono no se reinicia, pulse Volumen abajo una vez y después encendido."
+		}
+	},
+	"notas": [
+		"No confundir con el OnePlus 6T (fajita): sus imágenes no sirven y la aplicación las bloquea.",
+		"No se vuelve a bloquear el bootloader tras instalar una ROM personalizada.",
+		"Las particiones con datos únicos del teléfono (persist, modemst, EFS) no se tocan nunca."
+	],
+	"pruebas_hardware": [
+		{
+			"fecha": "2026-11-28",
+			"modelo": "ONEPLUS A6003",
+			"ruta": "twrp_temporal",
+			"resultado": "completada",
+			"rom": "LineageOS 22.2-20261125-NIGHTLY-enchilada",
+			"recovery": "TWRP 3.7.0_11-0 (arranque temporal)",
+			"complementos": [
+				"MindTheGapps 15.0.0 arm64",
+				"eSpeak NG"
+			],
+			"comprobado": "Android arrancó en la ranura a, idioma es-ES, TalkBack activo con voz de Google, depuración USB autorizada para el PC de la aplicación.",
+			"incidencias": [
+				"TWRP 3.7.0 escribe errores E:[MTP] y se reinicia tras instalar Android 15: corregido, se juzga por las marcas de éxito del registro.",
+				"TWRP volvió a modo sideload tras reiniciarse: corregido, se reinicia por adb y se comprueba el modo de destino.",
+				"El paquete accesible escribía la clave por el enlace /adb_keys: corregido, se resuelve dentro del sistema montado.",
+				"El servidor adb arrancado por otro programa no ofrecía la clave de la aplicación: corregido, se reinicia una vez con la clave."
+			]
+		}
+	]
+}

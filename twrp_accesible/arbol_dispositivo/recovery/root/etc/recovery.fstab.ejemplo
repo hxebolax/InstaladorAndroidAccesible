@@ -1,0 +1,10 @@
+# TWRP accesible: líneas de /data y /metadata según la ROM de destino (enchilada).
+# EJEMPLO SIN VERIFICAR: las opciones exactas (wrappedkey, metadata_encryption, keydirectory)
+# deben copiarse del fstab real de la ROM (LineageOS/android_device_oneplus_sdm845-common).
+
+# LineageOS 22.2 y 23.0 (cifrado ice, v1):
+#/data   f2fs  /dev/block/bootdevice/by-name/userdata  flags=fileencryption=ice
+
+# LineageOS 23.2 y 24.0 (cifrado v2 con metadatos en logdump):
+/metadata  ext4  /dev/block/bootdevice/by-name/logdump   flags=display="Metadata";wrappedkey
+/data      f2fs  /dev/block/bootdevice/by-name/userdata  flags=fileencryption=aes-256-xts:aes-256-cts:v2;metadata_encryption=aes-256-xts;keydirectory=/metadata/vold/metadata_encryption

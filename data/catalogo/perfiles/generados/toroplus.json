@@ -1,0 +1,89 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "toroplus",
+	"fabricante": "Google",
+	"nombre": "Google Galaxy Nexus LTE (Sprint)",
+	"alias_codename": [
+		"toroplus"
+	],
+	"modelos": [],
+	"tipo": "phone",
+	"soc": "TI OMAP4460",
+	"lanzamiento": "2012-01",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/toroplus.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/samsung/samsunggalaxynexussprint.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "13.0",
+			"versiones": [
+				"13.0"
+			],
+			"rutas": [
+				"twrp_temporal",
+				"lineage_recovery"
+			],
+			"mejor_ruta": "twrp_temporal",
+			"autonomia": "autonoma",
+			"fuente": "https://download.lineageos.org/devices/toroplus"
+		}
+	],
+	"rutas_permitidas": [
+		"twrp_temporal",
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Autónoma: solo hay que confirmar el desbloqueo con los botones",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "fastboot",
+		"explicacion": "«fastboot oem unlock» y confirmarlo con los botones del teléfono",
+		"requiere_ajuste_oem": false,
+		"borra_datos": true,
+		"guia": "desbloqueo_pixel"
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido hasta que aparezca el bootloader; después suéltelos.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo y encendido hasta que aparezca el bootloader; después suéltelos. Con las teclas de volumen vaya hasta «RECOVERY» y pulse encendido para elegirlo.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"guias": {
+		"desbloqueo_pixel": {
+			"titulo": "Confirmar el desbloqueo del bootloader en el Pixel",
+			"estado": "pendiente_validar",
+			"origen": "Pantalla de desbloqueo de los Pixel (documentación de Google y de GrapheneOS): dos opciones; al empezar está elegida la de no desbloquear. No confirmado en cada modelo.",
+			"pasos": [
+				"El teléfono muestra ahora un aviso de desbloqueo con dos opciones: no desbloquear (elegida al principio) y desbloquear.",
+				"Pulse una vez Volumen abajo para pasar a «Unlock the bootloader» (desbloquear).",
+				"Pulse una vez el botón de encendido para confirmar. El teléfono se borra y vuelve al modo fastboot.",
+				"Si se equivoca y confirma no desbloquear, no pasa nada: la aplicación lo detectará y podrá repetirlo."
+			],
+			"si_falla": "Si en un minuto no cambia nada, pulse Volumen arriba una vez y después encendido."
+		}
+	},
+	"avisos": [
+		"La imagen de TWRP puede ser antigua: su compatibilidad con la versión actual de LineageOS no está garantizada; la aplicación juzga cada paso por el registro de TWRP."
+	],
+	"twrp": {
+		"nombre": "Samsung Galaxy Nexus (Sprint)",
+		"oem": "Samsung",
+		"downloadfolder": "toroplus",
+		"supportstatus": "Current",
+		"maintainer": "Ziyan",
+		"pagina": "https://twrp.me/samsung/samsunggalaxynexussprint.html"
+	}
+}

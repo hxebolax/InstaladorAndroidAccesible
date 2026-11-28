@@ -1,0 +1,79 @@
+{
+	"esquema": 1,
+	"generado": true,
+	"codename": "j7elte",
+	"fabricante": "Samsung",
+	"nombre": "Samsung Galaxy J7 (2015)",
+	"alias_codename": [
+		"j7elte"
+	],
+	"modelos": [
+		"SM-J700F",
+		"SM-J700F/DS",
+		"SM-J700H",
+		"SM-J700M"
+	],
+	"tipo": "phone",
+	"soc": "Samsung Exynos 7580",
+	"lanzamiento": "2015-06",
+	"arquitectura": "arm",
+	"ab": false,
+	"revision": {
+		"fuente": "https://github.com/LineageOS/lineage_wiki/blob/b62237b058eb9497760500ee208d496f5f814d5d/_data/devices/j7elte.yml",
+		"fuentes_adicionales": [
+			"https://twrp.me/samsung/samsunggalaxyj7exynos.html"
+		],
+		"fecha": "2026-11-28",
+		"nota": "Perfil generado automáticamente con tools/generar_perfiles.py a partir de las fuentes oficiales. No se ha revisado a mano ni probado en este modelo: la aplicación lo trata como «documentado»."
+	},
+	"sistemas": [
+		{
+			"nombre": "LineageOS",
+			"version_actual": "17.1",
+			"versiones": [
+				"17.1"
+			],
+			"rutas": [
+				"lineage_recovery"
+			],
+			"mejor_ruta": "lineage_recovery",
+			"autonomia": "guiada",
+			"fuente": "https://download.lineageos.org/devices/j7elte"
+		}
+	],
+	"rutas_permitidas": [
+		"lineage_recovery",
+		"eos_recovery"
+	],
+	"resumen": "Guiada: unas 30 pulsaciones de botón explicadas por voz",
+	"desbloqueo": {
+		"orden": "oem unlock",
+		"tipo": "samsung",
+		"explicacion": "solo hay que activar «Desbloqueo OEM» en Opciones para desarrolladores (Samsung no tiene orden de desbloqueo)",
+		"requiere_ajuste_oem": true,
+		"borra_datos": true
+	},
+	"teclas_arranque": {
+		"bootloader": "Con el teléfono apagado, mantenga pulsados a la vez Volumen abajo, Inicio y encendido.",
+		"recovery": "Con el teléfono apagado, mantenga pulsados a la vez Volumen arriba, Inicio y encendido.",
+		"traduccion_completa": true
+	},
+	"recovery": {
+		"particion": "recovery",
+		"previas": [],
+		"entrada": "teclas"
+	},
+	"avisos": [
+		"EXPERIMENTAL: no se ha probado todavía con ningún Samsung real; hay que aceptarlo expresamente en el asistente.",
+		"Necesita el controlador USB de Samsung en Windows.",
+		"Tras escribir el recovery hay que forzar el reinicio con los botones; la aplicación avisa por voz del momento exacto."
+	],
+	"twrp": {
+		"nombre": "Samsung Galaxy J7 Exynos SM-J700",
+		"oem": "Samsung",
+		"downloadfolder": "j7elte",
+		"supportstatus": "Current",
+		"maintainer": "Stricted",
+		"pagina": "https://twrp.me/samsung/samsunggalaxyj7exynos.html"
+	}
+}

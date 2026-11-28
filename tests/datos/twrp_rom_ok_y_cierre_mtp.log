@@ -1,0 +1,286 @@
+I:Set page: 'clear_vars'
+I:Set page: 'main2'
+I:Command 'sideload' received
+I:Set page: 'singleaction_page'
+I:operation_start: 'TWRP CLI Command'
+I:Inserting 'sideload'
+command is: 'sideload' and there is no value
+Starting ADB sideload feature...
+E:[MTP] request read returned -1, errno: 5minadbd I 01-08 13:14:47   623   624 usb_ffs.cpp:275] opening control endpoint /dev/usb-ffs/adb/ep0
+minadbd I 01-08 13:14:47   623   624 usb.cpp:181] UsbFfsConnection constructed
+minadbd I 01-08 13:14:47   623   625 usb.cpp:288] UsbFfs-monitor thread spawned
+minadbd I 01-08 13:14:47   623   625 usb.cpp:327] USB event: FUNCTIONFS_BIND
+minadbd I 01-08 13:14:50   623   625 usb.cpp:327] USB event: FUNCTIONFS_ENABLE
+minadbd I 01-08 13:14:50   623   630 usb.cpp:434] UsbFfs-worker thread spawned
+minadbd I 01-08 13:14:50   623   623 adb.cpp:118] UsbFfs: already offline
+minadbd I 01-08 13:14:50   623   623 adb.cpp:331] authentication not required
+minadbd I 01-08 13:14:53   623   634 minadbd_services.cpp:110] sideload-host file size 1074780980, block size 65536
+Installing zip file '/sideload/package.zip'
+unknown fuse request opcode 2016
+I:AB zip
+Flashing A/B zip to inactive slot: A
+unknown fuse request opcode 2016
+Failed to parse build number in post-build-incremental=f0eb23ecd4.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:sideload_main.cc(190)] Update Engine Sideloading starting
+cutils-trace E 01-08 13:14:54   638   638 Error opening trace file: No such file or directory (2)
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:boot_control_android.cc(70)] Loaded boot control hidl hal.
+libprocessgroup E 01-08 13:14:54   638   638 task_profiles.cpp:371] Failed to read task profiles from /etc/task_profiles.json
+libprocessgroup E 01-08 13:14:54   638   638 task_profiles.cpp:356] Loading /etc/task_profiles.json for [638] failed
+libprocessgroup W 01-08 13:14:54   638   638 task_profiles.cpp:556] Failed to find CPUSET_SP_BACKGROUNDtask profile: No such file or directory
+update_engine_sideload E 01-08 13:14:54   638   638 [ERROR:prefs.cc(85)] storage_->DeleteKey(key) failed.
+update_engine_sideload E 01-08 13:14:54   638   638 [ERROR:prefs.cc(85)] storage_->DeleteKey(key) failed.
+update_engine_sideload E 01-08 13:14:54   638   638 [ERROR:prefs.cc(85)] storage_->DeleteKey(key) failed.
+update_engine_sideload E 01-08 13:14:54   638   638 [ERROR:prefs.cc(85)] storage_->DeleteKey(key) failed.
+update_engine_sideload E 01-08 13:14:54   638   638 [ERROR:prefs.cc(85)] storage_->DeleteKey(key) failed.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:update_attempter_android.cc(164)] Skip ScheduleCleanupPreviousUpdate in sideload because ApplyPayload will call it later.
+update_engine_sideload E 01-08 13:14:54   638   638 [ERROR:prefs.cc(85)] storage_->DeleteKey(key) failed.
+update_engine_sideload E 01-08 13:14:54   638   638 [ERROR:prefs.cc(85)] storage_->DeleteKey(key) failed.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:update_attempter_android.cc(282)] Using this install plan:
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:install_plan.cc(91)] InstallPlan: new_update, version: , source_slot: B, target_slot: A, url: file:///sideload/package.zip, payload: (size: 1074774210, metadata_size: 118777, metadata signature: , hash: E06EDA92A1E8716C0DEDD2927B1E4267EE60F11A9D5B244A961D58B6D803447E, payload type: unknown), hash_checks_mandatory: false, powerwash_required: false, switch_slot_on_reboot: true, run_post_install: true, is_rollback: false, write_verity: true
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:metrics_utils.cc(363)] Number of Reboots during current update attempt = 0
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:metrics_utils.cc(371)] Payload Attempt Number = 1
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:metrics_utils.cc(388)] Update Monotonic Timestamp Start = 1/1/1970 0:00:16 GMT
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:metrics_utils.cc(397)] Update Boot Timestamp Start = 1/1/1970 0:00:16 GMT
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:update_attempter_android.cc(662)] Scheduling an action processor start.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:action_processor.cc(51)] ActionProcessor: starting UpdateBootFlagsAction
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:update_boot_flags_action.cc(45)] Marking booted slot as good.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:action_processor.cc(116)] ActionProcessor: finished UpdateBootFlagsAction with code ErrorCode::kSuccess
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:action_processor.cc(143)] ActionProcessor: starting NoOpAction
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:action_processor.cc(116)] ActionProcessor: finished NoOpAction with code ErrorCode::kSuccess
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:action_processor.cc(143)] ActionProcessor: starting InstallPlanAction
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:action_processor.cc(116)] ActionProcessor: finished InstallPlanAction with code ErrorCode::kSuccess
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:action_processor.cc(143)] ActionProcessor: starting DownloadAction
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:install_plan.cc(91)] InstallPlan: new_update, version: , source_slot: B, target_slot: A, url: file:///sideload/package.zip, payload: (size: 1074774210, metadata_size: 118777, metadata signature: , hash: E06EDA92A1E8716C0DEDD2927B1E4267EE60F11A9D5B244A961D58B6D803447E, payload type: unknown), hash_checks_mandatory: false, powerwash_required: false, switch_slot_on_reboot: true, run_post_install: true, is_rollback: false, write_verity: true
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:download_action.cc(199)] Marking new slot as unbootable
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:multi_range_http_fetcher.cc(45)] starting first transfer
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:multi_range_http_fetcher.cc(74)] starting transfer of range 3561+1074774210
+unknown fuse request opcode 2016
+Step 1/2update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(209)] Completed 0/? operations, 16384/1074774210 bytes downloaded (0%), overall progress 0%
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(520)] Manifest size in payload matches expected value from Omaha
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(1693)] Verifying using certificates: /system/etc/security/otacerts.zip
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(1728)] Detected a 'full' payload.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(985)] Preparing partitions for new update. last hash = , new hash = 4G7akqHocWwN7dKSex5CZ+5g8RqdWyRKlh1YttgDRH4=YhqDMAzM1kDCsAo4CXi3J+7v7dWmkgSlxH9/ZMvbNV0=
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:dynamic_partition_control_android.cc(684)] Erasing AVB footer of system_other partition before update.
+update_engine_sideload E 01-08 13:14:54   638   638 fs_mgr_fstab.cpp:678] [libfs_mgr]ReadFstabFromFile(): cannot open file: '/system/etc/fstab.postinstall': No such file or directory
+update_engine_sideload W 01-08 13:14:54   638   638 [WARNING:dynamic_partition_control_android.cc(558)] Cannot read fstab from /system/etc/fstab.postinstall: No such file or directory (2)
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:dynamic_partition_control_android.cc(585)] AVB is not enabled on system_other. Skip erasing.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(1002)] PreparePartitionsForUpdate done.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new LOGO sha256: tynLQqiXmTgwIbponkyrkevURgDy/vlaySuvicsH+ak= size: 8011776
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new abl sha256: z/fL9fyctOFG6ypPQa0nxV01g8OP1IQ+nTtd+1WvvjQ= size: 2183168
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new aop sha256: 9jEaxkEeoLh93aSlbFEeIOFiANK2GyxxkhQkTXixJik= size: 184320
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new bluetooth sha256: oBvlMdj5vKtCvtpMhAMkkr7bs8mJaQIRExFCDhT+VyE= size: 765952
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new boot sha256: F3uZVvsCYoq1z2chk7tE/U/nUQXzJFLxHx4Kg0aRLLg= size: 67108864
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new cmnlib sha256: /HJmgQ++AqQICD2qVn2u5kYYhqao0dNyc7N4q+5CWSA= size: 380928
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new cmnlib64 sha256: DLfgQDdimeh3HxZF/3nOhY3lypixVoRK/T4uvDN1NyU= size: 499712
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new devcfg sha256: E54NgLNPP4vH1KQvWxbE21IQEv7SmdEbdgUR2K2/S24= size: 40960
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new dsp sha256: 7Zbgn1S7ssNjvZ5sBPIvICWXUPG6JF/JpznqcN1mYBk= size: 33554432
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new dtbo sha256: /IXdIySFz6/Nu7fhgX7UHb9fGwyHeb+bRVDOgnkSBOE= size: 8388608
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new fw_4j1ed sha256: uJyRrdHdeRM46q2zuV0u2ZQEkgY2AHg2IpgmSG+DAsU= size: 352256
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new fw_4u1ea sha256: 6xh4ZRj9daZ5dwS7Uj1At27JlUWL/Z49+jdGgS3OU1I= size: 352256
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new hyp sha256: 6vaBwcXv+1HPpJhIB1D3wx7WNfN+q7JvTeWHeGyD4qg= size: 397312
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new keymaster sha256: fmEhXclHroc1BjRAO/TTGAJzabJvhDpvQ7VVhXrxFPs= size: 233472
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new modem sha256: rp3gtf7fsM5yGk0qeIH896wCs8RF2FmcmXfSkLV0g5g= size: 119820288
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new qupfw sha256: ku31Erx1uHeC4UfItAt727dCLJaGhFZn+XXUMjDsqW4= size: 65536
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new storsec sha256: bRcK73Rw/R4+mR1T9IJxcyrAiI277OsPS9kfBkeV/aE= size: 24576
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new system sha256: tGIPxljMKP1IZ4BmGROZ5KtiUQNlYxwTWUQHslorKGQ= size: 2998927360
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new tz sha256: LRM72vxwEi/xjBJ2bIVcj4SQyCW/keHalcZTXR0Wuso= size: 2056192
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new vbmeta sha256: XpPp4wlcXHrafLNktirDDKmiPM5A5EKJztrOB6++Sbk= size: 4096
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new vendor sha256: bZhqCxwa7VEid1f9UNnKWO2K/d229c96E+YuPNnrmG8= size: 1073741824
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new xbl sha256: sL1CgIo6mpTZ/UGjlrCYd6pJmzFCGses9ET0m4R4EOA= size: 3289088
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(451)] PartitionInfo new xbl_config sha256: sIm53uW7G3PruuEebCXxSGCYkucjJYQMUVRJWWL3uE8= size: 98304
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/LOGO_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(397)] Applying 4 operations to partition "LOGO"
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(660)] Starting to apply update payload operations
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/abl_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(397)] Applying 2 operations to partition "abl"
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/aop_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "aop"
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/bluetooth_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "bluetooth"
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/boot_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:54   638   638 [INFO:delta_performer.cc(397)] Applying 32 operations to partition "boot"
+update_engine_sideload I 01-08 13:14:57   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/cmnlib_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:57   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:57   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "cmnlib"
+update_engine_sideload I 01-08 13:14:57   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/cmnlib64_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:57   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:57   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "cmnlib64"
+update_engine_sideload I 01-08 13:14:57   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/devcfg_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:57   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:57   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "devcfg"
+update_engine_sideload I 01-08 13:14:57   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/dsp_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:57   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:57   638   638 [INFO:delta_performer.cc(397)] Applying 16 operations to partition "dsp"
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/dtbo_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(397)] Applying 4 operations to partition "dtbo"
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/fw_4j1ed_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "fw_4j1ed"
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/fw_4u1ea_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "fw_4u1ea"
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/hyp_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "hyp"
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/keymaster_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "keymaster"
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/modem_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:14:58   638   638 [INFO:delta_performer.cc(397)] Applying 58 operations to partition "modem"
+update_engine_sideload I 01-08 13:15:06   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/qupfw_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:15:06   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:15:06   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "qupfw"
+update_engine_sideload I 01-08 13:15:06   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/storsec_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:15:06   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:15:06   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "storsec"
+update_engine_sideload I 01-08 13:15:06   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/system_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:15:06   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:15:06   638   638 [INFO:delta_performer.cc(397)] Applying 1430 operations to partition "system"
+update_engine_sideload I 01-08 13:15:11   638   638 [INFO:delta_performer.cc(209)] Completed 166/2074 operations (8%), 148684800/1074774210 bytes downloaded (13%), overall progress 10%
+update_engine_sideload I 01-08 13:15:25   638   638 [INFO:delta_performer.cc(209)] Completed 291/2074 operations (14%), 284917760/1074774210 bytes downloaded (26%), overall progress 20%
+update_engine_sideload I 01-08 13:15:45   638   638 [INFO:delta_performer.cc(209)] Completed 457/2074 operations (22%), 420282368/1074774210 bytes downloaded (39%), overall progress 30%
+I:TWFunc::Set_Brightness: Setting brightness control to 5
+I:TWFunc::Set_Brightness: Setting brightness control to 0
+update_engine_sideload I 01-08 13:16:02   638   638 [INFO:delta_performer.cc(209)] Completed 634/2074 operations (30%), 537395200/1074774210 bytes downloaded (50%), overall progress 40%
+update_engine_sideload I 01-08 13:16:21   638   638 [INFO:delta_performer.cc(209)] Completed 806/2074 operations (38%), 666370048/1074774210 bytes downloaded (62%), overall progress 50%
+update_engine_sideload I 01-08 13:16:40   638   638 [INFO:delta_performer.cc(209)] Completed 996/2074 operations (48%), 793772032/1074774210 bytes downloaded (73%), overall progress 60%
+update_engine_sideload I 01-08 13:16:47   638   638 [INFO:delta_performer.cc(209)] Completed 1328/2074 operations (64%), 820887552/1074774210 bytes downloaded (76%), overall progress 70%
+update_engine_sideload I 01-08 13:16:52   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/tz_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:16:52   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:16:52   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "tz"
+update_engine_sideload I 01-08 13:16:52   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/vbmeta_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:16:52   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:16:52   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "vbmeta"
+update_engine_sideload I 01-08 13:16:52   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/vendor_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:16:52   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:16:52   638   638 [INFO:delta_performer.cc(397)] Applying 512 operations to partition "vendor"
+update_engine_sideload I 01-08 13:16:55   638   638 [INFO:delta_performer.cc(209)] Completed 1618/2074 operations (78%), 883884032/1074774210 bytes downloaded (82%), overall progress 80%
+update_engine_sideload I 01-08 13:17:12   638   638 [INFO:delta_performer.cc(209)] Completed 1784/2074 operations (86%), 1013399552/1074774210 bytes downloaded (94%), overall progress 90%
+update_engine_sideload I 01-08 13:17:23   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/xbl_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:17:23   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:17:23   638   638 [INFO:delta_performer.cc(397)] Applying 2 operations to partition "xbl"
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:delta_performer.cc(385)] Opening /dev/block/bootdevice/by-name/xbl_config_a partition without O_DSYNC
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:delta_performer.cc(128)] Caching writes.
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:delta_performer.cc(397)] Applying 1 operations to partition "xbl_config"
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:delta_performer.cc(209)] Completed 2074/2074 operations (100%), 1074774210/1074774210 bytes downloaded (100%), overall progress 100%
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:delta_performer.cc(1665)] Extracted signature data of size 267 at 1074654899
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:multi_range_http_fetcher.cc(115)] Terminating transfer.
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:multi_range_http_fetcher.cc(177)] Received transfer terminated.
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:multi_range_http_fetcher.cc(129)] TransferEnded w/ code 200
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:multi_range_http_fetcher.cc(163)] Done w/ all transfers
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:delta_performer.cc(1693)] Verifying using certificates: /system/etc/security/otacerts.zip
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:delta_performer.cc(1917)] Payload hash matches value in payload.
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:download_action.cc(400)] Collections of histograms for UpdateEngine.DownloadAction.
+Histogram: UpdateEngine.DownloadAction.InstallOperation::REPLACE.Duration recorded 2074 samples, mean = 44.6
+0    ------------------------------------------------------------------------O (769 = 37.1%)
+10   ------O                                                                   (65 = 3.1%) {37.1%}
+18   ------O                                                                   (67 = 3.2%) {40.2%}
+32   ------------------------------------O                                     (383 = 18.5%) {43.4%}
+57   -----------------------------------------------------------O              (635 = 30.6%) {61.9%}
+101  -------------O                                                            (136 = 6.6%) {92.5%}
+179  --O                                                                       (19 = 0.9%) {99.1%}
+317  ... 
+
+
+Step 2/2update_engine_sideload I 01-08 13:17:24   638   638 [INFO:action_processor.cc(116)] ActionProcessor: finished DownloadAction with code ErrorCode::kSuccess
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:action_processor.cc(143)] ActionProcessor: starting FilesystemVerifierAction
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 0 (LOGO) on device /dev/block/bootdevice/by-name/LOGO_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of LOGO: tynLQqiXmTgwIbponkyrkevURgDy/vlaySuvicsH+ak=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 1 (abl) on device /dev/block/bootdevice/by-name/abl_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of abl: z/fL9fyctOFG6ypPQa0nxV01g8OP1IQ+nTtd+1WvvjQ=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 2 (aop) on device /dev/block/bootdevice/by-name/aop_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of aop: 9jEaxkEeoLh93aSlbFEeIOFiANK2GyxxkhQkTXixJik=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 3 (bluetooth) on device /dev/block/bootdevice/by-name/bluetooth_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of bluetooth: oBvlMdj5vKtCvtpMhAMkkr7bs8mJaQIRExFCDhT+VyE=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 4 (boot) on device /dev/block/bootdevice/by-name/boot_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of boot: F3uZVvsCYoq1z2chk7tE/U/nUQXzJFLxHx4Kg0aRLLg=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 5 (cmnlib) on device /dev/block/bootdevice/by-name/cmnlib_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of cmnlib: /HJmgQ++AqQICD2qVn2u5kYYhqao0dNyc7N4q+5CWSA=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 6 (cmnlib64) on device /dev/block/bootdevice/by-name/cmnlib64_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of cmnlib64: DLfgQDdimeh3HxZF/3nOhY3lypixVoRK/T4uvDN1NyU=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 7 (devcfg) on device /dev/block/bootdevice/by-name/devcfg_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of devcfg: E54NgLNPP4vH1KQvWxbE21IQEv7SmdEbdgUR2K2/S24=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 8 (dsp) on device /dev/block/bootdevice/by-name/dsp_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of dsp: 7Zbgn1S7ssNjvZ5sBPIvICWXUPG6JF/JpznqcN1mYBk=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 9 (dtbo) on device /dev/block/bootdevice/by-name/dtbo_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of dtbo: /IXdIySFz6/Nu7fhgX7UHb9fGwyHeb+bRVDOgnkSBOE=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 10 (fw_4j1ed) on device /dev/block/bootdevice/by-name/fw_4j1ed_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of fw_4j1ed: uJyRrdHdeRM46q2zuV0u2ZQEkgY2AHg2IpgmSG+DAsU=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 11 (fw_4u1ea) on device /dev/block/bootdevice/by-name/fw_4u1ea_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of fw_4u1ea: 6xh4ZRj9daZ5dwS7Uj1At27JlUWL/Z49+jdGgS3OU1I=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 12 (hyp) on device /dev/block/bootdevice/by-name/hyp_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of hyp: 6vaBwcXv+1HPpJhIB1D3wx7WNfN+q7JvTeWHeGyD4qg=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 13 (keymaster) on device /dev/block/bootdevice/by-name/keymaster_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of keymaster: fmEhXclHroc1BjRAO/TTGAJzabJvhDpvQ7VVhXrxFPs=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 14 (modem) on device /dev/block/bootdevice/by-name/modem_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of modem: rp3gtf7fsM5yGk0qeIH896wCs8RF2FmcmXfSkLV0g5g=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 15 (qupfw) on device /dev/block/bootdevice/by-name/qupfw_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of qupfw: ku31Erx1uHeC4UfItAt727dCLJaGhFZn+XXUMjDsqW4=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 16 (storsec) on device /dev/block/bootdevice/by-name/storsec_a
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of storsec: bRcK73Rw/R4+mR1T9IJxcyrAiI277OsPS9kfBkeV/aE=
+update_engine_sideload I 01-08 13:17:24   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 17 (system) on device /dev/block/bootdevice/by-name/system_a
+update_engine_sideload I 01-08 13:17:28   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of system: tGIPxljMKP1IZ4BmGROZ5KtiUQNlYxwTWUQHslorKGQ=
+update_engine_sideload I 01-08 13:17:28   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 18 (tz) on device /dev/block/bootdevice/by-name/tz_a
+update_engine_sideload I 01-08 13:17:28   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of tz: LRM72vxwEi/xjBJ2bIVcj4SQyCW/keHalcZTXR0Wuso=
+update_engine_sideload I 01-08 13:17:28   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 19 (vbmeta) on device /dev/block/bootdevice/by-name/vbmeta_a
+update_engine_sideload I 01-08 13:17:28   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of vbmeta: XpPp4wlcXHrafLNktirDDKmiPM5A5EKJztrOB6++Sbk=
+update_engine_sideload I 01-08 13:17:28   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 20 (vendor) on device /dev/block/bootdevice/by-name/vendor_a
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of vendor: bZhqCxwa7VEid1f9UNnKWO2K/d229c96E+YuPNnrmG8=
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 21 (xbl) on device /dev/block/bootdevice/by-name/xbl_a
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of xbl: sL1CgIo6mpTZ/UGjlrCYd6pJmzFCGses9ET0m4R4EOA=
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:filesystem_verifier_action.cc(138)] Hashing partition 22 (xbl_config) on device /dev/block/bootdevice/by-name/xbl_config_a
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:filesystem_verifier_action.cc(284)] Hash of xbl_config: sIm53uW7G3PruuEebCXxSGCYkucjJYQMUVRJWWL3uE8=
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:action_processor.cc(116)] ActionProcessor: finished FilesystemVerifierAction with code ErrorCode::kSuccess
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:action_processor.cc(143)] ActionProcessor: starting PostinstallRunnerAction
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:postinstall_runner_action.cc(189)] /dev/block/bootdevice/by-name/system_b has been mounted R/W 12 times.
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:postinstall_runner_action.cc(193)] Running backuptool scripts
+Backup/restore is not possible. Partition is probably empty
+mkdir: '/postinstall/tmp': Permission denied
+mount: 'tmpfs'->'/postinstall/tmp': No such file or directory
+cp: /postinstall/tmp/backuptool.functions: No such file or directory
+Backup/restore is not possible. Partition is probably empty
+umount: /postinstall/tmp: No such file or directory
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:postinstall_runner_action.cc(229)] Performing postinst (system/bin/otapreopt_script at /postinstall/system/bin/otapreopt_script) installed on device /dev/block/bootdevice/by-name/system_a and mountable device /dev/block/bootdevice/by-name/system_a
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:postinstall_runner_action.cc(236)] Format file for new system/bin/otapreopt_script is: data
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:subprocess.cc(157)] Subprocess output:
+/postinstall/system/bin/otapreopt_script: Error: boot-complete not detected.
+
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:dynamic_partition_control_android.cc(1023)] Skip FinishedSnapshotWrites() because /metadata is not mounted
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:postinstall_runner_action.cc(426)] All post-install commands succeeded
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:action_processor.cc(116)] ActionProcessor: finished last action PostinstallRunnerAction with code ErrorCode::kSuccess
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:update_attempter_android.cc(536)] Processing Done.
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:update_attempter_android.cc(549)] Update successfully applied, waiting to reboot.
+update_engine_sideload E 01-08 13:17:30   638   638 [ERROR:prefs.cc(85)] storage_->DeleteKey(key) failed.
+update_engine_sideload I 01-08 13:17:30   638   638 [INFO:metrics_utils.cc(380)] Updated Marker = 1/1/1970 0:02:53 GMT
+I:Updater process ended with RC=0
+To flash additional zips, please reboot recovery to switch to the updated slot.
+I:Install took 156 second(s).
+Installing zip file '/sideload/package.zip'
+E:[MTP] twmtp_MtpServer::mtppipe_thread unexpected read_count 0
+Starting TWRP 3.7.0_11-0-d1b9a233 on Thu Jan  8 18:17:31 1970
+
+I:Attempt to load settings from settings file...
+I:InfoManager file '/data/media/TWRP/.twrps' not found.
+I:Backup folder set to '/data/media/TWRP/BACKUPS/SERIAL'
+I:Version number saved to '/data/recovery/.version'
+I:Unable to mount '/usbstorage'
+I:Actual block device: '', current file system: 'vfat'
+I:TWFunc::Set_Brightness: Setting brightness control to 1023
+I:TWRP crashed; disabling MTP as a precaution.
+I:Cannot find file /sys/class/android_usb/android0/idVendor
+I:Cannot find file /sys/class/android_usb/android0/idProduct
+I:Switching packages (TWRP)
+I:Set page: 'system_readonly'
+I:recv error on uevent
+I:TWFunc::Set_Brightness: Setting brightness control to 5
+I:TWFunc::Set_Brightness: Setting brightness control to 0
+I:TWFunc::Set_Brightness: Setting brightness control to 1023
+I:TWFunc::Set_Brightness: Setting brightness control to 5
+I:TWFunc::Set_Brightness: Setting brightness control to 0
